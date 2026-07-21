@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ishaara AI - FYP Project Proposal</title>
+  <style>
+    @page { size: A4; margin: 14mm 14mm 14mm 14mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 10.5pt;
+      line-height: 1.42;
+      color: #000;
+      background: #e8e8e8;
+    }
+    .document {
+      max-width: 210mm;
+      margin: 12px auto;
+      background: #fff;
+      padding: 14mm;
+      box-shadow: 0 2px 12px rgba(0,0,0,.12);
+    }
+    @media print {
+      body { background: #fff; }
+      .document { margin: 0; box-shadow: none; padding: 0; max-width: none; }
+      .no-print { display: none !important; }
+      .page-two { page-break-before: always; }
+    }
+    .no-print {
+      position: fixed; top: 12px; right: 12px;
+      background: #1a3a5c; color: #fff; border: none;
+      padding: 9px 16px; font-size: 10pt; cursor: pointer;
+      font-family: "Segoe UI", sans-serif;
+    }
+    .title-block {
+      text-align: center;
+      border-bottom: 2px solid #1a3a5c;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+    .university { font-size: 11pt; font-weight: bold; text-transform: uppercase; }
+    .dept { font-size: 10pt; margin-top: 2px; color: #333; }
+    .main-title { font-size: 15pt; font-weight: bold; margin: 10px 0 4px; color: #1a3a5c; }
+    .subtitle { font-size: 10.5pt; font-style: italic; color: #444; }
+    .doc-type { font-size: 9.5pt; margin-top: 6px; font-weight: bold; text-transform: uppercase; }
+    .meta-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 14px;
+      font-size: 9.5pt;
+    }
+    .meta-table td {
+      padding: 4px 7px;
+      border: 1px solid #bbb;
+      vertical-align: top;
+    }
+    .meta-table td:first-child {
+      width: 22%;
+      font-weight: bold;
+      background: #f5f5f5;
+    }
+    section { margin-bottom: 12px; }
+    h2 {
+      font-size: 10.5pt;
+      font-weight: bold;
+      color: #1a3a5c;
+      margin: 0 0 6px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid #bbb;
+      text-transform: uppercase;
+      letter-spacing: 0.2px;
+    }
+    p { margin-bottom: 6px; text-align: justify; }
+    ul { margin: 0 0 4px 18px; }
+    li { margin-bottom: 3px; text-align: justify; }
+    table.data {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 9.5pt;
+      margin: 4px 0 0;
+    }
+    table.data th, table.data td {
+      border: 1px solid #999;
+      padding: 5px 7px;
+      text-align: left;
+      vertical-align: top;
+    }
+    table.data th {
+      background: #1a3a5c;
+      color: #fff;
+      font-weight: bold;
+    }
+    .refs p {
+      font-size: 9.5pt;
+      margin-bottom: 4px;
+      text-align: left;
+      padding-left: 14px;
+      text-indent: -14px;
+    }
+    .pipeline-list {
+      margin: 4px 0 0 18px;
+      font-size: 10pt;
+    }
+    .pipeline-list li { margin-bottom: 2px; }
+  </style>
+</head>
+<body>
+  <button class="no-print" onclick="window.print()">Print / Save as PDF</button>
+
+  <div class="document">
+
+    <div class="title-block">
+      <div class="university">National University of Sciences and Technology (NUST)</div>
+      <div class="dept">SEECS, Department of Computer Science</div>
+      <div class="main-title">Ishaara AI</div>
+      <div class="subtitle">An AI-Powered Avatar-Based Pakistan Sign Language Educational Platform</div>
+      <div class="doc-type">Final Year Project Proposal | Session 2023-2027</div>
+    </div>
+
+    <table class="meta-table">
+      <tr>
+        <td>Students</td>
+        <td>Zaynab Shahid (458224), Laiba Riaz (464486)</td>
+      </tr>
+      <tr>
+        <td>Supervisor</td>
+        <td>Dr. Momina Moetesum</td>
+      </tr>
+      <tr>
+        <td>Submission</td>
+        <td>July 2026</td>
+      </tr>
+    </table>
+
+    <section>
+      <h2>1. Abstract</h2>
+      <p>Approximately 1.5 million profoundly deaf children in Pakistan lack access to curriculum-aligned digital education in Pakistan Sign Language (PSL). Existing platforms such as Sabaq, Taleemabad, and Khan Academy Urdu serve hearing audiences only. PSL.org.pk is a static sign dictionary and cannot deliver structured lessons. Ishaara AI is a web platform that converts spoken educational content into PSL avatar-based sign performance. The system processes uploaded lecture videos through speech recognition, translation, gloss mapping, and lexicon lookup, then drives a 3D humanoid avatar to perform signs in the browser. Human signers contribute each gloss once to a sign bank; the avatar assembles lessons without re-filming every topic. The project targets Grade 4 to 6 Science and Mathematics under the Federal Board curriculum.</p>
+    </section>
+
+    <section>
+      <h2>2. Problem Statement and Research Question</h2>
+      <p>Deaf students cannot access Pakistan's national educational video content. PSL lacks standardized signs for much Grade 4 to 6 science vocabulary. Teachers improvise, fingerspell, or omit terms, reducing comprehension. No system exists for speech-to-PSL generation with avatar output at curriculum scale in Pakistan.</p>
+      <p><strong>Research Question:</strong> How can an end-to-end pipeline convert spoken educational video into avatar-based PSL, and to what degree can it convey Grade 4 to 6 curriculum concepts to deaf learners?</p>
+    </section>
+
+    <section>
+      <h2>3. Objectives</h2>
+      <p><strong>Primary:</strong> Build a pipeline converting spoken educational video to PSL avatar performance without per-lesson manual animation.</p>
+      <p><strong>Secondary:</strong></p>
+      <ul>
+        <li>Develop a curated library of pre-translated Grade 4 to 6 Science and Mathematics lessons delivered by a 3D signing avatar.</li>
+        <li>Construct a PSL sign animation lexicon of 400 to 500 curriculum-specific signs stored as reusable motion data.</li>
+        <li>Implement a sign-bank architecture whereby signers verify each gloss once and the avatar composes new lessons programmatically.</li>
+        <li>Validate system output for comprehensibility with deaf community reviewers in Pakistan.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Scope</h2>
+      <table class="data">
+        <tr><th>Item</th><th>Detail</th></tr>
+        <tr><td>Users / Grades</td><td>Deaf students, Grades 4 to 6, Pakistan</td></tr>
+        <tr><td>Subjects</td><td>Science and Mathematics (Federal Board)</td></tr>
+        <tr><td>Languages</td><td>English and Urdu audio input</td></tr>
+        <tr><td>Platform</td><td>Web-based desktop browser</td></tr>
+        <tr><td>Prototype Topic</td><td>Grade 5 Science: States of Matter (7-gloss lesson sequence)</td></tr>
+        <tr><td>Out of Scope</td><td>Live captioning, sign-to-text, grades beyond 4 to 6</td></tr>
+      </table>
+    </section>
+
+    <div class="page-two">
+
+      <section>
+        <h2>5. System Architecture</h2>
+        <p>The system follows a sequential pipeline from educational video input to avatar-delivered PSL output:</p>
+        <ol class="pipeline-list">
+          <li>Video upload (English or Urdu lecture content)</li>
+          <li>Speech-to-text via OpenAI Whisper (large-v3)</li>
+          <li>Urdu-to-English translation (Helsinki-NLP / Google Translate API)</li>
+          <li>Gloss mapping using spaCy NLP (key curriculum terms to PSL gloss sequence)</li>
+          <li>Lexicon lookup against the sign bank (pre-recorded motion per gloss)</li>
+          <li>Avatar rendering via Three.js and Blender (motion retargeted to 3D humanoid)</li>
+        </ol>
+        <p style="margin-top:6px;">Signers record gloss-level clips; MediaPipe Holistic extracts body, hand, and face landmarks as JSON keyframes. The avatar retargets and replays motion to compose full lessons. Prototype progress: seven gloss clips merged, 621 frames extracted at 100% pose detection, gloss script with timed captions, and web lesson player built. Final 3D avatar render via Mixamo and Rokoko Vision is in progress.</p>
+      </section>
+
+      <section>
+        <h2>6. Technology Stack</h2>
+        <table class="data">
+          <tr><th>Component</th><th>Tools</th></tr>
+          <tr><td>Frontend</td><td>React.js / Next.js</td></tr>
+          <tr><td>Backend</td><td>Python, FastAPI</td></tr>
+          <tr><td>ASR / NLP</td><td>Whisper, spaCy, Helsinki-NLP</td></tr>
+          <tr><td>Avatar</td><td>Three.js, Blender, Mixamo, Rokoko Vision</td></tr>
+          <tr><td>Motion Capture</td><td>MediaPipe Holistic, OpenCV</td></tr>
+          <tr><td>Database / Storage</td><td>PostgreSQL, Firebase, Cloudinary</td></tr>
+          <tr><td>Deployment</td><td>Railway.app, Docker</td></tr>
+        </table>
+      </section>
+
+      <section>
+        <h2>7. Expected Outcomes</h2>
+        <ul>
+          <li>A functional web platform delivering PSL educational content through a 3D signing avatar.</li>
+          <li>A PSL sign animation lexicon of 400 to 500 signs, contributing a reusable dataset for PSL research.</li>
+          <li>A curated library of pre-translated Grade 4 to 6 Science and Mathematics lessons.</li>
+          <li>A validated end-to-end pipeline from Urdu and English audio input to PSL avatar output.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>8. Limitations and Related Work</h2>
+        <p>The project employs rule-based gloss mapping optimised for curriculum vocabulary. Full PSL grammatical structures, spatial grammar, and non-manual markers are outside the current scope. HandTalk (Brazil) and VLibras demonstrate avatar-based sign delivery for Brazilian Sign Language but offer no PSL support. Prior Pakistani research focuses on sign-to-text recognition rather than speech-to-PSL generation. Expansion to additional subjects, grade levels, and regional sign variation is planned as future work.</p>
+      </section>
+
+      <section>
+        <h2>9. References</h2>
+        <div class="refs">
+          <p>Government of Pakistan. (2017). <em>National Survey of People with Disabilities.</em> Ministry of Human Rights, Islamabad.</p>
+          <p>Luqman, M., &amp; Ashraf, M. (2019). Pakistan Sign Language Recognition Using Deep Learning. <em>Proceedings of IEEE INMIC,</em> Islamabad.</p>
+          <p>Camgoz, N. C., Koller, O., Ney, H., &amp; Bowden, R. (2018). Neural Sign Language Translation. <em>Proceedings of CVPR.</em></p>
+          <p>Bazarevsky, V., et al. (2020). BlazePose: On-device Real-time Body Pose Tracking. <em>arXiv:2006.10204.</em></p>
+          <p>HandTalk. (2023). Retrieved from https://www.handtalk.me</p>
+          <p>Family Educational Services Foundation. (2024). Pakistan Sign Language Digital Dictionary. Retrieved from https://psl.org.pk</p>
+        </div>
+      </section>
+
+    </div>
+
+  </div>
+</body>
+</html>

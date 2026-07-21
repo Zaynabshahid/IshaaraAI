@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ishaara AI — Prototype</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem 1rem;
+    }
+    h1 { font-size: 1.75rem; margin-bottom: 0.25rem; color: #f8fafc; }
+    .subtitle { color: #94a3b8; margin-bottom: 2rem; font-size: 0.95rem; }
+    .card {
+      background: #1e293b;
+      border-radius: 16px;
+      padding: 1.5rem;
+      max-width: 800px;
+      width: 100%;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    }
+    .breadcrumb {
+      font-size: 0.85rem;
+      color: #64748b;
+      margin-bottom: 1rem;
+    }
+    .breadcrumb span { color: #38bdf8; }
+    h2 { font-size: 1.25rem; margin-bottom: 1rem; }
+    video {
+      width: 100%;
+      border-radius: 12px;
+      background: #000;
+      aspect-ratio: 16/9;
+    }
+    .meta {
+      display: flex;
+      gap: 1rem;
+      margin-top: 1rem;
+      flex-wrap: wrap;
+    }
+    .tag {
+      background: #334155;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+    }
+    .status {
+      margin-top: 1.25rem;
+      padding: 1rem;
+      background: #172554;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      line-height: 1.5;
+      border-left: 3px solid #38bdf8;
+    }
+  </style>
+</head>
+<body>
+  <h1>Ishaara AI</h1>
+  <p class="subtitle">Prototype — Avatar PSL Lesson Player</p>
+
+  <div class="card">
+    <div class="breadcrumb">
+      Grade 5 &rsaquo; <span>Science</span> &rsaquo; States of Matter
+    </div>
+    <h2>مادے کی حالتیں — States of Matter</h2>
+
+    <!-- Replace src with your rendered avatar MP4 once ready -->
+    <video id="lesson" controls poster="">
+      <source src="../output/states_of_matter.mp4" type="video/mp4" />
+      Your browser does not support video playback.
+    </video>
+
+    <div class="meta">
+      <span class="tag">Grade 5</span>
+      <span class="tag">Science</span>
+      <span class="tag">PSL Avatar</span>
+      <span class="tag">~45 sec</span>
+    </div>
+
+    <div class="status" id="status">
+      Waiting for 3D avatar render — place <code>states_of_matter.mp4</code> in <code>prototype/output/</code> after Blender render.
+    </div>
+  </div>
+
+  <script>
+    const video = document.getElementById("lesson");
+    const status = document.getElementById("status");
+    video.addEventListener("loadeddata", () => {
+      status.textContent = "Prototype video loaded. Ready for supervisor demo.";
+      status.style.borderColor = "#4ade80";
+    });
+    video.addEventListener("error", () => {
+      status.textContent = "Video not found yet. Render states_of_matter.mp4 and place it in prototype/output/.";
+    });
+  </script>
+</body>
+</html>
