@@ -7,10 +7,3 @@ __pycache__/
 .DS_Store
 Thumbs.db
 *.blend1
-
-# Large media (keep locally)
-prototype/output/*.mp4
-prototype/data/source/**/*.mp4
-prototype/data/keyframes/*.json
-assets/imports/*.fbx
-assets/avatar/*.blend
