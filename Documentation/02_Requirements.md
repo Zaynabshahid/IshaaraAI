@@ -51,7 +51,7 @@ The MVS covers one complete lesson, "Earth in the Solar System" (Grade 4 Science
 * The PSL.org.pk dictionary is currently our only source of signs.
 * Curriculum signs that the web does not provide will be recorded later with a fluent PSL signer.
 * The team has two members and no PSL fluent signer yet, so the signing is a draft.
-* The MVS runs on Windows with Blender 5.1 and Python 3.11.
+* The MVS was built on Windows with Blender 5.1 and Python 3.11. The pipeline also runs on macOS (Python 3.12, MediaPipe 0.10.15).
 * The sign videos of the lessons and the source lesson video belong to their owners and are not shared in the repository.
 
 ## Out of scope for the MVS

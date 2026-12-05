@@ -45,23 +45,49 @@ Some files belong to other owners or hold personal details, so Git leaves them o
 
 ## Making a lesson video
 
-You need:
+The scripts run on Windows and on a Mac. You need:
 
-* Python 3.11 with the packages in `Platform/pipeline/requirements.txt`
-* Blender 5.1 (if the scripts cannot find it, set the `BLENDER` environment variable to the full path of `blender.exe`)
+* Python 3.11 or 3.12 with the packages in `Platform/pipeline/requirements.txt` (Python 3.13 and newer do not work with these MediaPipe and NumPy versions)
+* Blender 5.1
 * Chrome or Edge
+* ffmpeg, only for cutting new sign videos
 * the MediaPipe model files in `Platform/library/models`
 * the sign videos in `Platform/library/signs/videos`
 * the source lesson video saved as `source/Source.mp4` in the folder of the video
 
+The scripts find Blender and Chrome in their usual places. If they cannot, set the `BLENDER` or `BROWSER` environment variable to the full path of the program (on a Mac, for example `/Applications/Blender.app/Contents/MacOS/Blender`).
+
+### Setting up on Windows (PowerShell)
+
 ```powershell
-cd Platform\pipeline
-python make_lesson.py                         # video 1, the whole lesson, about an hour
-python make_lesson.py --only C23 C26          # chosen parts only, saved as Earth_Lesson_test.mp4
-python make_video.py --name Check SUN MOON    # compare single signs with the real signer
+cd Platform
+py -3.11 -m venv .venv
+.venv\Scripts\pip install -r pipeline\requirements.txt
+cd pipeline
+..\.venv\Scripts\python make_lesson.py                         # video 1, the whole lesson, about an hour
+..\.venv\Scripts\python make_lesson.py --only C23 C26          # chosen parts only, saved as Earth_Lesson_test.mp4
+..\.venv\Scripts\python make_video.py --name Check SUN MOON    # compare single signs with the real signer
 ```
 
-If sign videos are missing, run `python download_signs.py` and then `python trim_signs.py --cut --ffmpeg PATH_TO_FFMPEG`. Motion for new signs is read automatically.
+### Setting up on a Mac (Terminal)
+
+```bash
+brew install python@3.12 ffmpeg        # Blender and Chrome are installed from their websites
+cd Platform
+python3.12 -m venv .venv
+.venv/bin/pip install -r pipeline/requirements.txt
+cd pipeline
+../.venv/bin/python make_lesson.py
+../.venv/bin/python make_lesson.py --only C23 C26
+../.venv/bin/python make_video.py --name Check SUN MOON
+```
+
+Differences on a Mac:
+
+* MediaPipe 0.10.14 has no Mac build, so the Mac uses 0.10.15 (`requirements.txt` chooses the version itself). Motion files read on a Mac may differ very slightly from those read on Windows. The motion files of video 1 were read on Windows and are used as they are.
+* Segoe UI is a Windows font, so the sign strip uses Arial and the Urdu captions use Geeza Pro. The lesson looks the same apart from the letter shapes. Build a final lesson on one system only, so that all parts share the same fonts.
+
+If sign videos are missing, run `download_signs.py` and then `trim_signs.py --cut --ffmpeg PATH_TO_FFMPEG` (on a Mac, `--ffmpeg ffmpeg` is enough once ffmpeg is installed). Motion for new signs is read automatically.
 
 ## Adding a new lesson video
 
@@ -73,7 +99,7 @@ If sign videos are missing, run `python download_signs.py` and then `python trim
 6. Run the scripts with the name of the folder:
 
 ```powershell
-cd Platform\pipeline
+cd Platform\pipeline                    # on a Mac: cd Platform/pipeline, and ../.venv/bin/python instead of python
 python download_signs.py --video 02_topic_name
 python trim_signs.py --cut --ffmpeg PATH_TO_FFMPEG
 python make_lesson.py --video 02_topic_name
@@ -83,7 +109,7 @@ Signs that are already in the shared library are not downloaded or read again.
 
 ## The earlier browser prototype
 
-Our first prototype (Grade 5 "States of Matter", VRM avatar) still runs. Double click `Platform/prototype/Start_Demo.bat`, or:
+Our first prototype (Grade 5 "States of Matter", VRM avatar) still runs. Double click `Platform/prototype/Start_Demo.bat` on Windows or `Platform/prototype/Start_Demo.command` on a Mac, or:
 
 ```powershell
 cd Platform

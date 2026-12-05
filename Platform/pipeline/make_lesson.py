@@ -33,8 +33,6 @@ from PIL import Image, ImageDraw, ImageFont
 import paths
 
 SCRIPTS = paths.PIPELINE
-BROWSERS = [r"C:\Program Files\Google\Chrome\Application\chrome.exe",
-            r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"]
 FPS = 30
 W, H = 1920, 1080
 VIDEO_BOX = (24, 92, 1040, 585)                        # x, y, width, height
@@ -126,7 +124,7 @@ def needed_signs(segments):
 # ---------------------------------------------------------------- caption pages
 PAGE = """<!doctype html><html><head><meta charset="utf-8"><style>
 html,body{{margin:0;padding:0;width:1920px;height:1080px;overflow:hidden;background:#f3efe6;
- font-family:"Segoe UI",Arial,sans-serif;color:#1f2d36}}
+ font-family:"Segoe UI",Arial,"Geeza Pro","Noto Nastaliq Urdu",sans-serif;color:#1f2d36}}
 div{{position:absolute;box-sizing:border-box}}
 .head{{left:0;top:0;width:1920px;height:76px;background:#0f5257;color:#fff}}
 .title{{left:28px;top:13px;font-size:34px;font-weight:700;white-space:nowrap}}
@@ -178,7 +176,7 @@ def page_html(lesson, seg):
 
 
 def draw_pages(lesson, segments, work):
-    browser = next(b for b in BROWSERS if Path(b).exists())
+    browser = paths.browser_program()
     for n, seg in enumerate(segments):
         src, png = work / f"page{n:02d}.html", work / f"page{n:02d}.png"
         src.write_text(page_html(lesson, seg), encoding="utf-8")
@@ -191,7 +189,7 @@ def draw_pages(lesson, segments, work):
 # ---------------------------------------------------------------- the sign strip
 @lru_cache(maxsize=None)
 def font(size, bold=False):
-    return ImageFont.truetype(r"C:\Windows\Fonts\segoeuib.ttf" if bold else r"C:\Windows\Fonts\segoeui.ttf", size)
+    return ImageFont.truetype(paths.font_file(bold), size)
 
 
 def strip(chips, current, letter):

@@ -88,6 +88,8 @@ def main() -> int:
         clips = {s: Clip(s) for s in names}
         raw = work / "raw.mp4"                         # large; Blender compresses it afterwards
         video = cv2.VideoWriter(str(raw), cv2.VideoWriter_fourcc(*"avc1"), FPS, (W, H))
+        if not video.isOpened():                      # some OpenCV builds (e.g. on a Mac) have no H.264 writer
+            video = cv2.VideoWriter(str(raw), cv2.VideoWriter_fourcc(*"mp4v"), FPS, (W, H))
         if not video.isOpened():
             raise RuntimeError("cannot open the video writer")
         shown = (names[0], 0.0)                       # while AJ rests, the signer's last picture is kept

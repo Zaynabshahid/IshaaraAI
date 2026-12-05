@@ -4,7 +4,7 @@ Our earlier browser demo, with seven signs and a VRM avatar. How it fits into th
 
 ## Running it
 
-Double click `Start_Demo.bat` in this folder, then use the page that opens in the browser.
+Double click `Start_Demo.bat` (Windows) or `Start_Demo.command` (Mac) in this folder, then use the page that opens in the browser. The first time on a Mac, right click `Start_Demo.command` and choose Open, because macOS asks before running a downloaded script.
 
 The dictionary clips and the data made from them are not in the repository (see `Documentation/README.md`), so the demo needs them copied into `data/` first.
 

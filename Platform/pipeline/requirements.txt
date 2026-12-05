@@ -1,4 +1,6 @@
-mediapipe==0.10.14
+mediapipe==0.10.14; sys_platform == "win32"
+# no Mac (Apple Silicon) build of 0.10.14 exists; 0.10.15 is the nearest and has the same Tasks API
+mediapipe==0.10.15; sys_platform != "win32"
 opencv-contrib-python==4.11.0.86
 numpy==1.26.4
 scipy==1.16.2
