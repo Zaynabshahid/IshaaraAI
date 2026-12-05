@@ -8,7 +8,7 @@ Final Year Design Project, BS Computer Science (Session 2023 to 2027), School of
 |---|---|
 | Team | Zaynab Shahid and Laiba Riaz |
 | Supervisor | Dr. Momina Moetesum |
-| Co-supervisor | Muhammad Jameel Nawaz Malik |
+| Co-supervisor | Dr. Neelma Naz |
 
 ## Lesson videos
 
