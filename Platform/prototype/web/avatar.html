@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ishaara AI - Avatar check (Step 0.5)</title>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script>
+<style>
+ body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;background:#0f172a;color:#e2e8f0;display:flex;flex-direction:column;align-items:center;padding:20px}
+ canvas{width:min(560px,92vw);height:min(560px,92vw);border-radius:14px;background:#e9eef5}
+ .row{display:flex;gap:18px;align-items:center;margin-top:14px;flex-wrap:wrap;justify-content:center}
+ button{background:#2563eb;color:#fff;border:0;border-radius:8px;padding:10px 18px;font-size:15px;cursor:pointer}
+ button:hover{background:#1d4ed8} #st{color:#94a3b8;font-size:14px;margin-top:8px}
+</style></head><body>
+<h2 style="margin:0 0 4px">Avatar check</h2>
+<div id="st">loading avatar...</div>
+<canvas id="c"></canvas>
+<div class="row">
+  <button id="smile">Smile</button>
+  <label>Right index finger <input id="fin" type="range" min="0" max="1" step="0.01" value="0"></label>
+</div>
+<script type="module">
+import { loadAvatar, makeStage, frameAvatar } from './avatar.js';
+const st = document.getElementById('st');
+const stage = makeStage(document.getElementById('c'), { fov: 22 });
+let av;
+const pick = new URLSearchParams(location.search).get('avatar');
+for (const url of pick ? [`../../library/avatars/Earlier_Avatars/${pick}.vrm`] : ['../../library/avatars/Earlier_Avatars/ishaara_avatar.vrm', '../../library/avatars/Earlier_Avatars/Victoria_Rubin.vrm']) {
+  try { av = await loadAvatar(url, stage.scene); st.textContent = 'loaded ' + url.split('/').pop(); break; } catch (e) { console.warn(url, e); }
+}
+if (!av) st.textContent = 'could not load an avatar - see console';
+else {
+  frameAvatar(av, stage.camera);
+  // arms out to the side (T-pose) so the finger is visible
+  let smile = 0, want = 0;
+  document.getElementById('smile').onclick = () => { want = want ? 0 : 1; };
+  document.getElementById('fin').oninput = (e) => av.bendFinger('right', 'Index', +e.target.value);
+  window.__av = av;
+  let last = performance.now();
+  stage.renderer.setAnimationLoop(() => {
+    const now = performance.now(); const dt = (now - last) / 1000; last = now;
+    smile += (want - smile) * 0.15;
+    av.update(dt); av.smile(smile);
+    stage.renderer.render(stage.scene, stage.camera);
+  });
+}
+</script></body></html>

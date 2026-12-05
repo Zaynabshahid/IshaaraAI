@@ -1,0 +1,67 @@
+{
+ "_about": "How each gloss of the lesson is covered using only PSL.org.pk videos. To change a choice, edit this file and run pipeline/download_signs.py --replace. All substitutes need review by a PSL signer.",
+
+ "signs": {
+  "EARTH": {"entry": ["world", "geography"], "status": "SUBSTITUTE", "note": "No Earth entry. 'globe' (classroom) is also downloaded as EARTH-ALT."},
+  "DEGREE": {"entry": ["angle", "mathematics"], "status": "SUBSTITUTE", "note": "Angle used for degree."},
+  "IMPORTANT": {"entry": ["necessary", "adjectives"], "status": "SUBSTITUTE", "note": "Necessary used for important."},
+  "MUST": {"entry": ["should", "verbs"], "status": "SUBSTITUTE", "note": "Should used for must."},
+  "LITTLE": {"entry": ["few", "pronouns"], "status": "SUBSTITUTE", "note": "Few used for a little."},
+  "OTHER": {"entry": ["different", "adjectives"], "status": "SUBSTITUTE", "note": "Different used for other."},
+  "HALF": {"entry": ["half (1/2)", "burger-king"], "status": "SUBSTITUTE", "note": "Listed under a restaurant category. Confirm."},
+  "AWAY": {"entry": ["away", "adjectives"], "status": "FOUND"},
+  "THIS": {"entry": ["this", "pronouns"], "status": "FOUND"},
+  "THERE": {"entry": ["There", "adverbs"], "status": "FOUND"},
+  "SO": {"entry": ["Hence", "adverbs"], "status": "SUBSTITUTE", "note": "Hence used for 'so, therefore'."},
+  "YOU": {"entry": ["you", "pronouns"], "status": "FOUND"},
+  "MY": {"entry": ["mine", "pronouns"], "status": "FOUND"},
+  "WE": {"entry": ["we", "pronouns"], "status": "FOUND"},
+  "YOUR": {"entry": ["yours", "pronouns"], "status": "FOUND"},
+  "SAVE": {"entry": ["rescue", "verbs"], "status": "SUBSTITUTE"},
+  "MARKS": {"entry": ["score", "sports-games"], "status": "SUBSTITUTE", "note": "Story part only."},
+  "HIT": {"entry": ["Crash", "airport"], "status": "SUBSTITUTE", "note": "Story part only."},
+  "FAR-PASS": {"entry": ["distance", "nouns-general"], "status": "SUBSTITUTE", "note": "Story part only."},
+  "WOW": {"entry": ["Wow!", "sentences"], "status": "FOUND"},
+  "WAIT": {"entry": ["wait", "verbs"], "status": "FOUND"},
+  "DANGER": {"entry": ["dangerous", "adjectives"], "status": "SUBSTITUTE"},
+  "EXAM": {"entry": ["examination", "classroom"], "status": "FOUND"},
+  "REACH": {"entry": ["Arrive", "verbs"], "status": "SUBSTITUTE"},
+  "COVER": {"entry": ["cover", "verbs"], "status": "FOUND"},
+  "TILT": {"entry": ["tilt", "computer"], "status": "SUBSTITUTE", "note": "Listed under computer. Confirm it fits a tilted axis."},
+  "FALL": {"entry": ["fall", "verbs"], "status": "SUBSTITUTE", "note": "Used for a shadow falling."},
+  "RAYS": {"entry": ["rays", "science"], "status": "FOUND"},
+  "TOGETHER": {"entry": ["Together", "adverbs"], "status": "FOUND"}
+ },
+
+ "extra_downloads": {"EARTH-ALT": ["globe", "classroom"]},
+
+ "skip": {
+  "NOT": "Shown by an avatar head shake, no video needed.",
+  "SIDE": "Covered by pointing.",
+  "MEAN": "Covered by the question WHAT.",
+  "SELF": "Covered by ROTATE.",
+  "TIME": "Dropped (story part).",
+  "WASTE": "Dropped (story part).",
+  "TOPIC": "Dropped (story part)."
+ },
+
+ "classifiers": {
+  "CL:SPHERE-SPIN": ["ROTATE"],
+  "CL:SPHERE-ORBIT": ["REVOLVE"],
+  "CL:AXIS-TILT": ["TILT"],
+  "CL:AXIS-LINE": ["LINE"],
+  "CL:CIRCLE": ["FS:CIRCLE"],
+  "CL:OVAL": [],
+  "CL:EARTH-HALF": ["HALF"],
+  "CL:FACE-TOWARD": ["TOWARD"],
+  "CL:LINE-UP": ["LINE", "TOGETHER"],
+  "CL:COME-BETWEEN": ["COME"],
+  "CL:BLOCK": ["COVER"],
+  "CL:COVER-IN-FRONT": ["COVER"],
+  "CL:SHADOW-FALL": ["FALL"],
+  "CL:RAYS-HIT": ["RAYS"],
+  "CL:RAYS-SLANT": ["RAYS"],
+  "CL:RING": ["FS:RING"],
+  "CL:STEPS": []
+ }
+}

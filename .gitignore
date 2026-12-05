@@ -20,7 +20,21 @@ Platform/prototype/.venv/
 Platform/prototype/data/motion/
 Platform/prototype/data/motion_run.log
 
+# Submitted documents can hold student numbers or private links, so every one is
+# held back, also after renaming, except the two that were checked and hold neither
+Submissions/**/*.doc
+Submissions/**/*.docx
+Submissions/**/*.ppt
+Submissions/**/*.pptx
+Submissions/**/*.pdf
+Submissions/**/*.html
+!Submissions/Drafts/Ishaara_AI_Data_Collection_Instruments.docx
+!Submissions/Proposal_Defense/Ishaara AI FYP Proposal Defense Presentation (Detailed Presentation).pptx
+
 # Office lock files hold the user name of whoever has a document open
 ~$*
+
+# Published papers belong to their publishers: do not share them
+Research/Literature_Review/*.pdf
 
 # Lesson videos, signs and motion data: see Platform/.gitignore

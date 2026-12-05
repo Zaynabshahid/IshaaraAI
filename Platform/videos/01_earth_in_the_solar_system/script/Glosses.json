@@ -1,0 +1,2180 @@
+{
+ "topic_id": "g4_science_earth_in_solar_system",
+ "title_en": "Earth in the Solar System",
+ "grade": 4,
+ "subject": "science",
+ "source_video": "https://www.youtube.com/watch?v=ON7242bxwP8",
+ "review_status": "draft, not reviewed by a PSL signer",
+ "timing_assumption_seconds": {
+  "sign": 1.2,
+  "classifier": 1.2,
+  "pointing": 0.5,
+  "fingerspelled_letter": 0.4
+ },
+ "units": [
+  {
+   "id": "S01",
+   "tier": "STORY",
+   "start_sec": 10.5,
+   "end_sec": 14.3,
+   "spoken_en": "This has been my journey through the solar system, people. It was incredible!",
+   "caption_ur": "",
+   "glosses": [
+    "SOLAR-SYSTEM",
+    "MY",
+    "JOURNEY",
+    "FINISH",
+    "WOW"
+   ],
+   "gloss_line": "SOLAR-SYSTEM MY JOURNEY FINISH | WOW",
+   "notes": "Greeting scene. Optional."
+  },
+  {
+   "id": "S02",
+   "tier": "STORY",
+   "start_sec": 22.9,
+   "end_sec": 27.5,
+   "spoken_en": "Greetings, Earthling! I need you for a new adventure. I hope you're ready.",
+   "caption_ur": "",
+   "glosses": [
+    "HELLO",
+    "NEW",
+    "ADVENTURE",
+    "HELP",
+    "NEED",
+    "YOU",
+    "READY"
+   ],
+   "gloss_line": "HELLO | NEW ADVENTURE | HELP NEED | YOU READY",
+   "notes": "Alien speaks: shift body to the alien's side. Raised eyebrows on YOU READY."
+  },
+  {
+   "id": "S03",
+   "tier": "STORY",
+   "start_sec": 28.0,
+   "end_sec": 34.1,
+   "spoken_en": "This is a very important mission. A gigantic asteroid is heading towards your planet, and we have to save it!",
+   "caption_ur": "",
+   "glosses": [
+    "IMPORTANT",
+    "MISSION",
+    "ASTEROID",
+    "BIG",
+    "PLANET",
+    "YOUR",
+    "TOWARD",
+    "COME",
+    "SAVE",
+    "MUST"
+   ],
+   "gloss_line": "IMPORTANT MISSION | ASTEROID BIG | PLANET YOUR TOWARD COME | SAVE MUST",
+   "notes": "Worried face."
+  },
+  {
+   "id": "S04",
+   "tier": "STORY",
+   "start_sec": 35.3,
+   "end_sec": 47.6,
+   "spoken_en": "We have to study the rotation and revolution movements of Planet Earth to find out whether it will impact Earth or pass at a distance. Would you help me? Sure, of course I would.",
+   "caption_ur": "",
+   "glosses": [
+    "EARTH",
+    "ROTATE",
+    "REVOLVE",
+    "WE",
+    "STUDY",
+    "MUST",
+    "ASTEROID",
+    "EARTH",
+    "HIT",
+    "FAR-PASS",
+    "FIND",
+    "YOU",
+    "HELP",
+    "YES"
+   ],
+   "gloss_line": "EARTH ROTATE REVOLVE WE STUDY MUST | ASTEROID EARTH HIT FAR-PASS FIND | YOU HELP | YES",
+   "notes": "Either/or question: lean to one side for HIT, the other for FAR-PASS."
+  },
+  {
+   "id": "S05",
+   "tier": "STORY",
+   "start_sec": 68.4,
+   "end_sec": 84.0,
+   "spoken_en": "There's no time to lose. Tell me everything you know about the rotation and revolution movements of planet Earth. It's your lucky day: this week we learned all about it in class and I scored 10, top marks.",
+   "caption_ur": "",
+   "glosses": [
+    "TIME",
+    "WASTE",
+    "NOT",
+    "EARTH",
+    "ROTATE",
+    "REVOLVE",
+    "YOU",
+    "KNOW",
+    "ALL",
+    "TELL",
+    "YOU",
+    "LUCKY",
+    "THIS",
+    "WEEK",
+    "CLASS",
+    "WE",
+    "LEARN",
+    "FINISH",
+    "MY",
+    "MARKS",
+    "TEN"
+   ],
+   "gloss_line": "TIME WASTE NOT | EARTH ROTATE REVOLVE YOU KNOW ALL TELL | YOU LUCKY | THIS WEEK CLASS WE LEARN FINISH | MY MARKS TEN",
+   "notes": "Role shift between the alien and the girl."
+  },
+  {
+   "id": "C01",
+   "tier": "CORE",
+   "start_sec": 84.1,
+   "end_sec": 88.9,
+   "spoken_en": "Just like the rest of the planets in the Solar System, planet Earth moves in two ways: rotation and revolution.",
+   "caption_ur": "نظام شمسی کے دوسرے سیاروں کی طرح زمین بھی دو طرح سے حرکت کرتی ہے: محوری گردش اور مداری گردش۔",
+   "glosses": [
+    "SOLAR-SYSTEM",
+    "PLANET",
+    "ALL",
+    "SAME",
+    "EARTH",
+    "MOVE",
+    "TWO",
+    "ROTATE",
+    "REVOLVE"
+   ],
+   "gloss_line": "SOLAR-SYSTEM PLANET ALL SAME | EARTH MOVE TWO | ROTATE | REVOLVE",
+   "notes": "List the two motions on two fingers."
+  },
+  {
+   "id": "C02",
+   "tier": "CORE",
+   "start_sec": 90.1,
+   "end_sec": 95.7,
+   "spoken_en": "Can you see how the Earth is spinning around its axis? This movement is called rotation.",
+   "caption_ur": "کیا آپ دیکھ سکتے ہیں کہ زمین اپنے محور پر کیسے گھوم رہی ہے؟ اس حرکت کو محوری گردش کہتے ہیں۔",
+   "glosses": [
+    "LOOK",
+    "EARTH",
+    "AXIS",
+    "CL:SPHERE-SPIN",
+    "THIS",
+    "MOVE",
+    "NAME",
+    "FS:ROTATION",
+    "ROTATE"
+   ],
+   "gloss_line": "LOOK | EARTH AXIS CL:SPHERE-SPIN | THIS MOVE NAME FS:ROTATION ROTATE",
+   "notes": "Fingerspell ROTATION once, then link it to the sign ROTATE."
+  },
+  {
+   "id": "C03",
+   "tier": "CORE",
+   "start_sec": 96.7,
+   "end_sec": 101.0,
+   "spoken_en": "The Earth spins around an imaginary line, which passes through the poles.",
+   "caption_ur": "زمین ایک خیالی لکیر کے گرد گھومتی ہے جو دونوں قطبوں سے گزرتی ہے۔",
+   "glosses": [
+    "AXIS",
+    "WHAT",
+    "LINE",
+    "IMAGINE",
+    "NORTH-POLE",
+    "SOUTH-POLE",
+    "CL:AXIS-LINE",
+    "EARTH",
+    "CL:SPHERE-SPIN"
+   ],
+   "gloss_line": "AXIS WHAT | LINE IMAGINE | NORTH-POLE SOUTH-POLE CL:AXIS-LINE | EARTH CL:SPHERE-SPIN",
+   "notes": "WHAT as a rhetorical question (brows)."
+  },
+  {
+   "id": "C04",
+   "tier": "CORE",
+   "start_sec": 101.5,
+   "end_sec": 107.1,
+   "spoken_en": "If you look closely, you'll notice that the axis is a little inclined, almost 24 degrees.",
+   "caption_ur": "غور سے دیکھیں تو محور تھوڑا جھکا ہوا ہے، تقریباً 24 درجے۔",
+   "glosses": [
+    "LOOK",
+    "CAREFUL",
+    "AXIS",
+    "STRAIGHT",
+    "NOT",
+    "LITTLE",
+    "CL:AXIS-TILT",
+    "ABOUT",
+    "TWENTY",
+    "FOUR",
+    "DEGREE"
+   ],
+   "gloss_line": "LOOK CAREFUL | AXIS STRAIGHT NOT | LITTLE CL:AXIS-TILT | ABOUT TWENTY FOUR DEGREE",
+   "notes": "Head shake on NOT. Hold the tilted hand."
+  },
+  {
+   "id": "C05",
+   "tier": "CORE",
+   "start_sec": 107.1,
+   "end_sec": 115.2,
+   "spoken_en": "It takes planet Earth 24 hours to complete one rotation on its axis, which is the equivalent of one day.",
+   "caption_ur": "زمین کو اپنے محور پر ایک چکر مکمل کرنے میں 24 گھنٹے لگتے ہیں، جو ایک دن کے برابر ہے۔",
+   "glosses": [
+    "EARTH",
+    "ROTATE",
+    "ONE",
+    "FINISH",
+    "TWENTY",
+    "FOUR",
+    "HOUR",
+    "SAME",
+    "ONE",
+    "DAY"
+   ],
+   "gloss_line": "EARTH ROTATE ONE FINISH | TWENTY FOUR HOUR | SAME ONE DAY",
+   "notes": ""
+  },
+  {
+   "id": "C06",
+   "tier": "CORE",
+   "start_sec": 116.4,
+   "end_sec": 124.9,
+   "spoken_en": "Rotation explains day and night. It's daytime in the part of the Earth that faces the Sun, and night-time on the dark side.",
+   "caption_ur": "محوری گردش سے دن اور رات بنتے ہیں۔ زمین کا جو حصہ سورج کے سامنے ہو وہاں دن اور اندھیرے حصے پر رات ہوتی ہے۔",
+   "glosses": [
+    "DAY",
+    "NIGHT",
+    "WHY",
+    "ROTATE",
+    "SUN",
+    "IX:sun",
+    "EARTH",
+    "SIDE",
+    "SUN",
+    "CL:FACE-TOWARD",
+    "DAY",
+    "OTHER",
+    "SIDE",
+    "DARK",
+    "NIGHT"
+   ],
+   "gloss_line": "DAY NIGHT WHY | ROTATE | SUN IX:sun | EARTH SIDE SUN CL:FACE-TOWARD DAY | OTHER SIDE DARK NIGHT",
+   "notes": "Fix SUN in one place in signing space and keep it there for the whole lesson."
+  },
+  {
+   "id": "C07",
+   "tier": "CORE",
+   "start_sec": 126.1,
+   "end_sec": 133.7,
+   "spoken_en": "Do you understand? I do! Rotation means the Earth is spinning around itself. Exactly right!",
+   "caption_ur": "کیا آپ سمجھ گئے؟ محوری گردش کا مطلب ہے کہ زمین اپنے گرد گھومتی ہے۔ بالکل درست!",
+   "glosses": [
+    "UNDERSTAND",
+    "YOU",
+    "YES",
+    "ROTATE",
+    "MEAN",
+    "WHAT",
+    "EARTH",
+    "SELF",
+    "CL:SPHERE-SPIN",
+    "CORRECT"
+   ],
+   "gloss_line": "UNDERSTAND YOU | YES | ROTATE MEAN WHAT | EARTH SELF CL:SPHERE-SPIN | CORRECT",
+   "notes": "Yes/no question face on UNDERSTAND YOU."
+  },
+  {
+   "id": "C08",
+   "tier": "CORE",
+   "start_sec": 134.3,
+   "end_sec": 143.8,
+   "spoken_en": "Now I'll explain revolution. The movement of the Earth around the Sun is called revolution.",
+   "caption_ur": "اب میں مداری گردش سمجھاؤں گا۔ سورج کے گرد زمین کی حرکت کو مداری گردش کہتے ہیں۔",
+   "glosses": [
+    "NOW",
+    "REVOLVE",
+    "EXPLAIN",
+    "SUN",
+    "IX:sun",
+    "EARTH",
+    "SUN",
+    "AROUND",
+    "CL:SPHERE-ORBIT",
+    "THIS",
+    "NAME",
+    "FS:REVOLUTION",
+    "REVOLVE"
+   ],
+   "gloss_line": "NOW REVOLVE EXPLAIN | SUN IX:sun | EARTH SUN AROUND CL:SPHERE-ORBIT | THIS NAME FS:REVOLUTION REVOLVE",
+   "notes": "Do not use the dictionary sign REVOLUTION (political meaning)."
+  },
+  {
+   "id": "C09",
+   "tier": "CORE",
+   "start_sec": 143.8,
+   "end_sec": 149.8,
+   "spoken_en": "The Earth takes one whole year to go around the Sun.",
+   "caption_ur": "زمین سورج کے گرد ایک چکر ایک پورے سال میں مکمل کرتی ہے۔",
+   "glosses": [
+    "EARTH",
+    "SUN",
+    "AROUND",
+    "ONE",
+    "CL:SPHERE-ORBIT",
+    "ONE",
+    "YEAR",
+    "WHOLE"
+   ],
+   "gloss_line": "EARTH SUN AROUND ONE CL:SPHERE-ORBIT | ONE YEAR WHOLE",
+   "notes": ""
+  },
+  {
+   "id": "C10",
+   "tier": "CORE",
+   "start_sec": 149.8,
+   "end_sec": 161.3,
+   "spoken_en": "People used to think that the orbit of the Earth around the Sun was circular, but they weren't right. The orbit is elliptical.",
+   "caption_ur": "پہلے لوگ سمجھتے تھے کہ سورج کے گرد زمین کا مدار گول ہے، لیکن یہ درست نہیں تھا۔ مدار بیضوی ہے۔",
+   "glosses": [
+    "BEFORE",
+    "PEOPLE",
+    "THINK",
+    "ORBIT",
+    "CL:CIRCLE",
+    "WRONG",
+    "LOOK",
+    "ORBIT",
+    "SHAPE",
+    "OVAL",
+    "CL:OVAL"
+   ],
+   "gloss_line": "BEFORE PEOPLE THINK ORBIT CL:CIRCLE | WRONG | LOOK | ORBIT SHAPE OVAL CL:OVAL",
+   "notes": "Narrator says 'cyclical'; the caption should say circular."
+  },
+  {
+   "id": "C11",
+   "tier": "CORE",
+   "start_sec": 161.3,
+   "end_sec": 166.9,
+   "spoken_en": "Thanks to revolution and the tilt of the Earth's axis, we have four seasons: spring, summer, autumn and winter.",
+   "caption_ur": "مداری گردش اور محور کے جھکاؤ کی وجہ سے چار موسم ہوتے ہیں: بہار، گرمی، خزاں اور سردی۔",
+   "glosses": [
+    "SEASON",
+    "FOUR",
+    "WHY",
+    "REVOLVE",
+    "AXIS",
+    "CL:AXIS-TILT",
+    "SPRING",
+    "SUMMER",
+    "AUTUMN",
+    "WINTER"
+   ],
+   "gloss_line": "SEASON FOUR WHY | REVOLVE AXIS CL:AXIS-TILT | SPRING SUMMER AUTUMN WINTER",
+   "notes": "List the four seasons on four fingers."
+  },
+  {
+   "id": "C12",
+   "tier": "CORE",
+   "start_sec": 168.6,
+   "end_sec": 174.3,
+   "spoken_en": "The more a hemisphere is tilted towards the Sun, the more directly the sunlight reaches the Earth's surface.",
+   "caption_ur": "جو نصف کرہ سورج کی طرف زیادہ جھکا ہو، وہاں سورج کی روشنی زیادہ سیدھی پڑتی ہے۔",
+   "glosses": [
+    "HEMISPHERE",
+    "CL:EARTH-HALF",
+    "HALF",
+    "SUN",
+    "TOWARD",
+    "CL:AXIS-TILT",
+    "SUN",
+    "LIGHT",
+    "STRAIGHT",
+    "MORE",
+    "CL:RAYS-HIT"
+   ],
+   "gloss_line": "HEMISPHERE CL:EARTH-HALF | HALF SUN TOWARD CL:AXIS-TILT | SUN LIGHT STRAIGHT MORE CL:RAYS-HIT",
+   "notes": "Show the half with a flat hand cutting the sphere."
+  },
+  {
+   "id": "C13",
+   "tier": "CORE",
+   "start_sec": 174.9,
+   "end_sec": 177.2,
+   "spoken_en": "It's warmer, and that's why it's summertime.",
+   "caption_ur": "وہاں زیادہ گرمی ہوتی ہے، اس لیے وہاں موسم گرما ہوتا ہے۔",
+   "glosses": [
+    "THERE",
+    "HEAT",
+    "MORE",
+    "SO",
+    "SUMMER"
+   ],
+   "gloss_line": "THERE HEAT MORE | SO SUMMER",
+   "notes": ""
+  },
+  {
+   "id": "C14",
+   "tier": "CORE",
+   "start_sec": 177.7,
+   "end_sec": 186.2,
+   "spoken_en": "The other hemisphere is tilted less, so sunlight is less direct. That's why it's colder and it's wintertime.",
+   "caption_ur": "دوسرا نصف کرہ کم جھکا ہوتا ہے، اس لیے روشنی کم سیدھی پڑتی ہے۔ وہاں سردی ہوتی ہے۔",
+   "glosses": [
+    "OTHER",
+    "HALF",
+    "SUN",
+    "AWAY",
+    "CL:AXIS-TILT",
+    "SUN",
+    "LIGHT",
+    "STRAIGHT",
+    "LESS",
+    "CL:RAYS-SLANT",
+    "COLD",
+    "SO",
+    "WINTER"
+   ],
+   "gloss_line": "OTHER HALF | SUN AWAY CL:AXIS-TILT | SUN LIGHT STRAIGHT LESS CL:RAYS-SLANT | COLD SO WINTER",
+   "notes": ""
+  },
+  {
+   "id": "C15",
+   "tier": "CORE",
+   "start_sec": 186.7,
+   "end_sec": 192.6,
+   "spoken_en": "Here it's summertime in the Northern Hemisphere and wintertime in the Southern Hemisphere.",
+   "caption_ur": "یہاں شمالی نصف کرے میں گرمی اور جنوبی نصف کرے میں سردی ہے۔",
+   "glosses": [
+    "NOW",
+    "LOOK",
+    "NORTH",
+    "HEMISPHERE",
+    "SUMMER",
+    "SOUTH",
+    "HEMISPHERE",
+    "WINTER"
+   ],
+   "gloss_line": "NOW LOOK | NORTH HEMISPHERE SUMMER | SOUTH HEMISPHERE WINTER",
+   "notes": "North high in signing space, South low."
+  },
+  {
+   "id": "C16",
+   "tier": "CORE",
+   "start_sec": 193.4,
+   "end_sec": 195.9,
+   "spoken_en": "The opposite will happen in six months.",
+   "caption_ur": "چھ مہینے بعد اس کا الٹ ہوگا۔",
+   "glosses": [
+    "SIX",
+    "MONTH",
+    "AFTER",
+    "OPPOSITE"
+   ],
+   "gloss_line": "SIX MONTH AFTER | OPPOSITE",
+   "notes": ""
+  },
+  {
+   "id": "C17",
+   "tier": "CORE",
+   "start_sec": 196.4,
+   "end_sec": 208.0,
+   "spoken_en": "Sunlight will reach the Southern Hemisphere more directly and it will be summer there, while in the Northern Hemisphere it will be winter.",
+   "caption_ur": "تب جنوبی نصف کرے پر روشنی زیادہ سیدھی پڑے گی اور وہاں گرمی ہوگی، جبکہ شمالی نصف کرے میں سردی ہوگی۔",
+   "glosses": [
+    "SOUTH",
+    "HEMISPHERE",
+    "SUN",
+    "LIGHT",
+    "STRAIGHT",
+    "CL:RAYS-HIT",
+    "SUMMER",
+    "NORTH",
+    "HEMISPHERE",
+    "WINTER"
+   ],
+   "gloss_line": "SOUTH HEMISPHERE SUN LIGHT STRAIGHT CL:RAYS-HIT SUMMER | NORTH HEMISPHERE WINTER",
+   "notes": "Mirror the positions used in C15."
+  },
+  {
+   "id": "C18",
+   "tier": "CORE",
+   "start_sec": 208.0,
+   "end_sec": 220.3,
+   "spoken_en": "The revolution of the Earth around the Sun doesn't take exactly 365 days, but 365 days and 6 hours. There are leap years, which have one more day: 366 days.",
+   "caption_ur": "سورج کے گرد زمین کا چکر پورے 365 دن کا نہیں بلکہ 365 دن اور 6 گھنٹے کا ہوتا ہے۔ لیپ سال میں ایک دن زیادہ یعنی 366 دن ہوتے ہیں۔",
+   "glosses": [
+    "EARTH",
+    "SUN",
+    "AROUND",
+    "THREE",
+    "HUNDRED",
+    "SIXTY",
+    "FIVE",
+    "DAY",
+    "ONLY",
+    "NOT",
+    "MORE",
+    "SIX",
+    "HOUR",
+    "FS:LEAP",
+    "YEAR",
+    "ONE",
+    "DAY",
+    "MORE",
+    "THREE",
+    "HUNDRED",
+    "SIXTY",
+    "SIX",
+    "DAY"
+   ],
+   "gloss_line": "EARTH SUN AROUND | THREE HUNDRED SIXTY FIVE DAY ONLY NOT | MORE SIX HOUR | FS:LEAP YEAR | ONE DAY MORE | THREE HUNDRED SIXTY SIX DAY",
+   "notes": "Numbers are built from separate number signs. A PSL reviewer should confirm number formation."
+  },
+  {
+   "id": "C19",
+   "tier": "CORE",
+   "start_sec": 220.3,
+   "end_sec": 225.4,
+   "spoken_en": "That's why every four years, February has one more day, day 29.",
+   "caption_ur": "اسی لیے ہر چار سال بعد فروری میں ایک دن زیادہ، یعنی 29 تاریخ ہوتی ہے۔",
+   "glosses": [
+    "FOUR",
+    "YEAR",
+    "EVERY",
+    "FEBRUARY",
+    "ONE",
+    "DAY",
+    "MORE",
+    "TWENTY",
+    "NINE"
+   ],
+   "gloss_line": "FOUR YEAR EVERY | FEBRUARY ONE DAY MORE | TWENTY NINE",
+   "notes": ""
+  },
+  {
+   "id": "S06",
+   "tier": "STORY",
+   "start_sec": 226.8,
+   "end_sec": 252.6,
+   "spoken_en": "So these calculations mean that planet Earth is doomed? The asteroid will hit in one minute! Wait, did you count that this is a leap year? The Earth is saved! The asteroid will pass close by without hitting it, all thanks to the leap year.",
+   "caption_ur": "",
+   "glosses": [
+    "EARTH",
+    "DANGER",
+    "ASTEROID",
+    "ONE",
+    "MINUTE",
+    "HIT",
+    "WAIT",
+    "NOW",
+    "FS:LEAP",
+    "YEAR",
+    "REMEMBER",
+    "EARTH",
+    "SAVE",
+    "ASTEROID",
+    "NEAR",
+    "PASS",
+    "HIT",
+    "NOT"
+   ],
+   "gloss_line": "EARTH DANGER | ASTEROID ONE MINUTE HIT | WAIT | NOW FS:LEAP YEAR REMEMBER | EARTH SAVE | ASTEROID NEAR PASS HIT NOT",
+   "notes": "Fear, then relief on the face."
+  },
+  {
+   "id": "S07",
+   "tier": "STORY",
+   "start_sec": 286.2,
+   "end_sec": 314.0,
+   "spoken_en": "Sorry for taking you without notice, but there's an emergency. I have an exam tomorrow about eclipses. Can you explain them to me? A few days ago we learned about eclipses in class. Pay close attention.",
+   "caption_ur": "",
+   "glosses": [
+    "SORRY",
+    "EMERGENCY",
+    "TOMORROW",
+    "MY",
+    "EXAM",
+    "TOPIC",
+    "ECLIPSE",
+    "YOU",
+    "EXPLAIN",
+    "WE",
+    "CLASS",
+    "ECLIPSE",
+    "LEARN",
+    "FINISH",
+    "LOOK",
+    "CAREFUL"
+   ],
+   "gloss_line": "SORRY | EMERGENCY | TOMORROW MY EXAM | TOPIC ECLIPSE | YOU EXPLAIN | WE CLASS ECLIPSE LEARN FINISH | LOOK CAREFUL",
+   "notes": "Request face on YOU EXPLAIN."
+  },
+  {
+   "id": "C20",
+   "tier": "CORE",
+   "start_sec": 314.1,
+   "end_sec": 319.0,
+   "spoken_en": "Sometimes the Sun, the Earth and the Moon line up together, forming an eclipse.",
+   "caption_ur": "کبھی کبھی سورج، زمین اور چاند ایک سیدھ میں آ جاتے ہیں اور گرہن لگتا ہے۔",
+   "glosses": [
+    "SOMETIMES",
+    "SUN",
+    "EARTH",
+    "MOON",
+    "CL:LINE-UP",
+    "ECLIPSE",
+    "HAPPEN"
+   ],
+   "gloss_line": "SOMETIMES SUN EARTH MOON CL:LINE-UP | ECLIPSE HAPPEN",
+   "notes": "Place the three bodies one by one on a single line."
+  },
+  {
+   "id": "C21",
+   "tier": "CORE",
+   "start_sec": 319.9,
+   "end_sec": 328.8,
+   "spoken_en": "From Earth we can see two types of eclipses: a solar eclipse and a lunar eclipse.",
+   "caption_ur": "زمین سے ہم دو قسم کے گرہن دیکھ سکتے ہیں: سورج گرہن اور چاند گرہن۔",
+   "glosses": [
+    "EARTH",
+    "FROM",
+    "ECLIPSE",
+    "CATEGORY",
+    "TWO",
+    "WE",
+    "SEE",
+    "SUN",
+    "ECLIPSE",
+    "LUNAR-ECLIPSE"
+   ],
+   "gloss_line": "EARTH FROM ECLIPSE CATEGORY TWO WE SEE | SUN ECLIPSE | LUNAR-ECLIPSE",
+   "notes": "List on two fingers."
+  },
+  {
+   "id": "C22",
+   "tier": "CORE",
+   "start_sec": 329.9,
+   "end_sec": 331.8,
+   "spoken_en": "I'll tell you about it step by step.",
+   "caption_ur": "میں آپ کو قدم بہ قدم بتاتا ہوں۔",
+   "glosses": [
+    "EXPLAIN",
+    "ONE",
+    "TWO",
+    "CL:STEPS"
+   ],
+   "gloss_line": "EXPLAIN ONE TWO CL:STEPS",
+   "notes": ""
+  },
+  {
+   "id": "C23",
+   "tier": "CORE",
+   "start_sec": 333.1,
+   "end_sec": 341.0,
+   "spoken_en": "A solar eclipse happens when the Moon comes between the Earth and the Sun, blocking part of the sunlight, or even the entire Sun.",
+   "caption_ur": "سورج گرہن تب ہوتا ہے جب چاند زمین اور سورج کے درمیان آ کر سورج کی کچھ یا ساری روشنی روک لیتا ہے۔",
+   "glosses": [
+    "SUN",
+    "ECLIPSE",
+    "HOW",
+    "SUN",
+    "IX:sun",
+    "EARTH",
+    "IX:earth",
+    "MOON",
+    "MIDDLE",
+    "CL:COME-BETWEEN",
+    "SUN",
+    "LIGHT",
+    "SOME",
+    "CL:BLOCK",
+    "SOMETIMES",
+    "SUN",
+    "ALL",
+    "CL:BLOCK"
+   ],
+   "gloss_line": "SUN ECLIPSE HOW | SUN IX:sun EARTH IX:earth | MOON MIDDLE CL:COME-BETWEEN | SUN LIGHT SOME CL:BLOCK | SOMETIMES SUN ALL CL:BLOCK",
+   "notes": ""
+  },
+  {
+   "id": "C24",
+   "tier": "CORE",
+   "start_sec": 343.5,
+   "end_sec": 353.3,
+   "spoken_en": "During daytime the Moon moves in front of the Sun and covers it. From Earth we see something like a ring of light.",
+   "caption_ur": "دن کے وقت چاند سورج کے سامنے آ کر اسے ڈھانپ لیتا ہے۔ زمین سے روشنی کا ایک حلقہ سا نظر آتا ہے۔",
+   "glosses": [
+    "DAY",
+    "MOON",
+    "SUN",
+    "CL:COVER-IN-FRONT",
+    "EARTH",
+    "FROM",
+    "SEE",
+    "LIGHT",
+    "CL:RING",
+    "SAME"
+   ],
+   "gloss_line": "DAY MOON SUN CL:COVER-IN-FRONT | EARTH FROM SEE | LIGHT CL:RING SAME",
+   "notes": "The ring is a classifier, not the dictionary sign for a finger ring."
+  },
+  {
+   "id": "C25",
+   "tier": "CORE",
+   "start_sec": 354.0,
+   "end_sec": 360.6,
+   "spoken_en": "It's very important: to watch a solar eclipse you must protect your eyes with special glasses.",
+   "caption_ur": "بہت ضروری بات: سورج گرہن دیکھنے کے لیے خاص عینک سے آنکھوں کی حفاظت کرنا لازمی ہے۔",
+   "glosses": [
+    "IMPORTANT",
+    "SUN",
+    "ECLIPSE",
+    "SEE",
+    "EYE",
+    "PROTECT",
+    "MUST",
+    "SPECIAL",
+    "GLASSES",
+    "WEAR"
+   ],
+   "gloss_line": "IMPORTANT | SUN ECLIPSE SEE | EYE PROTECT MUST | SPECIAL GLASSES WEAR",
+   "notes": "Strong brows and firm head nod for MUST. Caption adds 'solar'."
+  },
+  {
+   "id": "C26",
+   "tier": "CORE",
+   "start_sec": 362.6,
+   "end_sec": 369.0,
+   "spoken_en": "CORRECTED: During a lunar eclipse the Earth comes between the Sun and the Moon, blocking the Sun's rays from reaching the Moon.",
+   "caption_ur": "چاند گرہن میں زمین سورج اور چاند کے درمیان آ جاتی ہے اور سورج کی روشنی چاند تک نہیں پہنچنے دیتی۔",
+   "glosses": [
+    "LUNAR-ECLIPSE",
+    "HOW",
+    "SUN",
+    "IX:sun",
+    "MOON",
+    "IX:moon",
+    "EARTH",
+    "MIDDLE",
+    "CL:COME-BETWEEN",
+    "SUN",
+    "LIGHT",
+    "MOON",
+    "CL:BLOCK",
+    "REACH",
+    "NOT"
+   ],
+   "gloss_line": "LUNAR-ECLIPSE HOW | SUN IX:sun MOON IX:moon | EARTH MIDDLE CL:COME-BETWEEN | SUN LIGHT MOON CL:BLOCK REACH NOT",
+   "notes": "Narration says rays are blocked from reaching the EARTH. The video's own diagram and recap show the Moon. Sign the correct version."
+  },
+  {
+   "id": "C27",
+   "tier": "CORE",
+   "start_sec": 369.0,
+   "end_sec": 376.0,
+   "spoken_en": "A shadow forms, the Moon becomes dark and its colour changes to red.",
+   "caption_ur": "سایہ بنتا ہے، چاند تاریک ہو جاتا ہے اور اس کا رنگ سرخ ہو جاتا ہے۔",
+   "glosses": [
+    "EARTH",
+    "SHADOW",
+    "MOON",
+    "CL:SHADOW-FALL",
+    "MOON",
+    "DARK",
+    "COLOUR",
+    "CHANGE",
+    "RED"
+   ],
+   "gloss_line": "EARTH SHADOW MOON CL:SHADOW-FALL | MOON DARK | COLOUR CHANGE RED",
+   "notes": ""
+  },
+  {
+   "id": "C28",
+   "tier": "CORE",
+   "start_sec": 376.3,
+   "end_sec": 378.7,
+   "spoken_en": "This is known as a blood moon.",
+   "caption_ur": "اسے بلڈ مون یعنی خونی چاند کہتے ہیں۔",
+   "glosses": [
+    "THIS",
+    "NAME",
+    "BLOOD",
+    "MOON"
+   ],
+   "gloss_line": "THIS NAME BLOOD MOON",
+   "notes": ""
+  },
+  {
+   "id": "S08",
+   "tier": "STORY",
+   "start_sec": 380.3,
+   "end_sec": 389.7,
+   "spoken_en": "And that's all about eclipses! Very interesting, isn't it? Read me what you wrote, to make sure you understood well.",
+   "caption_ur": "",
+   "glosses": [
+    "ECLIPSE",
+    "EXPLAIN",
+    "FINISH",
+    "INTERESTING",
+    "YOU",
+    "WRITE",
+    "READ",
+    "UNDERSTAND",
+    "CHECK"
+   ],
+   "gloss_line": "ECLIPSE EXPLAIN FINISH | INTERESTING | YOU WRITE READ | UNDERSTAND CHECK",
+   "notes": "Bridge into the recap."
+  },
+  {
+   "id": "C29",
+   "tier": "CORE",
+   "start_sec": 390.4,
+   "end_sec": 398.4,
+   "spoken_en": "Recap: an eclipse happens when the Earth, Sun and Moon line up. We can see two different types from the Earth.",
+   "caption_ur": "خلاصہ: جب زمین، سورج اور چاند ایک سیدھ میں آئیں تو گرہن ہوتا ہے۔ زمین سے دو مختلف قسم کے گرہن نظر آتے ہیں۔",
+   "glosses": [
+    "ECLIPSE",
+    "WHEN",
+    "EARTH",
+    "SUN",
+    "MOON",
+    "CL:LINE-UP",
+    "EARTH",
+    "FROM",
+    "SEE",
+    "DIFFERENT",
+    "TWO"
+   ],
+   "gloss_line": "ECLIPSE WHEN | EARTH SUN MOON CL:LINE-UP | EARTH FROM SEE DIFFERENT TWO",
+   "notes": ""
+  },
+  {
+   "id": "C30",
+   "tier": "CORE",
+   "start_sec": 399.2,
+   "end_sec": 404.7,
+   "spoken_en": "A solar eclipse: the Moon comes between the Sun and the Earth, and its shadow covers part of the Earth's surface.",
+   "caption_ur": "سورج گرہن: چاند سورج اور زمین کے درمیان آتا ہے اور اس کا سایہ زمین کی سطح پر پڑتا ہے۔",
+   "glosses": [
+    "SUN",
+    "ECLIPSE",
+    "MOON",
+    "MIDDLE",
+    "CL:COME-BETWEEN",
+    "MOON",
+    "SHADOW",
+    "EARTH",
+    "CL:SHADOW-FALL"
+   ],
+   "gloss_line": "SUN ECLIPSE | MOON MIDDLE CL:COME-BETWEEN | MOON SHADOW EARTH CL:SHADOW-FALL",
+   "notes": ""
+  },
+  {
+   "id": "C31",
+   "tier": "CORE",
+   "start_sec": 407.1,
+   "end_sec": 415.8,
+   "spoken_en": "A lunar eclipse: the Earth comes between the Sun and the Moon, its shadow covers the Moon, and the Moon turns copper red.",
+   "caption_ur": "چاند گرہن: زمین سورج اور چاند کے درمیان آتی ہے، اس کا سایہ چاند پر پڑتا ہے اور چاند تانبے جیسا سرخ ہو جاتا ہے۔",
+   "glosses": [
+    "LUNAR-ECLIPSE",
+    "EARTH",
+    "MIDDLE",
+    "CL:COME-BETWEEN",
+    "EARTH",
+    "SHADOW",
+    "MOON",
+    "CL:SHADOW-FALL",
+    "MOON",
+    "COLOUR",
+    "CHANGE",
+    "RED"
+   ],
+   "gloss_line": "LUNAR-ECLIPSE | EARTH MIDDLE CL:COME-BETWEEN | EARTH SHADOW MOON CL:SHADOW-FALL | MOON COLOUR CHANGE RED",
+   "notes": ""
+  },
+  {
+   "id": "S09",
+   "tier": "STORY",
+   "start_sec": 418.9,
+   "end_sec": 431.0,
+   "spoken_en": "That's amazing! You'll pass with flying colours. I need to go, I have a lot of studying to do. You're very welcome!",
+   "caption_ur": "",
+   "glosses": [
+    "WOW",
+    "YOU",
+    "EXAM",
+    "PASS",
+    "GO",
+    "MUST",
+    "STUDY",
+    "MORE",
+    "WELCOME"
+   ],
+   "gloss_line": "WOW | YOU EXAM PASS | GO MUST | STUDY MORE | WELCOME",
+   "notes": "Subscribe message after this is not signed."
+  }
+ ],
+ "signs": {
+  "EARTH": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": "No 'Earth' entry in the dictionary search. Most used word of the lesson. Ask the signer first; fallbacks are 'world' or 'globe'."
+  },
+  "NOT": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": "Can be carried by head shake; confirm the manual sign."
+  },
+  "THIS": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": "Pointing."
+  },
+  "HALF": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": ""
+  },
+  "OTHER": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": ""
+  },
+  "SIDE": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": "Pointing may be enough."
+  },
+  "SO": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": ""
+  },
+  "AWAY": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": ""
+  },
+  "DEGREE": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": "Only university degrees are listed."
+  },
+  "IMPORTANT": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": ""
+  },
+  "LITTLE": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": ""
+  },
+  "MEAN": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": ""
+  },
+  "MUST": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": ""
+  },
+  "REACH": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": "Classifier of rays hitting may be enough."
+  },
+  "SELF": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": ""
+  },
+  "THERE": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": "Pointing."
+  },
+  "WE": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": "Pointing."
+  },
+  "YOU": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": "Pointing."
+  },
+  "DANGER": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": ""
+  },
+  "EXAM": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": ""
+  },
+  "FAR-PASS": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": "Classifier is likely enough."
+  },
+  "HIT": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": ""
+  },
+  "MARKS": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": ""
+  },
+  "MY": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": "Pointing or possessive hand."
+  },
+  "SAVE": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": ""
+  },
+  "TIME": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": ""
+  },
+  "TOPIC": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": ""
+  },
+  "WAIT": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": ""
+  },
+  "WASTE": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": ""
+  },
+  "WOW": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": "Facial expression."
+  },
+  "YOUR": {
+   "status": "MISSING",
+   "title": "",
+   "urdu": "",
+   "cat": "",
+   "url": "",
+   "note": "Pointing or possessive hand."
+  },
+  "LIGHT": {
+   "status": "SUBSTITUTE",
+   "title": "illumination",
+   "urdu": "روشنی",
+   "cat": "automobile",
+   "url": "https://psl.org.pk/dictionary/76-automobile/6059-illumination",
+   "note": "Do not use 'Light' under colours: that means a pale shade."
+  },
+  "LOOK": {
+   "status": "SUBSTITUTE",
+   "title": "See",
+   "urdu": "دیکهنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/8102-see",
+   "note": "Use SEE."
+  },
+  "COLOUR": {
+   "status": "SUBSTITUTE",
+   "title": "color",
+   "urdu": "رنگ کرنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/4908-color",
+   "note": "Dictionary sign is the verb 'to colour'. Confirm for the noun."
+  },
+  "ABOUT": {
+   "status": "SUBSTITUTE",
+   "title": "Almost",
+   "urdu": "تقریبا",
+   "cat": "adverbs",
+   "url": "https://psl.org.pk/dictionary/2-adverbs/210-almost",
+   "note": "Meaning is 'approximately': use ALMOST. 'about' in the dictionary means 'concerning'."
+  },
+  "CATEGORY": {
+   "status": "SUBSTITUTE",
+   "title": "category",
+   "urdu": "قسم",
+   "cat": "nouns-general",
+   "url": "https://psl.org.pk/dictionary/57-nouns-general/3258-category",
+   "note": "Use for 'type'. The dictionary 'type' means typing, 'kind' means kind-hearted."
+  },
+  "CORRECT": {
+   "status": "SUBSTITUTE",
+   "title": "correct",
+   "urdu": "درست کرنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/4938-correct",
+   "note": "Dictionary sign is the verb 'to correct'. Confirm for 'that is right'."
+  },
+  "IMAGINE": {
+   "status": "SUBSTITUTE",
+   "title": "fantasy",
+   "urdu": "تصور",
+   "cat": "nouns-general",
+   "url": "https://psl.org.pk/dictionary/57-nouns-general/3397-fantasy",
+   "note": "Urdu label 'tasawwur'. Confirm for 'imaginary'."
+  },
+  "SEASON": {
+   "status": "SUBSTITUTE",
+   "title": "season",
+   "urdu": "سیزن",
+   "cat": "media",
+   "url": "https://psl.org.pk/dictionary/54-media/3058-season",
+   "note": "Listed under media. Confirm it also means a season of the year, or use the weather sign."
+  },
+  "PASS": {
+   "status": "SUBSTITUTE",
+   "title": "pass",
+   "urdu": "گزارنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5149-pass",
+   "note": "Dictionary meaning is to spend or pass time. Confirm."
+  },
+  "SORRY": {
+   "status": "SUBSTITUTE",
+   "title": "sorry",
+   "urdu": "پشیمان",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5886-sorry",
+   "note": "Dictionary meaning is closer to 'ashamed'. Confirm."
+  },
+  "SUN": {
+   "status": "FOUND",
+   "title": "sun",
+   "urdu": "سورج",
+   "cat": "space",
+   "url": "https://psl.org.pk/dictionary/67-space/4468-sun",
+   "note": ""
+  },
+  "MOON": {
+   "status": "FOUND",
+   "title": "moon",
+   "urdu": "چاند",
+   "cat": "space",
+   "url": "https://psl.org.pk/dictionary/67-space/4458-moon",
+   "note": ""
+  },
+  "DAY": {
+   "status": "FOUND",
+   "title": "day",
+   "urdu": "دن",
+   "cat": "calendar-time",
+   "url": "https://psl.org.pk/dictionary/22-calendar-time/1157-day",
+   "note": ""
+  },
+  "ECLIPSE": {
+   "status": "FOUND",
+   "title": "eclipse",
+   "urdu": "گرہن",
+   "cat": "space",
+   "url": "https://psl.org.pk/dictionary/67-space/4451-eclipse",
+   "note": ""
+  },
+  "ONE": {
+   "status": "FOUND",
+   "title": "One",
+   "urdu": "ایک",
+   "cat": "numbers",
+   "url": "https://psl.org.pk/dictionary/58-numbers/6006-one",
+   "note": ""
+  },
+  "HEMISPHERE": {
+   "status": "FOUND",
+   "title": "hemisphere",
+   "urdu": "نصف کُرہ زمین",
+   "cat": "geography",
+   "url": "https://psl.org.pk/dictionary/39-geography/2091-hemisphere",
+   "note": ""
+  },
+  "MORE": {
+   "status": "FOUND",
+   "title": "more",
+   "urdu": "اور",
+   "cat": "pronouns",
+   "url": "https://psl.org.pk/dictionary/63-pronouns/4107-more",
+   "note": ""
+  },
+  "ROTATE": {
+   "status": "FOUND",
+   "title": "rotate",
+   "urdu": "گَردِش",
+   "cat": "science",
+   "url": "https://psl.org.pk/dictionary/64-science/4238-rotate",
+   "note": ""
+  },
+  "AXIS": {
+   "status": "FOUND",
+   "title": "axis",
+   "urdu": "محوَر",
+   "cat": "science",
+   "url": "https://psl.org.pk/dictionary/64-science/4140-axis",
+   "note": ""
+  },
+  "FOUR": {
+   "status": "FOUND",
+   "title": "Four",
+   "urdu": "چار",
+   "cat": "numbers",
+   "url": "https://psl.org.pk/dictionary/58-numbers/8032-four",
+   "note": ""
+  },
+  "MIDDLE": {
+   "status": "FOUND",
+   "title": "middle",
+   "urdu": "درمیان میں",
+   "cat": "prepositions",
+   "url": "https://psl.org.pk/dictionary/61-prepositions/3886-middle",
+   "note": ""
+  },
+  "REVOLVE": {
+   "status": "FOUND",
+   "title": "revolve",
+   "urdu": "گھومنا",
+   "cat": "science",
+   "url": "https://psl.org.pk/dictionary/64-science/4236-revolve",
+   "note": "Not the sign titled 'revolution', which means a political revolution."
+  },
+  "SEE": {
+   "status": "FOUND",
+   "title": "See",
+   "urdu": "دیکهنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/8102-see",
+   "note": ""
+  },
+  "STRAIGHT": {
+   "status": "FOUND",
+   "title": "straight",
+   "urdu": "سیدھا",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5899-straight",
+   "note": ""
+  },
+  "SUMMER": {
+   "status": "FOUND",
+   "title": "summer",
+   "urdu": "موسم گرما",
+   "cat": "weather",
+   "url": "https://psl.org.pk/dictionary/73-weather/5388-summer",
+   "note": ""
+  },
+  "TWO": {
+   "status": "FOUND",
+   "title": "two",
+   "urdu": "دو",
+   "cat": "numbers",
+   "url": "https://psl.org.pk/dictionary/58-numbers/7775-two",
+   "note": ""
+  },
+  "WINTER": {
+   "status": "FOUND",
+   "title": "winter",
+   "urdu": "سردی",
+   "cat": "weather",
+   "url": "https://psl.org.pk/dictionary/73-weather/5409-winter",
+   "note": ""
+  },
+  "AROUND": {
+   "status": "FOUND",
+   "title": "around",
+   "urdu": "کے ارد گرد",
+   "cat": "prepositions",
+   "url": "https://psl.org.pk/dictionary/61-prepositions/3868-around",
+   "note": ""
+  },
+  "FROM": {
+   "status": "FOUND",
+   "title": "from",
+   "urdu": "سے",
+   "cat": "prepositions",
+   "url": "https://psl.org.pk/dictionary/61-prepositions/3882-from",
+   "note": ""
+  },
+  "LUNAR-ECLIPSE": {
+   "status": "FOUND",
+   "title": "lunar eclipse",
+   "urdu": "چاند گرہن",
+   "cat": "science",
+   "url": "https://psl.org.pk/dictionary/64-science/4200-lunar-eclipse",
+   "note": ""
+  },
+  "NAME": {
+   "status": "FOUND",
+   "title": "name",
+   "urdu": "نام",
+   "cat": "banking",
+   "url": "https://psl.org.pk/dictionary/12-banking/600-name",
+   "note": ""
+  },
+  "SAME": {
+   "status": "FOUND",
+   "title": "Same",
+   "urdu": "ایک جیسا",
+   "cat": "adverbs",
+   "url": "https://psl.org.pk/dictionary/2-adverbs/8056-same",
+   "note": ""
+  },
+  "SHADOW": {
+   "status": "FOUND",
+   "title": "shadow",
+   "urdu": "سایہ",
+   "cat": "nouns-general",
+   "url": "https://psl.org.pk/dictionary/57-nouns-general/3635-shadow",
+   "note": ""
+  },
+  "SIX": {
+   "status": "FOUND",
+   "title": "Six",
+   "urdu": "چھ",
+   "cat": "numbers",
+   "url": "https://psl.org.pk/dictionary/58-numbers/8033-six",
+   "note": ""
+  },
+  "TWENTY": {
+   "status": "FOUND",
+   "title": "20",
+   "urdu": "بیس",
+   "cat": "numbers",
+   "url": "https://psl.org.pk/dictionary/58-numbers/3703-20",
+   "note": ""
+  },
+  "YEAR": {
+   "status": "FOUND",
+   "title": "year",
+   "urdu": "سال",
+   "cat": "calendar-time",
+   "url": "https://psl.org.pk/dictionary/22-calendar-time/1199-year",
+   "note": ""
+  },
+  "ALL": {
+   "status": "FOUND",
+   "title": "all",
+   "urdu": "سب",
+   "cat": "pronouns",
+   "url": "https://psl.org.pk/dictionary/63-pronouns/4092-all",
+   "note": ""
+  },
+  "CHANGE": {
+   "status": "FOUND",
+   "title": "Change",
+   "urdu": "تبدیلی",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/8094-change",
+   "note": ""
+  },
+  "DARK": {
+   "status": "FOUND",
+   "title": "dark",
+   "urdu": "تاریک",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5525-dark",
+   "note": ""
+  },
+  "EXPLAIN": {
+   "status": "FOUND",
+   "title": "explain",
+   "urdu": "واضح کرنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5030-explain",
+   "note": ""
+  },
+  "HOUR": {
+   "status": "FOUND",
+   "title": "hour",
+   "urdu": "گھنٹہ",
+   "cat": "calendar-time",
+   "url": "https://psl.org.pk/dictionary/22-calendar-time/1164-hour",
+   "note": ""
+  },
+  "HOW": {
+   "status": "FOUND",
+   "title": "how?",
+   "urdu": "کیسے؟",
+   "cat": "sentences",
+   "url": "https://psl.org.pk/dictionary/65-sentences/4324-how",
+   "note": ""
+  },
+  "HUNDRED": {
+   "status": "FOUND",
+   "title": "100",
+   "urdu": "سو",
+   "cat": "numbers",
+   "url": "https://psl.org.pk/dictionary/58-numbers/3711-100",
+   "note": ""
+  },
+  "MOVE": {
+   "status": "FOUND",
+   "title": "Move",
+   "urdu": "حرکت",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/8101-move",
+   "note": ""
+  },
+  "NIGHT": {
+   "status": "FOUND",
+   "title": "night",
+   "urdu": "رات",
+   "cat": "calendar-time",
+   "url": "https://psl.org.pk/dictionary/22-calendar-time/1178-night",
+   "note": ""
+  },
+  "NORTH": {
+   "status": "FOUND",
+   "title": "north",
+   "urdu": "شمال",
+   "cat": "geography",
+   "url": "https://psl.org.pk/dictionary/39-geography/2122-north",
+   "note": ""
+  },
+  "NOW": {
+   "status": "FOUND",
+   "title": "Now",
+   "urdu": "ابھی",
+   "cat": "adverbs",
+   "url": "https://psl.org.pk/dictionary/2-adverbs/248-now",
+   "note": ""
+  },
+  "ORBIT": {
+   "status": "FOUND",
+   "title": "orbit",
+   "urdu": "مدار",
+   "cat": "space",
+   "url": "https://psl.org.pk/dictionary/67-space/4461-orbit",
+   "note": ""
+  },
+  "RED": {
+   "status": "FOUND",
+   "title": "red",
+   "urdu": "لال",
+   "cat": "colors",
+   "url": "https://psl.org.pk/dictionary/27-colors/1448-red",
+   "note": ""
+  },
+  "SIXTY": {
+   "status": "FOUND",
+   "title": "60",
+   "urdu": "ساٹھ",
+   "cat": "numbers",
+   "url": "https://psl.org.pk/dictionary/58-numbers/3707-60",
+   "note": ""
+  },
+  "SOMETIMES": {
+   "status": "FOUND",
+   "title": "Sometimes",
+   "urdu": "کبھی کبھار",
+   "cat": "adverbs",
+   "url": "https://psl.org.pk/dictionary/2-adverbs/262-sometimes",
+   "note": ""
+  },
+  "SOUTH": {
+   "status": "FOUND",
+   "title": "south",
+   "urdu": "جنوب",
+   "cat": "geography",
+   "url": "https://psl.org.pk/dictionary/39-geography/2146-south",
+   "note": ""
+  },
+  "THREE": {
+   "status": "FOUND",
+   "title": "three",
+   "urdu": "تین",
+   "cat": "numbers",
+   "url": "https://psl.org.pk/dictionary/58-numbers/7761-three",
+   "note": ""
+  },
+  "WHAT": {
+   "status": "FOUND",
+   "title": "what?",
+   "urdu": "کیا؟",
+   "cat": "sentences",
+   "url": "https://psl.org.pk/dictionary/65-sentences/4386-what",
+   "note": ""
+  },
+  "WHY": {
+   "status": "FOUND",
+   "title": "why?",
+   "urdu": "کیوں؟",
+   "cat": "sentences",
+   "url": "https://psl.org.pk/dictionary/65-sentences/4393-why",
+   "note": ""
+  },
+  "AFTER": {
+   "status": "FOUND",
+   "title": "after",
+   "urdu": "کے بعد",
+   "cat": "calendar-time",
+   "url": "https://psl.org.pk/dictionary/22-calendar-time/1148-after",
+   "note": ""
+  },
+  "AUTUMN": {
+   "status": "FOUND",
+   "title": "autumn",
+   "urdu": "خزاں",
+   "cat": "weather",
+   "url": "https://psl.org.pk/dictionary/73-weather/5328-autumn",
+   "note": ""
+  },
+  "BEFORE": {
+   "status": "FOUND",
+   "title": "before",
+   "urdu": "سے پہلے",
+   "cat": "prepositions",
+   "url": "https://psl.org.pk/dictionary/61-prepositions/3870-before",
+   "note": ""
+  },
+  "BLOOD": {
+   "status": "FOUND",
+   "title": "Blood",
+   "urdu": "خُون",
+   "cat": "body-anatomy",
+   "url": "https://psl.org.pk/dictionary/18-body-anatomy/781-blood",
+   "note": ""
+  },
+  "CAREFUL": {
+   "status": "FOUND",
+   "title": "careful",
+   "urdu": "محتاط",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5480-careful",
+   "note": ""
+  },
+  "COLD": {
+   "status": "FOUND",
+   "title": "cold (weather)",
+   "urdu": "سرد",
+   "cat": "weather",
+   "url": "https://psl.org.pk/dictionary/73-weather/5335-cold-weather",
+   "note": ""
+  },
+  "DIFFERENT": {
+   "status": "FOUND",
+   "title": "different",
+   "urdu": "مختلف",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5538-different",
+   "note": ""
+  },
+  "EVERY": {
+   "status": "FOUND",
+   "title": "every",
+   "urdu": "سَب",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5578-every",
+   "note": ""
+  },
+  "EYE": {
+   "status": "FOUND",
+   "title": "Eye",
+   "urdu": "آنکھ",
+   "cat": "body-anatomy",
+   "url": "https://psl.org.pk/dictionary/18-body-anatomy/792-eye",
+   "note": ""
+  },
+  "FEBRUARY": {
+   "status": "FOUND",
+   "title": "February",
+   "urdu": "فروری",
+   "cat": "calendar-time",
+   "url": "https://psl.org.pk/dictionary/22-calendar-time/1161-february",
+   "note": ""
+  },
+  "FINISH": {
+   "status": "FOUND",
+   "title": "Finish",
+   "urdu": "ختم",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/8047-finish",
+   "note": ""
+  },
+  "FIVE": {
+   "status": "FOUND",
+   "title": "five",
+   "urdu": "پانچ",
+   "cat": "numbers",
+   "url": "https://psl.org.pk/dictionary/58-numbers/7426-five",
+   "note": ""
+  },
+  "GLASSES": {
+   "status": "FOUND",
+   "title": "glasses",
+   "urdu": "عینک",
+   "cat": "clothes-accessories",
+   "url": "https://psl.org.pk/dictionary/26-clothes-accessories/1373-glasses",
+   "note": ""
+  },
+  "HAPPEN": {
+   "status": "FOUND",
+   "title": "happen",
+   "urdu": "ہونا /پیش ہونا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5068-happen",
+   "note": ""
+  },
+  "HEAT": {
+   "status": "FOUND",
+   "title": "heat",
+   "urdu": "گرمی",
+   "cat": "weather",
+   "url": "https://psl.org.pk/dictionary/73-weather/5355-heat",
+   "note": ""
+  },
+  "LESS": {
+   "status": "FOUND",
+   "title": "less",
+   "urdu": "کم",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5706-less",
+   "note": ""
+  },
+  "LINE": {
+   "status": "FOUND",
+   "title": "line",
+   "urdu": "لکیر",
+   "cat": "classroom",
+   "url": "https://psl.org.pk/dictionary/24-classroom/1298-line",
+   "note": ""
+  },
+  "MONTH": {
+   "status": "FOUND",
+   "title": "month",
+   "urdu": "مہینہ",
+   "cat": "calendar-time",
+   "url": "https://psl.org.pk/dictionary/22-calendar-time/1175-month",
+   "note": ""
+  },
+  "NINE": {
+   "status": "FOUND",
+   "title": "nine",
+   "urdu": "نو",
+   "cat": "numbers",
+   "url": "https://psl.org.pk/dictionary/58-numbers/7598-nine",
+   "note": ""
+  },
+  "NORTH-POLE": {
+   "status": "FOUND",
+   "title": "North Pole",
+   "urdu": "قطب شمالی",
+   "cat": "geography",
+   "url": "https://psl.org.pk/dictionary/39-geography/2123-north-pole",
+   "note": ""
+  },
+  "ONLY": {
+   "status": "FOUND",
+   "title": "only",
+   "urdu": "صرف",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5762-only",
+   "note": ""
+  },
+  "OPPOSITE": {
+   "status": "FOUND",
+   "title": "opposite",
+   "urdu": "مُتضاد",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5765-opposite",
+   "note": ""
+  },
+  "OVAL": {
+   "status": "FOUND",
+   "title": "oval",
+   "urdu": "بیضوی",
+   "cat": "mathematics",
+   "url": "https://psl.org.pk/dictionary/53-mathematics/2992-oval",
+   "note": ""
+  },
+  "PEOPLE": {
+   "status": "FOUND",
+   "title": "people",
+   "urdu": "لوگ",
+   "cat": "family-marriage",
+   "url": "https://psl.org.pk/dictionary/32-family-marriage/1715-people",
+   "note": ""
+  },
+  "PLANET": {
+   "status": "FOUND",
+   "title": "planet",
+   "urdu": "سیارہ",
+   "cat": "space",
+   "url": "https://psl.org.pk/dictionary/67-space/4462-planet",
+   "note": ""
+  },
+  "PROTECT": {
+   "status": "FOUND",
+   "title": "protect",
+   "urdu": "بچانا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5172-protect",
+   "note": ""
+  },
+  "SHAPE": {
+   "status": "FOUND",
+   "title": "shape",
+   "urdu": "شَکَل",
+   "cat": "mathematics",
+   "url": "https://psl.org.pk/dictionary/53-mathematics/3009-shape",
+   "note": ""
+  },
+  "SOLAR-SYSTEM": {
+   "status": "FOUND",
+   "title": "Solar system",
+   "urdu": "شمسی نظام",
+   "cat": "space",
+   "url": "https://psl.org.pk/dictionary/67-space/4466-solar-system",
+   "note": ""
+  },
+  "SOME": {
+   "status": "FOUND",
+   "title": "some",
+   "urdu": "کچھ",
+   "cat": "pronouns",
+   "url": "https://psl.org.pk/dictionary/63-pronouns/4116-some",
+   "note": ""
+  },
+  "SOUTH-POLE": {
+   "status": "FOUND",
+   "title": "South Pole",
+   "urdu": "قُطب جنُوبی",
+   "cat": "geography",
+   "url": "https://psl.org.pk/dictionary/39-geography/2147-south-pole",
+   "note": ""
+  },
+  "SPECIAL": {
+   "status": "FOUND",
+   "title": "special",
+   "urdu": "خاص",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5888-special",
+   "note": ""
+  },
+  "SPRING": {
+   "status": "FOUND",
+   "title": "Spring",
+   "urdu": "بہار",
+   "cat": "calendar-time",
+   "url": "https://psl.org.pk/dictionary/22-calendar-time/1188-spring",
+   "note": ""
+  },
+  "THINK": {
+   "status": "FOUND",
+   "title": "think",
+   "urdu": "سوچنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5292-think",
+   "note": ""
+  },
+  "TOWARD": {
+   "status": "FOUND",
+   "title": "toward",
+   "urdu": "کی طرف",
+   "cat": "prepositions",
+   "url": "https://psl.org.pk/dictionary/61-prepositions/3896-toward",
+   "note": ""
+  },
+  "UNDERSTAND": {
+   "status": "FOUND",
+   "title": "understand",
+   "urdu": "سمجھنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5309-understand",
+   "note": ""
+  },
+  "WEAR": {
+   "status": "FOUND",
+   "title": "wear",
+   "urdu": "پہننا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5319-wear",
+   "note": ""
+  },
+  "WHEN": {
+   "status": "FOUND",
+   "title": "when?",
+   "urdu": "کب؟",
+   "cat": "sentences",
+   "url": "https://psl.org.pk/dictionary/65-sentences/4387-when",
+   "note": ""
+  },
+  "WHOLE": {
+   "status": "FOUND",
+   "title": "whole",
+   "urdu": "پورا",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5980-whole",
+   "note": ""
+  },
+  "WRONG": {
+   "status": "FOUND",
+   "title": "wrong",
+   "urdu": "غَلَط",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5990-wrong",
+   "note": ""
+  },
+  "YES": {
+   "status": "FOUND",
+   "title": "yes",
+   "urdu": "جی ہاں",
+   "cat": "sentences",
+   "url": "https://psl.org.pk/dictionary/65-sentences/4396-yes",
+   "note": ""
+  },
+  "ADVENTURE": {
+   "status": "FOUND",
+   "title": "adventure",
+   "urdu": "مہم جوئی",
+   "cat": "nouns-general",
+   "url": "https://psl.org.pk/dictionary/57-nouns-general/3174-adventure",
+   "note": ""
+  },
+  "ASTEROID": {
+   "status": "FOUND",
+   "title": "asteroid",
+   "urdu": "دم دار ستار",
+   "cat": "science",
+   "url": "https://psl.org.pk/dictionary/64-science/4136-asteroid",
+   "note": "Urdu label reads as 'comet'. Confirm."
+  },
+  "BIG": {
+   "status": "FOUND",
+   "title": "Big",
+   "urdu": "بڑا",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/8066-big",
+   "note": ""
+  },
+  "CHECK": {
+   "status": "FOUND",
+   "title": "check",
+   "urdu": "جانچنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/4896-check",
+   "note": ""
+  },
+  "CLASS": {
+   "status": "FOUND",
+   "title": "class",
+   "urdu": "کلاس",
+   "cat": "classroom",
+   "url": "https://psl.org.pk/dictionary/24-classroom/1277-class",
+   "note": ""
+  },
+  "COME": {
+   "status": "FOUND",
+   "title": "come",
+   "urdu": "آنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/4909-come",
+   "note": ""
+  },
+  "EMERGENCY": {
+   "status": "FOUND",
+   "title": "emergency",
+   "urdu": "هنگامی حالت",
+   "cat": "nouns-general",
+   "url": "https://psl.org.pk/dictionary/57-nouns-general/3359-emergency",
+   "note": ""
+  },
+  "FIND": {
+   "status": "FOUND",
+   "title": "find",
+   "urdu": "ڈھونڈنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5041-find",
+   "note": ""
+  },
+  "GO": {
+   "status": "FOUND",
+   "title": "go",
+   "urdu": "جانا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5059-go",
+   "note": ""
+  },
+  "HELLO": {
+   "status": "FOUND",
+   "title": "hello",
+   "urdu": "ہیلو",
+   "cat": "sentences",
+   "url": "https://psl.org.pk/dictionary/65-sentences/4309-hello",
+   "note": ""
+  },
+  "HELP": {
+   "status": "FOUND",
+   "title": "help",
+   "urdu": "مدد",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5071-help",
+   "note": ""
+  },
+  "INTERESTING": {
+   "status": "FOUND",
+   "title": "interesting",
+   "urdu": "دِلچَسپ",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5687-interesting",
+   "note": ""
+  },
+  "JOURNEY": {
+   "status": "FOUND",
+   "title": "journey",
+   "urdu": "سفر",
+   "cat": "nouns-general",
+   "url": "https://psl.org.pk/dictionary/57-nouns-general/3473-journey",
+   "note": ""
+  },
+  "KNOW": {
+   "status": "FOUND",
+   "title": "know",
+   "urdu": "جاننا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5106-know",
+   "note": ""
+  },
+  "LEARN": {
+   "status": "FOUND",
+   "title": "learn",
+   "urdu": "سیکھنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5109-learn",
+   "note": ""
+  },
+  "LUCKY": {
+   "status": "FOUND",
+   "title": "lucky",
+   "urdu": "خوش قسمت",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5718-lucky",
+   "note": ""
+  },
+  "MINUTE": {
+   "status": "FOUND",
+   "title": "minute",
+   "urdu": "مِنٹ",
+   "cat": "calendar-time",
+   "url": "https://psl.org.pk/dictionary/22-calendar-time/1173-minute",
+   "note": ""
+  },
+  "MISSION": {
+   "status": "FOUND",
+   "title": "mission",
+   "urdu": "خاص مَقصَد",
+   "cat": "nouns-general",
+   "url": "https://psl.org.pk/dictionary/57-nouns-general/3509-mission",
+   "note": ""
+  },
+  "NEAR": {
+   "status": "FOUND",
+   "title": "near",
+   "urdu": "نزدیک",
+   "cat": "prepositions",
+   "url": "https://psl.org.pk/dictionary/61-prepositions/3887-near",
+   "note": ""
+  },
+  "NEED": {
+   "status": "FOUND",
+   "title": "need",
+   "urdu": "ضرورت هونا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5134-need",
+   "note": ""
+  },
+  "NEW": {
+   "status": "FOUND",
+   "title": "new",
+   "urdu": "نیا",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5751-new",
+   "note": ""
+  },
+  "READ": {
+   "status": "FOUND",
+   "title": "read",
+   "urdu": "پڑھنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5180-read",
+   "note": ""
+  },
+  "READY": {
+   "status": "FOUND",
+   "title": "ready",
+   "urdu": "تیار",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5814-ready",
+   "note": ""
+  },
+  "REMEMBER": {
+   "status": "FOUND",
+   "title": "remember",
+   "urdu": "یاد کرنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5191-remember",
+   "note": ""
+  },
+  "STUDY": {
+   "status": "FOUND",
+   "title": "study",
+   "urdu": "پڑھائی",
+   "cat": "classroom",
+   "url": "https://psl.org.pk/dictionary/24-classroom/1320-study",
+   "note": ""
+  },
+  "TELL": {
+   "status": "FOUND",
+   "title": "tell",
+   "urdu": "بتانا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5289-tell",
+   "note": ""
+  },
+  "TEN": {
+   "status": "FOUND",
+   "title": "10",
+   "urdu": "دس",
+   "cat": "numbers",
+   "url": "https://psl.org.pk/dictionary/58-numbers/3702-10",
+   "note": ""
+  },
+  "TOMORROW": {
+   "status": "FOUND",
+   "title": "Tomorrow",
+   "urdu": "کل",
+   "cat": "calendar-time",
+   "url": "https://psl.org.pk/dictionary/22-calendar-time/8043-tomorrow",
+   "note": ""
+  },
+  "WEEK": {
+   "status": "FOUND",
+   "title": "Week",
+   "urdu": "ہفتہ",
+   "cat": "calendar-time",
+   "url": "https://psl.org.pk/dictionary/22-calendar-time/8041-week",
+   "note": ""
+  },
+  "WELCOME": {
+   "status": "FOUND",
+   "title": "welcome",
+   "urdu": "خوش آمدید",
+   "cat": "sentences",
+   "url": "https://psl.org.pk/dictionary/65-sentences/4380-welcome",
+   "note": ""
+  },
+  "WRITE": {
+   "status": "FOUND",
+   "title": "write",
+   "urdu": "لکھنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5324-write",
+   "note": ""
+  }
+ }
+}

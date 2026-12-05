@@ -1,0 +1,22 @@
+# Dictionary videos are copyright FESF: never commit or share them
+library/signs/videos/
+__pycache__/
+# made from the FESF videos
+library/motion/
+videos/*/tests/*.mp4
+*.blend1
+# lesson videos taken from YouTube, and finished videos that show them
+videos/*/source/*.mp4
+videos/*/output/*.mp4
+videos/*/source/Transcript.txt
+
+# Mixamo character files may be shared inside the team, but not published
+library/avatars/AJ/
+library/avatars/Earlier_Avatars/*.fbx
+library/avatars/Earlier_Avatars/*.blend
+videos/*/tests/*.blend
+
+# the earlier demo: dictionary clips, and the data, videos and pictures made from them
+prototype/data/source/
+prototype/data/library/
+prototype/output/

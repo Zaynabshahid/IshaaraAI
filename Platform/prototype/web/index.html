@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ishaara AI - PSL Avatar Prototype</title>
+<script type="importmap">{ "imports": { "three": "./lib/three.module.js" } }</script>
+<style>
+  :root { --bg:#0b1220; --panel:#131c2e; --panel2:#1a2540; --line:#26324d; --text:#e6ebf5; --mute:#8d9bb8;
+          --accent:#4f8cff; --ok:#34d399; --warn:#fbbf24; --bad:#f87171; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Segoe UI",system-ui,sans-serif; background:var(--bg); color:var(--text); min-height:100vh; }
+  header { padding:18px 24px 6px; display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; }
+  header h1 { font-size:1.45rem; letter-spacing:.2px; }
+  header .sub { color:var(--mute); font-size:.92rem; }
+  .banner { margin:8px 24px 0; padding:9px 14px; border:1px solid #5b4a1a; background:#2a2310; color:#f3d98b;
+            border-radius:10px; font-size:.86rem; }
+  main { padding:14px 24px 30px; max-width:1280px; margin:0 auto; }
+  .stage { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  @media (max-width:820px){ .stage{grid-template-columns:1fr} }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+  .panel h2 { font-size:.8rem; font-weight:600; color:var(--mute); text-transform:uppercase; letter-spacing:.8px;
+              padding:10px 14px; display:flex; justify-content:space-between; align-items:center; }
+  .box { position:relative; aspect-ratio:16/10; background:#000; }
+  .box video, .box canvas { position:absolute; inset:0; width:100%; height:100%; display:block; }
+  .box video { object-fit:contain; background:#111; }
+  #ov { pointer-events:none; }
+  #stage3d { background:#e9eef5; }
+  .caption { margin-top:14px; background:var(--panel2); border:1px solid var(--line); border-radius:14px; padding:14px 18px;
+             display:flex; gap:16px; align-items:center; min-height:70px; }
+  .gloss { background:var(--accent); color:#fff; font-weight:700; border-radius:8px; padding:6px 12px; letter-spacing:1px; }
+  .cap { font-size:1.18rem; line-height:1.35; }
+  .controls { margin-top:12px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  button { background:var(--panel2); color:var(--text); border:1px solid var(--line); border-radius:9px; padding:9px 14px;
+           font-size:.95rem; cursor:pointer; font-family:inherit; }
+  button:hover { border-color:var(--accent); }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#fff; font-weight:600; min-width:96px; }
+  button.on { border-color:var(--accent); background:#1c3566; }
+  .sp { flex:1; }
+  label.tg { color:var(--mute); font-size:.9rem; display:flex; gap:6px; align-items:center; cursor:pointer; }
+  .signs { margin-top:14px; display:grid; grid-template-columns:repeat(7,1fr); gap:8px; }
+  @media (max-width:820px){ .signs{grid-template-columns:repeat(4,1fr)} }
+  .sign { background:var(--panel); border:1px solid var(--line); border-radius:11px; padding:9px 8px; text-align:center; cursor:pointer;
+          position:relative; overflow:hidden; }
+  .sign:hover { border-color:var(--accent); }
+  .sign.active { border-color:var(--accent); background:#162a52; }
+  .sign b { display:block; font-size:.92rem; letter-spacing:.6px; }
+  .sign small { color:var(--mute); font-size:.74rem; }
+  .sign .bar { position:absolute; left:0; bottom:0; height:3px; background:var(--accent); width:0; }
+  .dot { display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:4px; background:var(--mute); }
+  .dot.ok{background:var(--ok)} .dot.part{background:var(--warn)} .dot.bad{background:var(--bad)}
+  .tabs { margin-top:22px; display:flex; gap:6px; border-bottom:1px solid var(--line); }
+  .tab { padding:9px 16px; cursor:pointer; color:var(--mute); border-bottom:2px solid transparent; font-size:.95rem; }
+  .tab.active { color:var(--text); border-color:var(--accent); }
+  .pane { display:none; padding:16px 2px; }
+  .pane.active { display:block; }
+  table { width:100%; border-collapse:collapse; font-size:.88rem; }
+  th,td { padding:8px 10px; border-bottom:1px solid var(--line); text-align:right; }
+  th:first-child,td:first-child { text-align:left; }
+  th { color:var(--mute); font-weight:600; font-size:.78rem; text-transform:uppercase; letter-spacing:.5px; }
+  td.l { text-align:left; }
+  .pill { padding:2px 9px; border-radius:20px; font-size:.78rem; font-weight:600; }
+  .pill.ok{background:#0e3a2c;color:var(--ok)} .pill.part{background:#3c3010;color:var(--warn)} .pill.bad{background:#451b1b;color:var(--bad)}
+  .note { color:var(--mute); font-size:.85rem; margin-top:10px; line-height:1.5; }
+  .big { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:14px; }
+  @media (max-width:820px){ .big{grid-template-columns:repeat(2,1fr)} }
+  .stat { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px 14px; }
+  .stat .v { font-size:1.6rem; font-weight:700; } .stat .k { color:var(--mute); font-size:.8rem; margin-top:2px; }
+  .flow { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  .flow span { background:var(--panel); border:1px solid var(--line); border-radius:9px; padding:8px 12px; font-size:.88rem; }
+  .flow i { color:var(--mute); font-style:normal; }
+  #loading { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; color:#334; background:#e9eef5; font-size:.95rem; z-index:2; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Ishaara AI <span style="color:var(--mute);font-weight:400">/ PSL avatar prototype</span></h1>
+  <span class="sub">Grade 5 Science, States of Matter, 7 signs</span>
+</header>
+<div class="banner" id="fileWarn" style="display:none;background:#451b1b;border-color:#7a2a2a;color:#ffb4b4"><b>This page was opened as a file.</b> It must be opened through the local server: double-click <b>Start_Demo.bat</b> in the prototype folder (or run <code>python prototype/serve.py</code> from the Platform folder and open http://localhost:8000/prototype/web/index.html).</div>
+<div class="banner"><b>Research prototype.</b> These signs come from recorded PSL clips and have <b>not yet been checked by a PSL signer</b>. Do not treat the avatar's signs as correct PSL until they have been reviewed.</div>
+
+<main>
+  <div class="stage">
+    <section class="panel">
+      <h2><span>Real signer (source clip)</span>
+        <label class="tg"><input type="checkbox" id="tgOv" checked> show what the computer sees</label></h2>
+      <div class="box"><video id="v0" playsinline muted preload="auto"></video><video id="v1" playsinline muted preload="auto" style="opacity:0.01"></video><canvas id="ov"></canvas></div>
+    </section>
+    <section class="panel">
+      <h2><span>Ishaara avatar (3D, in the browser)</span><span id="avStatus" style="text-transform:none;letter-spacing:0"></span></h2>
+      <div class="box"><div id="loading">loading avatar...</div><canvas id="stage3d"></canvas></div>
+    </section>
+  </div>
+
+  <div class="caption"><span class="gloss" id="gloss">-</span><span class="cap" id="cap">Press play to start the lesson.</span></div>
+
+  <div class="controls">
+    <button id="prev" title="previous sign">&#9198;</button>
+    <button id="play" class="primary">&#9654; Play</button>
+    <button id="next" title="next sign">&#9197;</button>
+    <button id="sp1" class="on">1&times; speed</button>
+    <button id="sp05">0.5&times; speed</button>
+    <label class="tg"><input type="checkbox" id="tgLoop"> loop lesson</label>
+    <span class="sp"></span>
+    <span id="clock" style="color:var(--mute);font-variant-numeric:tabular-nums"></span>
+  </div>
+
+  <input type="range" id="seek" min="0" max="1000" value="0" style="width:100%;margin-top:12px;accent-color:#4f8cff">
+  <div class="signs" id="signs"></div>
+
+  <div class="tabs">
+    <div class="tab active" data-p="p1">Hand-detection results</div>
+    <div class="tab" data-p="p2">Sign-by-sign check</div>
+    <div class="tab" data-p="p3">How it works</div>
+  </div>
+  <div class="pane active" id="p1"></div>
+  <div class="pane" id="p2"></div>
+  <div class="pane" id="p3">
+    <div class="flow">
+      <span>Sign video</span><i>then</i><span>MediaPipe: body, both hands, face (52 numbers)</span><i>then</i>
+      <span>Clean: fill small gaps, smooth, one file per sign</span><i>then</i>
+      <span>Browser: three.js + VRM avatar moved bone by bone</span><i>then</i><span>Captions</span>
+    </div>
+    <p class="note"><b>Avatar movement:</b> every bone is rotated by the smallest turn that points it the same way as the signer's matching body part
+      (shoulder, elbow, wrist, each finger joint). The palm is rolled to face the same way. The face uses the 52 MediaPipe face numbers
+      (blink, mouth, eyebrows) and head turn. Gaps in hand data longer than 5 frames are <i>not</i> invented: the hand relaxes instead.<br>
+      <b>Scope:</b> the core product is a small library of ready-made lessons. Automatic video-to-sign conversion is a bonus goal.</p>
+  </div>
+</main>
+
+<script>if (location.protocol === 'file:') document.getElementById('fileWarn').style.display = 'block';</script>
+<script type="module">
+import { loadAvatar, makeStage, frameAvatar } from './avatar.js';
+
+const $ = (id) => document.getElementById(id);
+const DATA = '../data/';
+const TR = 0.4;                         // seconds the avatar takes to flow from one sign into the next
+let lesson, signs = [], avatar = null;
+const ov = $('ov'), octx = ov.getContext('2d');
+
+// ---------------------------------------------------------------- load data
+lesson = await (await fetch(DATA + 'library/lesson.json')).json();
+signs = await Promise.all(lesson.signs.map(async (s) => await (await fetch(DATA + `library/${s.gloss}.json`)).json()));
+let quality = {}; try { quality = await (await fetch(DATA + 'library/quality.json')).json(); } catch {}
+let report = null; try { report = await (await fetch(DATA + 'library/detection_report.json')).json(); } catch {}
+
+// ---------------------------------------------------------------- the lesson timeline
+// The avatar has ONE continuous timeline. Each sign is trimmed to the part where the signer is really signing
+// (idle lead-in / lead-out removed) and signs are blended into each other, so there are no pauses between them.
+const segs = []; let acc = 0;
+signs.forEach((s, i) => {
+  const [a, b] = s.active || [0, s.duration];
+  segs.push({ i, a, b, start: acc, end: acc + (b - a) });
+  acc += (b - a) + TR;
+});
+const TOTAL = acc - TR;
+function locate(T) {
+  T = Math.max(0, Math.min(TOTAL, T));
+  for (let k = 0; k < segs.length; k++) {
+    const g = segs[k];
+    if (T <= g.end) return { mode: 'sign', i: g.i, tc: g.a + (T - g.start), shown: g.i, cap: g.i };
+    const nx = segs[k + 1];
+    if (nx && T < nx.start) {
+      const u = (T - g.end) / TR;
+      // the real clip: outgoing signer keeps going for the first half, incoming signer's lead-in for the second half
+      const shown = u < 0.5 ? g.i : nx.i;
+      const tc = u < 0.5 ? Math.min(signs[g.i].duration - 0.01, g.b + u * TR) : Math.max(0, nx.a - (1 - u) * TR);
+      return { mode: 'trans', i: g.i, j: nx.i, u, shown, tc, cap: shown };
+    }
+  }
+  const g = segs[segs.length - 1];
+  return { mode: 'sign', i: g.i, tc: g.b, shown: g.i, cap: g.i };
+}
+
+// ---------------------------------------------------------------- sign chips + controls
+let T = 0, playing = false, speed = 1, fixedStep = false;
+const chips = $('signs');
+signs.forEach((s, i) => {
+  const q = quality.signs?.[s.gloss];
+  const d = document.createElement('div'); d.className = 'sign';
+  d.innerHTML = `<b>${s.gloss}</b><small><span class="dot ${q?.overall || ''}"></span>${(segs[i].end - segs[i].start).toFixed(1)} s</small><div class="bar"></div>`;
+  d.onclick = () => seekTo(segs[i].start);
+  chips.appendChild(d);
+});
+function seekTo(t) { T = Math.max(0, Math.min(TOTAL, t)); avatar?.snapNext(); }
+function curSeg() { const L = locate(T); return L.cap; }
+function setPlaying(p) { playing = p; $('play').innerHTML = p ? '&#10074;&#10074; Pause' : '&#9654; Play'; }
+function setSpeed(v) { speed = v; $('sp1').classList.toggle('on', v === 1); $('sp05').classList.toggle('on', v === 0.5); }
+$('sp1').onclick = () => setSpeed(1); $('sp05').onclick = () => setSpeed(0.5);
+$('play').onclick = () => { if (!playing && T >= TOTAL - 0.01) seekTo(0); setPlaying(!playing); };
+$('prev').onclick = () => { const c = curSeg(); seekTo(T - segs[c].start > 0.8 ? segs[c].start : segs[Math.max(0, c - 1)].start); };
+$('next').onclick = () => { const c = curSeg(); seekTo(segs[Math.min(signs.length - 1, c + 1)].start); };
+$('seek').oninput = (e) => seekTo((+e.target.value / 1000) * TOTAL);
+
+// ---------------------------------------------------------------- real clips: two <video> elements, the next clip is loaded early
+const pool = [{ el: $('v0'), clip: -1 }, { el: $('v1'), clip: -1 }];
+let front = 0;
+function holder(clipIdx) {
+  let k = pool.findIndex((p) => p.clip === clipIdx);
+  if (k < 0) {
+    k = 1 - front;                                   // never reuse the one that is on screen
+    pool[k].clip = clipIdx; pool[k].el.src = DATA + 'source/clips/' + signs[clipIdx].clip; pool[k].el.load();
+  }
+  return k;
+}
+function syncVideo(clipIdx, tc, nextClip, nextTc) {
+  const k = holder(clipIdx);
+  const p = pool[k].el;
+  if (p.readyState >= 2) front = k;
+  pool.forEach((q, n) => { q.el.style.opacity = n === front ? 1 : 0.01; q.el.style.zIndex = n === front ? 2 : 1; });
+  p.playbackRate = speed;
+  const drift = Math.abs(p.currentTime - tc);
+  // seek as soon as the file's header is known (also makes the browser fetch the data); play/pause follows the lesson
+  if (p.readyState >= 1 && drift > (playing ? 0.35 : 0.04)) p.currentTime = tc;
+  if (playing) { if (p.paused) p.play().catch(() => {}); } else if (!p.paused) p.pause();
+  // get the next clip ready (loaded and parked at its start) - only once the current one is on screen,
+  // so the preload can never overwrite a clip that is still needed
+  if (nextClip != null && nextClip !== clipIdx && pool[front].clip === clipIdx) {
+    const n = pool[holder(nextClip)];
+    n.el.pause(); n.el.playbackRate = speed;
+    if (n.el.readyState >= 1 && Math.abs(n.el.currentTime - nextTc) > 0.05) n.el.currentTime = nextTc;
+  }
+}
+
+// ---------------------------------------------------------------- 3D stage
+const stage = makeStage($('stage3d'), { fov: 26 });
+const pick = new URLSearchParams(location.search).get('avatar');   // e.g. ?avatar=Vivi
+const tryUrls = pick ? [`../../library/avatars/Earlier_Avatars/${pick}.vrm`] : ['../../library/avatars/Earlier_Avatars/ishaara_avatar.vrm', '../../library/avatars/Earlier_Avatars/Victoria_Rubin.vrm'];
+for (const u of tryUrls) {
+  try { avatar = await loadAvatar(u, stage.scene); $('avStatus').textContent = u.includes('ishaara_avatar') ? '' : 'placeholder avatar'; break; }
+  catch (e) { console.warn('avatar failed', u, e); }
+}
+$('loading').style.display = 'none';
+if (avatar) { frameAvatar(avatar, stage.camera); avatar.snapNext(); }
+else $('avStatus').textContent = 'avatar failed to load';
+
+// ---------------------------------------------------------------- sampling + blending
+function bsearch(t, ts) { let lo = 0, hi = ts.length - 1; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (ts[m] <= t) lo = m; else hi = m - 1; } return lo; }
+function mix(a, b, w) { if (a && b) return a.map((v, k) => v + (b[k] - v) * w); return a && w < 0.5 ? a : b && w >= 0.5 ? b : a || b || null; }
+function sample(s, t) {
+  t = Math.max(s.t[0], Math.min(s.t[s.n - 1], t));
+  const i = bsearch(t, s.t), j = Math.min(i + 1, s.n - 1);
+  const w = j === i ? 0 : Math.min(1, Math.max(0, (t - s.t[i]) / (s.t[j] - s.t[i])));
+  const hand = (arr) => (arr[i] && arr[j] ? mix(arr[i], arr[j], w) : arr[i] && arr[j] === null ? (w < 0.5 ? arr[i] : null) : arr[j] && w >= 0.5 ? arr[j] : null);
+  return { i, pose: mix(s.pose[i], s.pose[j], w), lh: hand(s.lh), rh: hand(s.rh), face: mix(s.face[i], s.face[j], w), head: mix(s.head[i], s.head[j], w), keys: s.face_keys.length };
+}
+const norm = (q) => { if (!q) return null; const n = Math.hypot(...q) || 1; return q.map((v) => v / n); };
+const ease = (u) => u * u * (3 - 2 * u);
+function blend(x, y, u) {
+  const w = ease(u);
+  const hnd = (a, b) => (a && b ? mix(a, b, w) : a ? (w < 0.5 ? a : null) : b && w >= 0.5 ? b : null);
+  const z = (f, n) => f || new Array(n).fill(0);
+  const head = x.head && y.head ? (() => { const d = x.head.reduce((s, v, k) => s + v * y.head[k], 0); return mix(x.head, d < 0 ? y.head.map((v) => -v) : y.head, w); })() : x.head || y.head;
+  return { pose: mix(x.pose, y.pose, w), lh: hnd(x.lh, y.lh), rh: hnd(x.rh, y.rh), face: mix(z(x.face, x.keys), z(y.face, y.keys), w), head: norm(head), keys: x.keys };
+}
+function stateAt(T) {
+  const L = locate(T);
+  let smp, disp;
+  if (L.mode === 'sign') { smp = sample(signs[L.i], L.tc); disp = smp; }
+  else {
+    const A = sample(signs[L.i], segs[L.i].b), B = sample(signs[L.j], segs[L.j].a);
+    smp = blend(A, B, L.u); disp = sample(signs[L.shown], L.tc);
+  }
+  if (smp.head) smp.head = norm(smp.head);
+  return { L, smp, disp };
+}
+
+// ---------------------------------------------------------------- overlay (what the computer sees)
+const HAND_LINES = [[0,1],[1,2],[2,3],[3,4],[0,5],[5,6],[6,7],[7,8],[5,9],[9,10],[10,11],[11,12],[9,13],[13,14],[14,15],[15,16],[13,17],[17,18],[18,19],[19,20],[0,17]];
+function drawOverlay(s, i) {
+  const w = ov.clientWidth, h = ov.clientHeight;
+  if (ov.width !== w * 2) { ov.width = w * 2; ov.height = h * 2; }
+  octx.clearRect(0, 0, ov.width, ov.height);
+  if (!$('tgOv').checked || !s) return;
+  const vid = pool[front].el;
+  const vw = vid.videoWidth || 16, vh = vid.videoHeight || 9;    // the clip is letter-boxed inside the box
+  const sc = Math.min(ov.width / vw, ov.height / vh), dw = vw * sc, dh = vh * sc, ox = (ov.width - dw) / 2, oy = (ov.height - dh) / 2;
+  const X = (x) => ox + x * dw, Y = (y) => oy + y * dh;
+  const pi = s.pose_img[i];
+  octx.lineWidth = 3; octx.strokeStyle = '#4f8cff';
+  for (const [a, b] of [[11,12],[11,13],[13,15],[12,14],[14,16]]) {
+    octx.beginPath(); octx.moveTo(X(pi[a*2]), Y(pi[a*2+1])); octx.lineTo(X(pi[b*2]), Y(pi[b*2+1])); octx.stroke();
+  }
+  for (const [arr, wr] of [[s.lh_img, 15], [s.rh_img, 16]]) {
+    const hnd = arr[i];
+    if (hnd) {
+      octx.strokeStyle = '#34d399'; octx.fillStyle = '#34d399';
+      for (const [a, b] of HAND_LINES) { octx.beginPath(); octx.moveTo(X(hnd[a*2]), Y(hnd[a*2+1])); octx.lineTo(X(hnd[b*2]), Y(hnd[b*2+1])); octx.stroke(); }
+      for (let k = 0; k < 21; k++) { octx.beginPath(); octx.arc(X(hnd[k*2]), Y(hnd[k*2+1]), 4, 0, 6.3); octx.fill(); }
+    } else {
+      const wx = pi[wr*2], wy = pi[wr*2+1];
+      if (wx > 0 && wx < 1 && wy > 0 && wy < 0.95) {
+        octx.fillStyle = '#f87171'; octx.font = '22px sans-serif';
+        octx.fillText('hand not found', X(wx) - 60, Y(wy) - 24);
+        octx.beginPath(); octx.arc(X(wx), Y(wy), 9, 0, 6.3); octx.fill();
+      }
+    }
+  }
+}
+
+// ---------------------------------------------------------------- main loop
+let lastNow = performance.now();
+function tick(dt) {
+  if (playing) {
+    T += dt * speed;
+    if (T >= TOTAL) {
+      if ($('tgLoop').checked) { T = 0; avatar?.snapNext(); } else { T = TOTAL; setPlaying(false); }
+    }
+  }
+  const { L, smp, disp } = stateAt(T);
+  if (avatar && smp.pose) {
+    avatar.applyFrame(smp, dt);
+    avatar.update(dt);
+    avatar.applyFace(smp.face || new Array(smp.keys).fill(0), signs[0].face_keys);
+  }
+  if (!fixedStep) {
+    const nxt = segs.find((g) => g.start > T);
+    syncVideo(L.shown, L.tc, nxt && nxt.start - T < 2 ? nxt.i : null, nxt ? nxt.a : 0);
+  }
+  drawOverlay(signs[L.shown], disp.i);
+  const c = L.cap;
+  $('gloss').textContent = signs[c].gloss; $('cap').textContent = signs[c].caption;
+  [...chips.children].forEach((e, k) => {
+    e.classList.toggle('active', k === c);
+    const g = segs[k];
+    e.querySelector('.bar').style.width = (k < c ? 100 : k > c ? 0 : Math.max(0, Math.min(100, 100 * (T - g.start) / (g.end - g.start)))) + '%';
+  });
+  $('seek').value = Math.round(1000 * T / TOTAL);
+  $('clock').textContent = `${T.toFixed(1)} / ${TOTAL.toFixed(1)} s   (sign ${c + 1} of ${signs.length})`;
+  stage.renderer.render(stage.scene, stage.camera);
+}
+function frame(now) {
+  const dt = Math.min(0.1, (now - lastNow) / 1000); lastNow = now;
+  if (!fixedStep) tick(dt);
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+tick(1 / 60);
+
+// ---------------------------------------------------------------- tables
+const pct = (x) => (x * 100).toFixed(0) + '%';
+function renderStats() {
+  if (!report) { $('p1').innerHTML = '<p class="note">Run extract_motion.py to create the detection report.</p>'; return; }
+  const o = report.overall, b = report.baseline_old;
+  $('p1').innerHTML = `
+   <div class="big">
+     <div class="stat"><div class="v">${pct(o.body)}</div><div class="k">body found (old: 100%)</div></div>
+     <div class="stat"><div class="v">${pct(o.right_hand_when_in_frame)}</div><div class="k">right hand found when in picture</div></div>
+     <div class="stat"><div class="v">${pct(o.left_hand_when_in_frame)}</div><div class="k">left hand found when in picture</div></div>
+     <div class="stat"><div class="v">${pct(o.face)}</div><div class="k">face found (not measured before)</div></div>
+   </div>
+   <table><thead><tr><th>Sign clip</th><th>Frames</th><th>Body</th><th>Face</th><th>Left hand in picture</th><th>Left found</th><th>Right hand in picture</th><th>Right found</th></tr></thead><tbody>
+   ${report.per_clip.map((c) => { const r = c.rates; return `<tr><td>${c.clip.replace(/^\d+_/, '').toUpperCase()}</td><td>${c.frame_count}</td><td>${pct(r.body)}</td><td>${pct(r.face)}</td>
+      <td>${pct(r.left_in_frame)}</td><td>${r.left_in_frame > 0.02 ? pct(r.left_hand_when_in_frame) : '-'}</td><td>${pct(r.right_in_frame)}</td><td>${r.right_in_frame > 0.02 ? pct(r.right_hand_when_in_frame) : '-'}</td></tr>`; }).join('')}
+   </tbody></table>
+   <p class="note"><b>Before (old Holistic script, whole video):</b> body ${pct(b.body)}, left hand ${pct(b.left_hand)}, right hand ${pct(b.right_hand)}.
+   <b>Measured over all frames now:</b> left ${pct(o.left_hand)}, right ${pct(o.right_hand)}. Most of the "missing" left-hand frames are not detection failures:
+   in several signs the signer uses one hand and the other rests below the picture. The fairer number is <i>"found when in picture"</i>. Two passes are used:
+   whole frame, then a zoomed box around the wrist (and around the face).</p>`;
+}
+function renderQuality() {
+  const rows = signs.map((s) => { const q = quality.signs?.[s.gloss] || {};
+    const pill = (v) => `<span class="pill ${v || ''}">${{ ok: 'pass', part: 'partly', bad: 'fail' }[v] || '?'}</span>`;
+    return `<tr><td>${s.gloss}</td><td>${pill(q.hands)}</td><td>${pill(q.face)}</td><td>${pill(q.movement)}</td><td class="l">${q.note || ''}</td></tr>`; }).join('');
+  $('p2').innerHTML = `<table><thead><tr><th>Sign</th><th>Hands</th><th>Face</th><th>Movement</th><th style="text-align:left">Notes (honest)</th></tr></thead><tbody>${rows}</tbody></table>
+   <p class="note">${quality.summary || ''}</p>`;
+}
+renderStats(); renderQuality();
+document.querySelectorAll('.tab').forEach((t) => (t.onclick = () => {
+  document.querySelectorAll('.tab,.pane').forEach((x) => x.classList.remove('active'));
+  t.classList.add('active'); $(t.dataset.p).classList.add('active'); }));
+
+window.__demo = { signs, segs, TOTAL, stage, get avatar() { return avatar; }, get T() { return T; },
+  // used by automated screenshots / video recording: advance exactly one fixed step, no real-time clock
+  step(t, dt) { fixedStep = true; if (t === 0) avatar?.snapNext(); T = t; const prev = playing; playing = false; tick(dt); playing = prev;
+    const { L } = stateAt(T); return { clip: signs[L.shown].clip, tc: L.tc, gloss: signs[L.cap].gloss, caption: signs[L.cap].caption, mode: L.mode }; },
+  seekTo, setPlaying };
+</script>
+</body>
+</html>
