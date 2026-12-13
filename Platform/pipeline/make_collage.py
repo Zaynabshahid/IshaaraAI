@@ -523,10 +523,12 @@ def render_part(ffmpeg, part, source, lesson, youtube, out_video, out_audio, lay
             x, y, w, h = CAPTION_BOX
             # the held frame may be a title card, whose text reaches above the caption box: the gap under the
             # picture gets the paper colour again and the whole caption box is emptied
+            # (a held title card may be fading, so its text can sit anywhere): everything under the picture is drawn
+            # again, the paper and then the white caption box of a sentence
             gap_y = VIDEO_BOX[1] + VIDEO_BOX[3]
-            strip += (f",drawbox=x=0:y={gap_y}:w={STRIP_W}:h={y - 10 - gap_y}:color={PAPER}:t=fill,"
-                      f"drawbox=x={x}:y={y - 7}:w={w}:h={h + 10}:color=white:t=fill,")
-            strip += f"drawbox=x={x}:y={y}:w={w}:h={h}:color=white:t=fill"
+            box_x, box_y, box_w, box_h = 24, 689, 1040, 243            # the caption box of make_lesson.py's screen
+            strip += (f",drawbox=x=0:y={gap_y}:w={STRIP_W}:h={STRIP_Y - gap_y}:color={PAPER}:t=fill,"
+                      f"drawbox=x={box_x}:y={box_y}:w={box_w}:h={box_h}:color=white:t=fill")
         if part["note"]:
             x, y, w, h = CAPTION_BOX
             strip += (f",drawtext=fontfile='{font()}':{text(NOT_SIGNED)}:"
