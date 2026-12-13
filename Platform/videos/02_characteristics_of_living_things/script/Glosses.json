@@ -1,0 +1,1915 @@
+{
+ "topic_id": "g4_science_groups_of_living_things",
+ "title_en": "Groups of Living Things",
+ "grade": 4,
+ "subject": "science",
+ "source_video": [
+  "https://www.youtube.com/watch?v=LGxmZqQBOdU",
+  "https://www.youtube.com/watch?v=FbrjnHm-CnI"
+ ],
+ "review_status": "draft, not reviewed by a PSL signer",
+ "timing_assumption_seconds": {
+  "sign": 1.2,
+  "classifier": 1.2,
+  "pointing": 0.5,
+  "fingerspelled_letter": 0.4
+ },
+ "units": [
+  {
+   "id": "G01",
+   "tier": "CORE",
+   "start_sec": 6.4,
+   "end_sec": 14.2,
+   "spoken_en": "Hello, friends! Today we meet a group of living things that I really love.",
+   "caption_ur": "ہیلو دوستو! آج ہم جانداروں کے ایک گروہ سے ملیں گے جو مجھے بہت پسند ہے۔",
+   "glosses": [
+    "HELLO",
+    "TODAY",
+    "ALIVE",
+    "CATEGORY",
+    "MEET",
+    "LOVE"
+   ],
+   "gloss_line": "HELLO | TODAY ALIVE CATEGORY MEET | LOVE",
+   "notes": ""
+  },
+  {
+   "id": "G02",
+   "tier": "CORE",
+   "start_sec": 17.2,
+   "end_sec": 21.9,
+   "spoken_en": "Today we get to know the animal kingdom.",
+   "caption_ur": "آج ہم جانوروں کی دنیا کو جانیں گے۔",
+   "glosses": [
+    "TODAY",
+    "WE",
+    "FS:ANIMAL",
+    "KNOW"
+   ],
+   "gloss_line": "TODAY WE FS:ANIMAL KNOW",
+   "notes": ""
+  },
+  {
+   "id": "A01",
+   "tier": "CORE",
+   "start_sec": 32.1,
+   "end_sec": 42.4,
+   "spoken_en": "Animals are in two big groups: vertebrates and invertebrates.",
+   "caption_ur": "جانوروں کے دو بڑے گروہ ہیں: ریڑھ دار اور بے ریڑھ۔",
+   "glosses": [
+    "FS:ANIMAL",
+    "CATEGORY",
+    "TWO",
+    "VERTEBRATE",
+    "INVERTEBRATE"
+   ],
+   "gloss_line": "FS:ANIMAL CATEGORY TWO | VERTEBRATE | INVERTEBRATE",
+   "notes": ""
+  },
+  {
+   "id": "A02",
+   "tier": "CORE",
+   "start_sec": 44.2,
+   "end_sec": 60.6,
+   "spoken_en": "Vertebrates, like the elephant, the parrot and the frog, have a skeleton inside. They have bones.",
+   "caption_ur": "ریڑھ دار جانوروں، جیسے ہاتھی، طوطا اور مینڈک، کے جسم کے اندر ڈھانچہ ہوتا ہے۔ ان کی ہڈیاں ہوتی ہیں۔",
+   "glosses": [
+    "VERTEBRATE",
+    "EXAMPLE",
+    "ELEPHANT",
+    "PARROT",
+    "FROG",
+    "BODY",
+    "INSIDE",
+    "SKELETON",
+    "BONE"
+   ],
+   "gloss_line": "VERTEBRATE | EXAMPLE ELEPHANT PARROT FROG | BODY INSIDE SKELETON | BONE",
+   "notes": ""
+  },
+  {
+   "id": "A03",
+   "tier": "CORE",
+   "start_sec": 61.6,
+   "end_sec": 77.9,
+   "spoken_en": "Look! This is the skeleton of an elephant, a frog and a fish.",
+   "caption_ur": "دیکھیں! یہ ہاتھی، مینڈک اور مچھلی کا ڈھانچہ ہے۔",
+   "glosses": [
+    "LOOK",
+    "ELEPHANT",
+    "SKELETON",
+    "FROG",
+    "SKELETON",
+    "FISH",
+    "SKELETON"
+   ],
+   "gloss_line": "LOOK | ELEPHANT SKELETON | FROG SKELETON | FISH SKELETON",
+   "notes": ""
+  },
+  {
+   "id": "A04",
+   "tier": "CORE",
+   "start_sec": 78.4,
+   "end_sec": 95.6,
+   "spoken_en": "Invertebrates have no bones. There is no skeleton inside them, like the ant and the snail.",
+   "caption_ur": "بے ریڑھ جانوروں کی ہڈیاں نہیں ہوتیں۔ ان کے اندر ڈھانچہ نہیں ہوتا، جیسے چیونٹی اور گھونگا۔",
+   "glosses": [
+    "INVERTEBRATE",
+    "BONE",
+    "NOT",
+    "BODY",
+    "INSIDE",
+    "SKELETON",
+    "NOT",
+    "EXAMPLE",
+    "ANT",
+    "SNAIL"
+   ],
+   "gloss_line": "INVERTEBRATE | BONE NOT | BODY INSIDE SKELETON NOT | EXAMPLE ANT SNAIL",
+   "notes": "Head shake on both NOTs."
+  },
+  {
+   "id": "A05",
+   "tier": "CORE",
+   "start_sec": 96.2,
+   "end_sec": 119.8,
+   "spoken_en": "Vertebrates are in five groups. Mammals, like the dog. Birds, like the parrot. Reptiles, like the lizard.",
+   "caption_ur": "ریڑھ دار جانوروں کے پانچ گروہ ہیں۔ ممالیہ، جیسے کتا۔ پرندے، جیسے طوطا۔ رینگنے والے جانور، جیسے چھپکلی۔",
+   "glosses": [
+    "VERTEBRATE",
+    "CATEGORY",
+    "FIVE",
+    "MAMMAL",
+    "EXAMPLE",
+    "DOG",
+    "BIRD",
+    "EXAMPLE",
+    "PARROT",
+    "REPTILE",
+    "EXAMPLE",
+    "LIZARD"
+   ],
+   "gloss_line": "VERTEBRATE CATEGORY FIVE | MAMMAL EXAMPLE DOG | BIRD EXAMPLE PARROT | REPTILE EXAMPLE LIZARD",
+   "notes": "The video shows a gecko, a kind of lizard."
+  },
+  {
+   "id": "A06",
+   "tier": "CORE",
+   "start_sec": 120.0,
+   "end_sec": 131.6,
+   "spoken_en": "Fish, like the shark. Amphibians, like the frog.",
+   "caption_ur": "مچھلیاں، جیسے شارک۔ جل تھلیے، جیسے مینڈک۔",
+   "glosses": [
+    "FISH",
+    "EXAMPLE",
+    "SHARK",
+    "AMPHIBIAN",
+    "EXAMPLE",
+    "FROG"
+   ],
+   "gloss_line": "FISH EXAMPLE SHARK | AMPHIBIAN EXAMPLE FROG",
+   "notes": ""
+  },
+  {
+   "id": "A07",
+   "tier": "CORE",
+   "start_sec": 132.8,
+   "end_sec": 152.6,
+   "spoken_en": "Remember: there are five groups of vertebrates. Mammals, birds, reptiles, fish and amphibians.",
+   "caption_ur": "یاد رکھیں: ریڑھ دار جانوروں کے پانچ گروہ ہیں۔ ممالیہ، پرندے، رینگنے والے جانور، مچھلیاں اور جل تھلیے۔",
+   "glosses": [
+    "REMEMBER",
+    "VERTEBRATE",
+    "CATEGORY",
+    "FIVE",
+    "MAMMAL",
+    "BIRD",
+    "REPTILE",
+    "FISH",
+    "AMPHIBIAN"
+   ],
+   "gloss_line": "REMEMBER | VERTEBRATE CATEGORY FIVE | MAMMAL BIRD REPTILE FISH AMPHIBIAN",
+   "notes": ""
+  },
+  {
+   "id": "A08",
+   "tier": "CORE",
+   "start_sec": 153.0,
+   "end_sec": 177.9,
+   "spoken_en": "Invertebrates are of many different kinds, like the crab, the octopus and the worm.",
+   "caption_ur": "بے ریڑھ جانور کئی طرح کے ہیں، جیسے کیکڑا، آکٹوپس اور کیچوا۔",
+   "glosses": [
+    "INVERTEBRATE",
+    "CATEGORY",
+    "DIFFERENT",
+    "EXAMPLE",
+    "CRAB",
+    "OCTOPUS",
+    "EARTHWORM"
+   ],
+   "gloss_line": "INVERTEBRATE CATEGORY DIFFERENT | EXAMPLE CRAB OCTOPUS EARTHWORM",
+   "notes": "The narration names the groups (arthropods, molluscs, annelids); the lesson keeps only the animals."
+  },
+  {
+   "id": "A08b",
+   "tier": "CORE",
+   "start_sec": 178.3,
+   "end_sec": 188.6,
+   "spoken_en": "Echinoderms, like this spiky sea urchin, and sponges.",
+   "caption_ur": "ایکائنوڈرمز، جیسے یہ کانٹے دار سمندری خارپشت، اور اسفنج۔",
+   "glosses": [
+    "EXAMPLE",
+    "THIS",
+    "FS:URCHIN",
+    "FS:SPONGE"
+   ],
+   "gloss_line": "EXAMPLE THIS FS:URCHIN | FS:SPONGE",
+   "notes": "No sea urchin or (animal) sponge entry: fingerspelled. The group name is in the caption only."
+  },
+  {
+   "id": "A09",
+   "tier": "CORE",
+   "start_sec": 189.6,
+   "end_sec": 195.7,
+   "spoken_en": "The jellyfish is an invertebrate too.",
+   "caption_ur": "جیلی فش بھی بے ریڑھ جانور ہے۔",
+   "glosses": [
+    "JELLYFISH",
+    "INVERTEBRATE",
+    "SAME"
+   ],
+   "gloss_line": "JELLYFISH | INVERTEBRATE SAME",
+   "notes": ""
+  },
+  {
+   "id": "A09b",
+   "tier": "CORE",
+   "start_sec": 195.9,
+   "end_sec": 198.6,
+   "spoken_en": "They really have strange names!",
+   "caption_ur": "ان کے نام واقعی عجیب ہیں!",
+   "glosses": [
+    "NAME",
+    "STRANGE"
+   ],
+   "gloss_line": "NAME STRANGE",
+   "notes": ""
+  },
+  {
+   "id": "A09c",
+   "tier": "CORE",
+   "start_sec": 201.4,
+   "end_sec": 214.8,
+   "spoken_en": "Arthropods, molluscs, annelids, echinoderms, sponges and cnidarians: the six groups of invertebrates. They are very interesting!",
+   "caption_ur": "آرتھروپوڈز، مولسکس، اینیلڈز، ایکائنوڈرمز، اسفنج اور نائڈیرینز: بے ریڑھ جانوروں کے چھ گروہ۔ یہ بہت دلچسپ ہیں!",
+   "glosses": [
+    "INVERTEBRATE",
+    "CATEGORY",
+    "SIX",
+    "INTERESTING"
+   ],
+   "gloss_line": "INVERTEBRATE CATEGORY SIX | INTERESTING",
+   "notes": "The six names are in the caption only."
+  },
+  {
+   "id": "A10",
+   "tier": "CORE",
+   "start_sec": 221.5,
+   "end_sec": 244.8,
+   "spoken_en": "Let us check. Is the bear a vertebrate? Yes! The bear has bones. It is a mammal.",
+   "caption_ur": "آئیں جانچیں۔ کیا ریچھ ریڑھ دار ہے؟ جی ہاں! ریچھ کی ہڈیاں ہوتی ہیں۔ یہ ممالیہ ہے۔",
+   "glosses": [
+    "CHECK",
+    "BEAR",
+    "VERTEBRATE",
+    "YES",
+    "BEAR",
+    "BONE",
+    "MAMMAL"
+   ],
+   "gloss_line": "CHECK | BEAR VERTEBRATE | YES | BEAR BONE | MAMMAL",
+   "notes": "Raised eyebrows on BEAR VERTEBRATE (question)."
+  },
+  {
+   "id": "A11",
+   "tier": "CORE",
+   "start_sec": 246.7,
+   "end_sec": 259.0,
+   "spoken_en": "The slug is like a snail with no shell. It is an invertebrate. It has no bones.",
+   "caption_ur": "سلگ بغیر خول کے گھونگے جیسا ہے۔ یہ بے ریڑھ جانور ہے۔ اس کی ہڈیاں نہیں ہوتیں۔",
+   "glosses": [
+    "FS:SLUG",
+    "SNAIL",
+    "SAME",
+    "INVERTEBRATE",
+    "BONE",
+    "NOT"
+   ],
+   "gloss_line": "FS:SLUG | SNAIL SAME | INVERTEBRATE | BONE NOT",
+   "notes": "No slug entry: fingerspelled once."
+  },
+  {
+   "id": "A12",
+   "tier": "CORE",
+   "start_sec": 259.2,
+   "end_sec": 268.3,
+   "spoken_en": "The eagle has bones. It is a bird, so it is a vertebrate.",
+   "caption_ur": "عقاب کی ہڈیاں ہوتی ہیں۔ یہ پرندہ ہے، اس لیے ریڑھ دار ہے۔",
+   "glosses": [
+    "EAGLE",
+    "BONE",
+    "BIRD",
+    "SO",
+    "VERTEBRATE"
+   ],
+   "gloss_line": "EAGLE BONE | BIRD | SO VERTEBRATE",
+   "notes": ""
+  },
+  {
+   "id": "A13",
+   "tier": "CORE",
+   "start_sec": 268.5,
+   "end_sec": 296.0,
+   "spoken_en": "Bees have no bones. They are invertebrates, and they make honey.",
+   "caption_ur": "شہد کی مکھیوں کی ہڈیاں نہیں ہوتیں۔ یہ بے ریڑھ جانور ہیں اور شہد بناتی ہیں۔",
+   "glosses": [
+    "BEE",
+    "BONE",
+    "NOT",
+    "INVERTEBRATE",
+    "HONEY",
+    "MAKE"
+   ],
+   "gloss_line": "BEE BONE NOT | INVERTEBRATE | HONEY MAKE",
+   "notes": ""
+  },
+  {
+   "id": "R01",
+   "tier": "CORE",
+   "start_sec": 297.7,
+   "end_sec": 305.2,
+   "spoken_en": "Now we know more about the animal kingdom, and about vertebrates and invertebrates.",
+   "caption_ur": "اب ہم جانوروں کی دنیا، اور ریڑھ دار اور بے ریڑھ جانوروں کے بارے میں زیادہ جانتے ہیں۔",
+   "glosses": [
+    "NOW",
+    "WE",
+    "KNOW",
+    "FS:ANIMAL",
+    "VERTEBRATE",
+    "INVERTEBRATE"
+   ],
+   "gloss_line": "NOW WE KNOW | FS:ANIMAL | VERTEBRATE INVERTEBRATE",
+   "notes": ""
+  },
+  {
+   "id": "R02",
+   "tier": "CORE",
+   "start_sec": 307.2,
+   "end_sec": 312.6,
+   "spoken_en": "Let us look at it again, so we do not forget. Let us review!",
+   "caption_ur": "آئیں اسے دوبارہ دیکھیں تاکہ ہم بھول نہ جائیں۔ آئیں دہرائیں!",
+   "glosses": [
+    "AGAIN",
+    "LOOK",
+    "FORGET",
+    "NOT"
+   ],
+   "gloss_line": "AGAIN LOOK | FORGET NOT",
+   "notes": ""
+  },
+  {
+   "id": "R03",
+   "tier": "CORE",
+   "start_sec": 315.6,
+   "end_sec": 324.3,
+   "spoken_en": "The animal kingdom has two main groups: vertebrates and invertebrates.",
+   "caption_ur": "جانوروں کی دنیا کے دو بڑے گروہ ہیں: ریڑھ دار اور بے ریڑھ۔",
+   "glosses": [
+    "FS:ANIMAL",
+    "CATEGORY",
+    "TWO",
+    "VERTEBRATE",
+    "INVERTEBRATE"
+   ],
+   "gloss_line": "FS:ANIMAL CATEGORY TWO | VERTEBRATE | INVERTEBRATE",
+   "notes": ""
+  },
+  {
+   "id": "R04",
+   "tier": "CORE",
+   "start_sec": 324.8,
+   "end_sec": 344.6,
+   "spoken_en": "Vertebrates have bones, a skeleton inside. They are in five groups: mammals, birds, reptiles, fish and amphibians.",
+   "caption_ur": "ریڑھ دار جانوروں کی ہڈیاں، یعنی اندر ڈھانچہ ہوتا ہے۔ ان کے پانچ گروہ ہیں: ممالیہ، پرندے، رینگنے والے جانور، مچھلیاں اور جل تھلیے۔",
+   "glosses": [
+    "VERTEBRATE",
+    "BONE",
+    "BODY",
+    "INSIDE",
+    "SKELETON",
+    "CATEGORY",
+    "FIVE",
+    "MAMMAL",
+    "BIRD",
+    "REPTILE",
+    "FISH",
+    "AMPHIBIAN"
+   ],
+   "gloss_line": "VERTEBRATE BONE | BODY INSIDE SKELETON | CATEGORY FIVE | MAMMAL BIRD REPTILE FISH AMPHIBIAN",
+   "notes": ""
+  },
+  {
+   "id": "R05",
+   "tier": "CORE",
+   "start_sec": 347.4,
+   "end_sec": 370.9,
+   "spoken_en": "Invertebrates have no skeleton inside and no bones. They are in six groups: arthropods, molluscs, annelids, echinoderms, sponges and cnidarians.",
+   "caption_ur": "بے ریڑھ جانوروں کے اندر ڈھانچہ اور ہڈیاں نہیں ہوتیں۔ ان کے چھ گروہ ہیں: آرتھروپوڈز، مولسکس، اینیلڈز، ایکائنوڈرمز، اسفنج اور نائڈیرینز۔",
+   "glosses": [
+    "INVERTEBRATE",
+    "BODY",
+    "INSIDE",
+    "SKELETON",
+    "NOT",
+    "BONE",
+    "NOT",
+    "CATEGORY",
+    "SIX"
+   ],
+   "gloss_line": "INVERTEBRATE | BODY INSIDE SKELETON NOT | BONE NOT | CATEGORY SIX",
+   "notes": "The six names are in the caption only."
+  },
+  {
+   "id": "A14",
+   "tier": "CORE",
+   "start_sec": 372.8,
+   "end_sec": 399.1,
+   "spoken_en": "We must take care of nature, the home of all animals. Let us keep the forests and the seas clean.",
+   "caption_ur": "ہمیں فطرت کا خیال رکھنا چاہیے، جو سب جانوروں کا گھر ہے۔ آئیں جنگلوں اور سمندروں کو صاف رکھیں۔",
+   "glosses": [
+    "NATURE",
+    "ALL",
+    "FS:ANIMAL",
+    "HOUSE",
+    "WE",
+    "CARE",
+    "MUST",
+    "TREE",
+    "WATER",
+    "CLEAN"
+   ],
+   "gloss_line": "NATURE | ALL FS:ANIMAL HOUSE | WE CARE MUST | TREE WATER CLEAN",
+   "notes": "No forest or sea entry: TREE and WATER."
+  },
+  {
+   "id": "A15",
+   "tier": "CORE",
+   "start_sec": 399.2,
+   "end_sec": 401.0,
+   "spoken_en": "Goodbye, friends!",
+   "caption_ur": "خدا حافظ دوستو!",
+   "glosses": [
+    "GOODBYE"
+   ],
+   "gloss_line": "GOODBYE",
+   "notes": ""
+  },
+  {
+   "id": "P01",
+   "tier": "CORE",
+   "start_sec": 413.5,
+   "end_sec": 426.4,
+   "spoken_en": "Today we learn about flowering and non-flowering plants. Flowers are beautiful.",
+   "caption_ur": "آج ہم پھول دار اور بغیر پھول کے پودوں کے بارے میں سیکھیں گے۔ پھول خوبصورت ہوتے ہیں۔",
+   "glosses": [
+    "TODAY",
+    "WE",
+    "LEARN",
+    "PLANT",
+    "FLOWER",
+    "PLANT",
+    "FLOWER",
+    "NOT",
+    "FLOWER",
+    "BEAUTIFUL"
+   ],
+   "gloss_line": "TODAY WE LEARN | PLANT FLOWER | PLANT FLOWER NOT | FLOWER BEAUTIFUL",
+   "notes": ""
+  },
+  {
+   "id": "P02",
+   "tier": "CORE",
+   "start_sec": 426.4,
+   "end_sec": 432.4,
+   "spoken_en": "These are the fruits of flowering plants. Small seeds are inside the fruits.",
+   "caption_ur": "یہ پھول دار پودوں کے پھل ہیں۔ پھلوں کے اندر چھوٹے بیج ہوتے ہیں۔",
+   "glosses": [
+    "THIS",
+    "FRUIT",
+    "FLOWER",
+    "PLANT",
+    "FRUIT",
+    "INSIDE",
+    "SEED",
+    "TINY"
+   ],
+   "gloss_line": "THIS FRUIT | FLOWER PLANT | FRUIT INSIDE SEED TINY",
+   "notes": ""
+  },
+  {
+   "id": "P03",
+   "tier": "CORE",
+   "start_sec": 432.4,
+   "end_sec": 443.5,
+   "spoken_en": "Flowering plants make flowers. From the flowers, new plants can grow.",
+   "caption_ur": "پھول دار پودے پھول بناتے ہیں۔ پھولوں سے نئے پودے اگ سکتے ہیں۔",
+   "glosses": [
+    "FLOWER",
+    "PLANT",
+    "FLOWER",
+    "MAKE",
+    "NEW",
+    "PLANT",
+    "GROW"
+   ],
+   "gloss_line": "FLOWER PLANT | FLOWER MAKE | NEW PLANT GROW",
+   "notes": "The narration's 'vascular plant' and 'angiosperms' are left out."
+  },
+  {
+   "id": "P03b",
+   "tier": "CORE",
+   "start_sec": 443.4,
+   "end_sec": 450.2,
+   "spoken_en": "You can easily see flowering plants. Most plants on land are flowering plants.",
+   "caption_ur": "پھول دار پودے آسانی سے نظر آتے ہیں۔ خشکی کے زیادہ تر پودے پھول دار ہوتے ہیں۔",
+   "glosses": [
+    "FLOWER",
+    "PLANT",
+    "SEE",
+    "EASY",
+    "PLANT",
+    "MOST",
+    "FLOWER"
+   ],
+   "gloss_line": "FLOWER PLANT | SEE EASY | PLANT MOST FLOWER",
+   "notes": ""
+  },
+  {
+   "id": "P04",
+   "tier": "CORE",
+   "start_sec": 450.7,
+   "end_sec": 474.0,
+   "spoken_en": "Look at this garden: the hibiscus, the rose, the sunflower, the mango tree and the papaya. They are flowering plants.",
+   "caption_ur": "اس باغ کو دیکھیں: گڑہل، گلاب، سورج مکھی، آم کا درخت اور پپیتا۔ یہ سب پھول دار پودے ہیں۔",
+   "glosses": [
+    "GARDEN",
+    "LOOK",
+    "HIBISCUS",
+    "ROSE",
+    "SUNFLOWER",
+    "MANGO",
+    "TREE",
+    "PAPAYA",
+    "ALL",
+    "FLOWER",
+    "PLANT"
+   ],
+   "gloss_line": "GARDEN LOOK | HIBISCUS ROSE SUNFLOWER | MANGO TREE PAPAYA | ALL FLOWER PLANT",
+   "notes": ""
+  },
+  {
+   "id": "L01",
+   "tier": "CORE",
+   "start_sec": 473.9,
+   "end_sec": 477.8,
+   "spoken_en": "Let us look at the life cycle of flowering plants.",
+   "caption_ur": "آئیں پھول دار پودوں کا دورِ حیات دیکھیں۔",
+   "glosses": [
+    "FLOWER",
+    "PLANT",
+    "LIFE-CYCLE",
+    "LOOK"
+   ],
+   "gloss_line": "FLOWER PLANT LIFE-CYCLE LOOK",
+   "notes": ""
+  },
+  {
+   "id": "L02",
+   "tier": "CORE",
+   "start_sec": 478.4,
+   "end_sec": 487.4,
+   "spoken_en": "Seed. Plants start life as seeds. A seed has a hard cover that protects the baby plant inside.",
+   "caption_ur": "بیج۔ پودے اپنی زندگی بیج سے شروع کرتے ہیں۔ بیج کا سخت خول اندر موجود ننھے پودے کی حفاظت کرتا ہے۔",
+   "glosses": [
+    "SEED",
+    "PLANT",
+    "START",
+    "SEED",
+    "SEED",
+    "HARD",
+    "COVER",
+    "INSIDE",
+    "BABY",
+    "PLANT",
+    "PROTECT"
+   ],
+   "gloss_line": "SEED | PLANT START SEED | SEED HARD COVER | INSIDE BABY PLANT PROTECT",
+   "notes": ""
+  },
+  {
+   "id": "L03",
+   "tier": "CORE",
+   "start_sec": 487.8,
+   "end_sec": 497.4,
+   "spoken_en": "Germination. The seed needs air, water and soil to grow. First tiny roots come out, then the stem grows.",
+   "caption_ur": "انکھوا پھوٹنا۔ بیج کو اگنے کے لیے ہوا، پانی اور مٹی چاہیے۔ پہلے چھوٹی جڑیں نکلتی ہیں، پھر تنا بڑھتا ہے۔",
+   "glosses": [
+    "SEED",
+    "GROW",
+    "NEED",
+    "FS:AIR",
+    "WATER",
+    "FS:SOIL",
+    "FIRST",
+    "ROOT",
+    "TINY",
+    "AFTER",
+    "STEM",
+    "GROW"
+   ],
+   "gloss_line": "SEED GROW NEED | FS:AIR WATER FS:SOIL | FIRST ROOT TINY | AFTER STEM GROW",
+   "notes": "No air or soil entry: fingerspelled."
+  },
+  {
+   "id": "L04",
+   "tier": "CORE",
+   "start_sec": 498.2,
+   "end_sec": 505.4,
+   "spoken_en": "Seedling. A young plant comes out. You can see small leaves on the tiny plant.",
+   "caption_ur": "پنیری۔ ایک ننھا پودا نکلتا ہے۔ ننھے پودے پر چھوٹے پتے نظر آتے ہیں۔",
+   "glosses": [
+    "YOUNG",
+    "PLANT",
+    "TINY",
+    "LEAF",
+    "SEE"
+   ],
+   "gloss_line": "YOUNG PLANT | TINY LEAF SEE",
+   "notes": ""
+  },
+  {
+   "id": "L05",
+   "tier": "CORE",
+   "start_sec": 506.2,
+   "end_sec": 514.8,
+   "spoken_en": "Mature plant. The young plant grows into a big plant with roots, stems and leaves.",
+   "caption_ur": "بالغ پودا۔ ننھا پودا بڑھ کر جڑوں، تنوں اور پتوں والا بڑا پودا بن جاتا ہے۔",
+   "glosses": [
+    "YOUNG",
+    "PLANT",
+    "GROW",
+    "BIG",
+    "PLANT",
+    "ROOT",
+    "STEM",
+    "LEAF"
+   ],
+   "gloss_line": "YOUNG PLANT GROW | BIG PLANT | ROOT STEM LEAF",
+   "notes": ""
+  },
+  {
+   "id": "L06",
+   "tier": "CORE",
+   "start_sec": 515.6,
+   "end_sec": 528.0,
+   "spoken_en": "Flowering. The big plant makes flowers, and the flowers make seeds. The seeds fall down, and the life cycle starts again.",
+   "caption_ur": "پھول آنا۔ بڑا پودا پھول بناتا ہے، اور پھول بیج بناتے ہیں۔ بیج نیچے گرتے ہیں اور دورِ حیات پھر سے شروع ہو جاتا ہے۔",
+   "glosses": [
+    "BIG",
+    "PLANT",
+    "FLOWER",
+    "MAKE",
+    "FLOWER",
+    "SEED",
+    "MAKE",
+    "SEED",
+    "DOWN",
+    "FALL",
+    "LIFE-CYCLE",
+    "AGAIN",
+    "START"
+   ],
+   "gloss_line": "BIG PLANT FLOWER MAKE | FLOWER SEED MAKE | SEED DOWN FALL | LIFE-CYCLE AGAIN START",
+   "notes": ""
+  },
+  {
+   "id": "L07",
+   "tier": "CORE",
+   "start_sec": 528.7,
+   "end_sec": 539.3,
+   "spoken_en": "This is the life cycle of a plant: seed, germination, seedling, mature plant, flowering, and again.",
+   "caption_ur": "یہ پودے کا دورِ حیات ہے: بیج، انکھوا، پنیری، بالغ پودا، پھول، اور پھر سے۔",
+   "glosses": [
+    "THIS",
+    "PLANT",
+    "LIFE-CYCLE",
+    "SEED",
+    "GROW",
+    "YOUNG",
+    "PLANT",
+    "BIG",
+    "PLANT",
+    "FLOWER",
+    "AGAIN"
+   ],
+   "gloss_line": "THIS PLANT LIFE-CYCLE | SEED | GROW | YOUNG PLANT | BIG PLANT | FLOWER | AGAIN",
+   "notes": ""
+  },
+  {
+   "id": "P05",
+   "tier": "CORE",
+   "start_sec": 540.9,
+   "end_sec": 554.9,
+   "spoken_en": "The fern has no flowers. Plants with no flowers are called non-flowering plants.",
+   "caption_ur": "فرن کے پھول نہیں ہوتے۔ جن پودوں کے پھول نہیں ہوتے انہیں بغیر پھول کے پودے کہتے ہیں۔",
+   "glosses": [
+    "FS:FERN",
+    "FLOWER",
+    "NOT",
+    "PLANT",
+    "FLOWER",
+    "NOT",
+    "NAME",
+    "THIS"
+   ],
+   "gloss_line": "FS:FERN FLOWER NOT | PLANT FLOWER NOT | NAME THIS",
+   "notes": "No fern entry: fingerspelled."
+  },
+  {
+   "id": "P06",
+   "tier": "CORE",
+   "start_sec": 554.9,
+   "end_sec": 570.8,
+   "spoken_en": "Under the fern's leaves are little bags of spores. New plants grow from the spores.",
+   "caption_ur": "فرن کے پتوں کے نیچے سپورز کی چھوٹی تھیلیاں ہوتی ہیں۔ سپورز سے نئے پودے اگتے ہیں۔",
+   "glosses": [
+    "LEAF",
+    "DOWN",
+    "FS:SPORE",
+    "TINY",
+    "NEW",
+    "PLANT",
+    "GROW"
+   ],
+   "gloss_line": "LEAF DOWN | FS:SPORE TINY | NEW PLANT GROW",
+   "notes": "No spore entry: fingerspelled."
+  },
+  {
+   "id": "P07",
+   "tier": "CORE",
+   "start_sec": 570.8,
+   "end_sec": 587.2,
+   "spoken_en": "Non-flowering plants are of two kinds. Mosses and ferns use spores. Pine trees use seeds.",
+   "caption_ur": "بغیر پھول کے پودوں کی دو قسمیں ہیں۔ کائی اور فرن سپورز سے اگتے ہیں۔ چیڑ کے درخت بیجوں سے۔",
+   "glosses": [
+    "PLANT",
+    "FLOWER",
+    "NOT",
+    "CATEGORY",
+    "TWO",
+    "FS:MOSS",
+    "FS:FERN",
+    "FS:SPORE",
+    "CONIFER",
+    "TREE",
+    "SEED"
+   ],
+   "gloss_line": "PLANT FLOWER NOT | CATEGORY TWO | FS:MOSS FS:FERN FS:SPORE | CONIFER TREE SEED",
+   "notes": "FERN and SPORE fingerspelled; MOSS fingerspelled once."
+  },
+  {
+   "id": "F01",
+   "tier": "CORE",
+   "start_sec": 587.1,
+   "end_sec": 593.9,
+   "spoken_en": "Now the life cycle of a non-flowering plant, the fern. It uses spores to make new plants.",
+   "caption_ur": "اب بغیر پھول کے پودے، فرن، کا دورِ حیات۔ یہ نئے پودے بنانے کے لیے سپورز استعمال کرتا ہے۔",
+   "glosses": [
+    "NOW",
+    "PLANT",
+    "FLOWER",
+    "NOT",
+    "FS:FERN",
+    "LIFE-CYCLE",
+    "FS:SPORE",
+    "NEW",
+    "PLANT",
+    "MAKE"
+   ],
+   "gloss_line": "NOW PLANT FLOWER NOT FS:FERN LIFE-CYCLE | FS:SPORE NEW PLANT MAKE",
+   "notes": ""
+  },
+  {
+   "id": "F02",
+   "tier": "CORE",
+   "start_sec": 594.6,
+   "end_sec": 604.4,
+   "spoken_en": "First, tiny spores appear under the leaves, in spore cases called sporangia.",
+   "caption_ur": "پہلے پتوں کے نیچے چھوٹے سپورز نکلتے ہیں، سپور کی تھیلیوں میں جنہیں سپورینجیا کہتے ہیں۔",
+   "glosses": [
+    "FIRST",
+    "LEAF",
+    "DOWN",
+    "FS:SPORE",
+    "TINY"
+   ],
+   "gloss_line": "FIRST | LEAF DOWN FS:SPORE TINY",
+   "notes": "'Sporangia' is in the caption only."
+  },
+  {
+   "id": "F03",
+   "tier": "CORE",
+   "start_sec": 605.2,
+   "end_sec": 618.8,
+   "spoken_en": "Next, the grown plant makes male and female cells. They join, and a new fern grows.",
+   "caption_ur": "پھر بڑا پودا نر اور مادہ خلیے بناتا ہے۔ یہ آپس میں ملتے ہیں اور نیا فرن اگتا ہے۔",
+   "glosses": [
+    "AFTER",
+    "BIG",
+    "PLANT",
+    "MALE",
+    "FEMALE",
+    "MAKE",
+    "JOIN",
+    "NEW",
+    "FS:FERN",
+    "GROW"
+   ],
+   "gloss_line": "AFTER | BIG PLANT MALE FEMALE MAKE | JOIN | NEW FS:FERN GROW",
+   "notes": "Simplified: the narration's gametophyte, gametes, zygote and DNA are left out. A teacher should check the wording."
+  },
+  {
+   "id": "F04",
+   "tier": "CORE",
+   "start_sec": 619.3,
+   "end_sec": 626.5,
+   "spoken_en": "Last, the fern grows and lets out spores. Then the life cycle starts again.",
+   "caption_ur": "آخر میں فرن بڑا ہو کر سپورز چھوڑتا ہے۔ پھر دورِ حیات دوبارہ شروع ہوتا ہے۔",
+   "glosses": [
+    "FINALLY",
+    "FS:FERN",
+    "GROW",
+    "FS:SPORE",
+    "GIVE",
+    "LIFE-CYCLE",
+    "AGAIN",
+    "START"
+   ],
+   "gloss_line": "FINALLY FS:FERN GROW | FS:SPORE GIVE | LIFE-CYCLE AGAIN START",
+   "notes": ""
+  },
+  {
+   "id": "P08",
+   "tier": "CORE",
+   "start_sec": 627.2,
+   "end_sec": 644.6,
+   "spoken_en": "Pine trees make their seeds in cones. New plants grow from the seeds.",
+   "caption_ur": "چیڑ کے درخت اپنے بیج کونز میں بناتے ہیں۔ بیجوں سے نئے پودے اگتے ہیں۔",
+   "glosses": [
+    "CONIFER",
+    "TREE",
+    "CONE",
+    "INSIDE",
+    "SEED",
+    "SEED",
+    "NEW",
+    "PLANT",
+    "GROW"
+   ],
+   "gloss_line": "CONIFER TREE | CONE INSIDE SEED | SEED NEW PLANT GROW",
+   "notes": ""
+  },
+  {
+   "id": "P09",
+   "tier": "CORE",
+   "start_sec": 644.6,
+   "end_sec": 657.9,
+   "spoken_en": "Plants give us oxygen to breathe. We should take care of plants.",
+   "caption_ur": "پودے ہمیں سانس لینے کے لیے آکسیجن دیتے ہیں۔ ہمیں پودوں کا خیال رکھنا چاہیے۔",
+   "glosses": [
+    "PLANT",
+    "OXYGEN",
+    "GIVE",
+    "WE",
+    "BREATHE",
+    "PLANT",
+    "CARE",
+    "MUST"
+   ],
+   "gloss_line": "PLANT OXYGEN GIVE | WE BREATHE | PLANT CARE MUST",
+   "notes": ""
+  },
+  {
+   "id": "P10",
+   "tier": "CORE",
+   "start_sec": 657.8,
+   "end_sec": 664.4,
+   "spoken_en": "Now you know a lot about flowering and non-flowering plants. Goodbye!",
+   "caption_ur": "اب آپ پھول دار اور بغیر پھول کے پودوں کے بارے میں بہت کچھ جانتے ہیں۔ خدا حافظ!",
+   "glosses": [
+    "NOW",
+    "YOU",
+    "KNOW",
+    "PLANT",
+    "FLOWER",
+    "PLANT",
+    "FLOWER",
+    "NOT",
+    "GOODBYE"
+   ],
+   "gloss_line": "NOW YOU KNOW | PLANT FLOWER | PLANT FLOWER NOT | GOODBYE",
+   "notes": ""
+  },
+  {
+   "id": "intro",
+   "tier": "CORE",
+   "start_sec": 0,
+   "end_sec": 0,
+   "spoken_en": "A Grade 4 science lesson in Pakistan Sign Language",
+   "caption_ur": "پاکستانی اشاروں کی زبان میں جماعت چہارم کا سائنس کا سبق",
+   "glosses": [
+    "HELLO",
+    "WE",
+    "LEARN",
+    "ALIVE",
+    "CATEGORY"
+   ],
+   "gloss_line": "HELLO | WE LEARN | ALIVE CATEGORY",
+   "notes": "Title card, our own text."
+  },
+  {
+   "id": "compare",
+   "tier": "CORE",
+   "start_sec": 0,
+   "end_sec": 0,
+   "spoken_en": "Plants make their own food and stay in one place. Animals eat food and move from place to place.",
+   "caption_ur": "پودے اپنی خوراک خود بناتے ہیں اور ایک جگہ رہتے ہیں۔ جانور خوراک کھاتے ہیں اور جگہ جگہ جاتے ہیں۔",
+   "glosses": [
+    "PLANT",
+    "EAT",
+    "MAKE",
+    "STAY",
+    "FS:ANIMAL",
+    "EAT",
+    "MOVE"
+   ],
+   "gloss_line": "PLANT | EAT MAKE | STAY | FS:ANIMAL | EAT | MOVE",
+   "notes": "Title card, our own text."
+  },
+  {
+   "id": "part1",
+   "tier": "CORE",
+   "start_sec": 0,
+   "end_sec": 0,
+   "spoken_en": "Animals with a backbone, and animals without a backbone",
+   "caption_ur": "ریڑھ کی ہڈی والے جانور، اور بغیر ریڑھ کی ہڈی کے جانور",
+   "glosses": [
+    "VERTEBRATE",
+    "INVERTEBRATE"
+   ],
+   "gloss_line": "VERTEBRATE | INVERTEBRATE",
+   "notes": "Title card, our own text."
+  },
+  {
+   "id": "part2",
+   "tier": "CORE",
+   "start_sec": 0,
+   "end_sec": 0,
+   "spoken_en": "Plants with flowers, and plants without flowers",
+   "caption_ur": "پھول دار پودے، اور بغیر پھول کے پودے",
+   "glosses": [
+    "PLANT",
+    "FLOWER",
+    "PLANT",
+    "FLOWER",
+    "NOT"
+   ],
+   "gloss_line": "PLANT FLOWER | PLANT FLOWER NOT",
+   "notes": "Title card, our own text."
+  },
+  {
+   "id": "same",
+   "tier": "CORE",
+   "start_sec": 0,
+   "end_sec": 0,
+   "spoken_en": "All plants have roots, stems and leaves. Flowering plants make flowers and seeds. Non-flowering plants make spores or cones.",
+   "caption_ur": "سب پودوں کی جڑیں، تنے اور پتے ہوتے ہیں۔ پھول دار پودے پھول اور بیج بناتے ہیں۔ بغیر پھول کے پودے سپورز یا کون بناتے ہیں۔",
+   "glosses": [
+    "PLANT",
+    "ALL",
+    "ROOT",
+    "STEM",
+    "LEAF",
+    "SAME",
+    "FLOWER",
+    "PLANT",
+    "FLOWER",
+    "SEED",
+    "MAKE",
+    "PLANT",
+    "FLOWER",
+    "NOT",
+    "FS:SPORE",
+    "CONE"
+   ],
+   "gloss_line": "PLANT ALL | ROOT STEM LEAF SAME | FLOWER PLANT | FLOWER SEED MAKE | PLANT FLOWER NOT | FS:SPORE CONE",
+   "notes": "Title card, our own text."
+  },
+  {
+   "id": "diversity",
+   "tier": "CORE",
+   "start_sec": 0,
+   "end_sec": 0,
+   "spoken_en": "There are many different animals and plants. Every one is special. Let us protect them all.",
+   "caption_ur": "جانوروں اور پودوں کی بہت سی مختلف قسمیں ہیں۔ ہر ایک خاص ہے۔ آئیں ہم ان سب کی حفاظت کریں۔",
+   "glosses": [
+    "FS:ANIMAL",
+    "PLANT",
+    "CATEGORY",
+    "DIFFERENT",
+    "EVERY",
+    "SPECIAL",
+    "WE",
+    "ALL",
+    "PROTECT"
+   ],
+   "gloss_line": "FS:ANIMAL PLANT | CATEGORY DIFFERENT | EVERY SPECIAL | WE ALL PROTECT",
+   "notes": "Title card, our own text."
+  },
+  {
+   "id": "end",
+   "tier": "CORE",
+   "start_sec": 0,
+   "end_sec": 0,
+   "spoken_en": "You have learned about the groups of living things.",
+   "caption_ur": "آپ نے جانداروں کے گروہوں کے بارے میں سیکھ لیا۔",
+   "glosses": [
+    "YOU",
+    "LEARN",
+    "FINISH"
+   ],
+   "gloss_line": "YOU LEARN FINISH",
+   "notes": "Title card, our own text."
+  }
+ ],
+ "signs": {
+  "AFTER": {
+   "status": "FOUND",
+   "title": "after",
+   "urdu": "کے بعد",
+   "cat": "calendar-time",
+   "url": "https://psl.org.pk/dictionary/22-calendar-time/1148-after",
+   "note": ""
+  },
+  "AGAIN": {
+   "status": "FOUND",
+   "title": "again",
+   "urdu": "دوبارَہ",
+   "cat": "calendar-time",
+   "url": "https://psl.org.pk/dictionary/22-calendar-time/1150-again",
+   "note": ""
+  },
+  "ALIVE": {
+   "status": "FOUND",
+   "title": "alive",
+   "urdu": "زِندَہ",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5428-alive",
+   "note": "Used for 'living' in 'living things'."
+  },
+  "ALL": {
+   "status": "FOUND",
+   "title": "all",
+   "urdu": "سب",
+   "cat": "pronouns",
+   "url": "https://psl.org.pk/dictionary/63-pronouns/4092-all",
+   "note": ""
+  },
+  "AMPHIBIAN": {
+   "status": "FOUND",
+   "title": "amphibians",
+   "urdu": "پانی اور خُشکی  میں رہنے والا جانور",
+   "cat": "science",
+   "url": "https://psl.org.pk/dictionary/64-science/4132-amphibians",
+   "note": ""
+  },
+  "ANT": {
+   "status": "FOUND",
+   "title": "ant",
+   "urdu": "چِيونٹی",
+   "cat": "insects-spiders-reptiles",
+   "url": "https://psl.org.pk/dictionary/45-insects-spiders-reptiles/2585-ant",
+   "note": ""
+  },
+  "BABY": {
+   "status": "SUBSTITUTE",
+   "title": "baby",
+   "urdu": "چھوٹا بچہ",
+   "cat": "family-marriage",
+   "url": "https://psl.org.pk/dictionary/32-family-marriage/1601-baby",
+   "note": "Baby (child) used for the baby plant inside a seed (embryo). Confirm."
+  },
+  "BEAR": {
+   "status": "FOUND",
+   "title": "bear",
+   "urdu": "بھالُو",
+   "cat": "mammals",
+   "url": "https://psl.org.pk/dictionary/51-mammals/2847-bear",
+   "note": ""
+  },
+  "BEAUTIFUL": {
+   "status": "FOUND",
+   "title": "beautiful",
+   "urdu": "خوبصورت",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5456-beautiful",
+   "note": ""
+  },
+  "BEE": {
+   "status": "FOUND",
+   "title": "bee",
+   "urdu": "شہد کی مکھی ",
+   "cat": "insects-spiders-reptiles",
+   "url": "https://psl.org.pk/dictionary/45-insects-spiders-reptiles/7079-bee",
+   "note": ""
+  },
+  "BIG": {
+   "status": "FOUND",
+   "title": "Big",
+   "urdu": "بڑا",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/8066-big",
+   "note": ""
+  },
+  "BIRD": {
+   "status": "FOUND",
+   "title": "bird",
+   "urdu": "پَرِندَہ",
+   "cat": "birds",
+   "url": "https://psl.org.pk/dictionary/17-birds/740-bird",
+   "note": ""
+  },
+  "BODY": {
+   "status": "FOUND",
+   "title": "Body",
+   "urdu": "جسم",
+   "cat": "body-anatomy",
+   "url": "https://psl.org.pk/dictionary/18-body-anatomy/782-body",
+   "note": ""
+  },
+  "BONE": {
+   "status": "FOUND",
+   "title": "bone",
+   "urdu": "ہڈّی",
+   "cat": "body-anatomy",
+   "url": "https://psl.org.pk/dictionary/18-body-anatomy/783-bone",
+   "note": ""
+  },
+  "BREATHE": {
+   "status": "FOUND",
+   "title": "breathe",
+   "urdu": "سانس لینا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/4869-breathe",
+   "note": ""
+  },
+  "CARE": {
+   "status": "FOUND",
+   "title": "Care",
+   "urdu": "دیکھ بھال",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/8078-care",
+   "note": "Take care of."
+  },
+  "CATEGORY": {
+   "status": "SUBSTITUTE",
+   "title": "category",
+   "urdu": "قسم",
+   "cat": "nouns-general",
+   "url": "https://psl.org.pk/dictionary/57-nouns-general/3258-category",
+   "note": "Use for 'type'. The dictionary 'type' means typing, 'kind' means kind-hearted."
+  },
+  "CHECK": {
+   "status": "FOUND",
+   "title": "check",
+   "urdu": "جانچنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/4896-check",
+   "note": ""
+  },
+  "CLEAN": {
+   "status": "SUBSTITUTE",
+   "title": "tidy",
+   "urdu": "صاف سُتھرا",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5930-tidy",
+   "note": "Tidy used for clean. No clean entry."
+  },
+  "CONE": {
+   "status": "SUBSTITUTE",
+   "title": "cone",
+   "urdu": "مخروط",
+   "cat": "nouns-general",
+   "url": "https://psl.org.pk/dictionary/57-nouns-general/3301-cone",
+   "note": "The entry may mean the shape (cone); a pine cone is meant. Confirm."
+  },
+  "CONIFER": {
+   "status": "FOUND",
+   "title": "conifer",
+   "urdu": "نوع صنوبر",
+   "cat": "flowers-plants-trees",
+   "url": "https://psl.org.pk/dictionary/35-flowers-plants-trees/1844-conifer",
+   "note": "Used for the pine tree."
+  },
+  "CRAB": {
+   "status": "FOUND",
+   "title": "crab",
+   "urdu": "کیکڑا",
+   "cat": "marine-life",
+   "url": "https://psl.org.pk/dictionary/52-marine-life/2914-crab",
+   "note": ""
+  },
+  "DIFFERENT": {
+   "status": "FOUND",
+   "title": "different",
+   "urdu": "مختلف",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5538-different",
+   "note": ""
+  },
+  "DOG": {
+   "status": "FOUND",
+   "title": "dog",
+   "urdu": "کُتا",
+   "cat": "mammals",
+   "url": "https://psl.org.pk/dictionary/51-mammals/2861-dog",
+   "note": ""
+  },
+  "DOWN": {
+   "status": "SUBSTITUTE",
+   "title": "Down",
+   "urdu": "نیچے",
+   "cat": "adverbs",
+   "url": "https://psl.org.pk/dictionary/2-adverbs/8104-down",
+   "note": "Down used for 'under' (the leaves)."
+  },
+  "EAGLE": {
+   "status": "FOUND",
+   "title": "Eagle",
+   "urdu": "عقاب",
+   "cat": "birds",
+   "url": "https://psl.org.pk/dictionary/17-birds/8065-eagle",
+   "note": ""
+  },
+  "EARTHWORM": {
+   "status": "FOUND",
+   "title": "earthworm",
+   "urdu": "کیچوا",
+   "cat": "insects-spiders-reptiles",
+   "url": "https://psl.org.pk/dictionary/45-insects-spiders-reptiles/2596-earthworm",
+   "note": ""
+  },
+  "EASY": {
+   "status": "FOUND",
+   "title": "easy",
+   "urdu": "آسان",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5558-easy",
+   "note": ""
+  },
+  "EAT": {
+   "status": "FOUND",
+   "title": "Eat",
+   "urdu": "کهانا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/8070-eat",
+   "note": ""
+  },
+  "ELEPHANT": {
+   "status": "FOUND",
+   "title": "elephant",
+   "urdu": "ہاتھی",
+   "cat": "mammals",
+   "url": "https://psl.org.pk/dictionary/51-mammals/2863-elephant",
+   "note": ""
+  },
+  "EVERY": {
+   "status": "FOUND",
+   "title": "every",
+   "urdu": "سَب",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5578-every",
+   "note": ""
+  },
+  "EXAMPLE": {
+   "status": "FOUND",
+   "title": "example",
+   "urdu": "مثال",
+   "cat": "nouns-general",
+   "url": "https://psl.org.pk/dictionary/57-nouns-general/3377-example",
+   "note": "Used for 'like' (for example)."
+  },
+  "FEMALE": {
+   "status": "FOUND",
+   "title": "female",
+   "urdu": "مادہ",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5606-female",
+   "note": ""
+  },
+  "FINALLY": {
+   "status": "FOUND",
+   "title": "Finally",
+   "urdu": "بلآخر",
+   "cat": "adverbs",
+   "url": "https://psl.org.pk/dictionary/2-adverbs/231-finally",
+   "note": "Used for 'final stage'. The entry 'last' means previous."
+  },
+  "FINISH": {
+   "status": "FOUND",
+   "title": "Finish",
+   "urdu": "ختم",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/8047-finish",
+   "note": ""
+  },
+  "FIRST": {
+   "status": "FOUND",
+   "title": "first",
+   "urdu": "پہلا",
+   "cat": "numbers",
+   "url": "https://psl.org.pk/dictionary/58-numbers/3719-first",
+   "note": ""
+  },
+  "FISH": {
+   "status": "FOUND",
+   "title": "fish",
+   "urdu": "مچھلی",
+   "cat": "marine-life",
+   "url": "https://psl.org.pk/dictionary/52-marine-life/2918-fish",
+   "note": ""
+  },
+  "FIVE": {
+   "status": "FOUND",
+   "title": "five",
+   "urdu": "پانچ",
+   "cat": "numbers",
+   "url": "https://psl.org.pk/dictionary/58-numbers/7426-five",
+   "note": ""
+  },
+  "FLOWER": {
+   "status": "FOUND",
+   "title": "flower",
+   "urdu": "پھول",
+   "cat": "flowers-plants-trees",
+   "url": "https://psl.org.pk/dictionary/35-flowers-plants-trees/1855-flower",
+   "note": ""
+  },
+  "FORGET": {
+   "status": "FOUND",
+   "title": "forget",
+   "urdu": "بھولنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5050-forget",
+   "note": ""
+  },
+  "FROG": {
+   "status": "FOUND",
+   "title": "frog",
+   "urdu": "مَينڈک",
+   "cat": "insects-spiders-reptiles",
+   "url": "https://psl.org.pk/dictionary/45-insects-spiders-reptiles/2600-frog",
+   "note": ""
+  },
+  "FRUIT": {
+   "status": "FOUND",
+   "title": "fruit",
+   "urdu": "پھَل",
+   "cat": "fruits",
+   "url": "https://psl.org.pk/dictionary/38-fruits/2025-fruit",
+   "note": ""
+  },
+  "GARDEN": {
+   "status": "FOUND",
+   "title": "Garden",
+   "urdu": "باغ",
+   "cat": "around-the-house",
+   "url": "https://psl.org.pk/dictionary/10-around-the-house/421-garden",
+   "note": ""
+  },
+  "GIVE": {
+   "status": "FOUND",
+   "title": "give",
+   "urdu": "دینا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5058-give",
+   "note": ""
+  },
+  "GOODBYE": {
+   "status": "FOUND",
+   "title": "goodbye",
+   "urdu": "خدا حافظ",
+   "cat": "sentences",
+   "url": "https://psl.org.pk/dictionary/65-sentences/4305-goodbye",
+   "note": ""
+  },
+  "GROW": {
+   "status": "FOUND",
+   "title": "grow",
+   "urdu": "بڑھنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/7461-grow",
+   "note": ""
+  },
+  "HARD": {
+   "status": "FOUND",
+   "title": "hard",
+   "urdu": "سَخت",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5645-hard",
+   "note": "Used for the hard cover of a seed."
+  },
+  "HELLO": {
+   "status": "FOUND",
+   "title": "hello",
+   "urdu": "ہیلو",
+   "cat": "sentences",
+   "url": "https://psl.org.pk/dictionary/65-sentences/4309-hello",
+   "note": ""
+  },
+  "HIBISCUS": {
+   "status": "FOUND",
+   "title": "china rose",
+   "urdu": "چینی گلاب",
+   "cat": "flowers-plants-trees",
+   "url": "https://psl.org.pk/dictionary/35-flowers-plants-trees/1843-china-rose",
+   "note": "China rose is the hibiscus (gurhal)."
+  },
+  "HONEY": {
+   "status": "FOUND",
+   "title": "honey",
+   "urdu": "شہد",
+   "cat": "food-general",
+   "url": "https://psl.org.pk/dictionary/36-food-general/1941-honey",
+   "note": ""
+  },
+  "HOUSE": {
+   "status": "SUBSTITUTE",
+   "title": "House",
+   "urdu": "گھر",
+   "cat": "around-the-house",
+   "url": "https://psl.org.pk/dictionary/10-around-the-house/8060-house",
+   "note": "House used for 'home' (of animals)."
+  },
+  "INSIDE": {
+   "status": "FOUND",
+   "title": "inside",
+   "urdu": "کے اندر",
+   "cat": "prepositions",
+   "url": "https://psl.org.pk/dictionary/61-prepositions/3884-inside",
+   "note": ""
+  },
+  "INTERESTING": {
+   "status": "FOUND",
+   "title": "interesting",
+   "urdu": "دِلچَسپ",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5687-interesting",
+   "note": ""
+  },
+  "INVERTEBRATE": {
+   "status": "FOUND",
+   "title": "invertebrate",
+   "urdu": "ریڑھ کی ہڈّی کے بَغیر",
+   "cat": "science",
+   "url": "https://psl.org.pk/dictionary/64-science/4193-invertebrate",
+   "note": ""
+  },
+  "JELLYFISH": {
+   "status": "FOUND",
+   "title": "jelly fish",
+   "urdu": "جیلی فش",
+   "cat": "marine-life",
+   "url": "https://psl.org.pk/dictionary/52-marine-life/2921-jelly-fish",
+   "note": ""
+  },
+  "JOIN": {
+   "status": "FOUND",
+   "title": "join",
+   "urdu": "مِلانا ۔ لگانا۔",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5099-join",
+   "note": ""
+  },
+  "KNOW": {
+   "status": "FOUND",
+   "title": "know",
+   "urdu": "جاننا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5106-know",
+   "note": ""
+  },
+  "LEAF": {
+   "status": "FOUND",
+   "title": "leaf",
+   "urdu": "پَتّا",
+   "cat": "flowers-plants-trees",
+   "url": "https://psl.org.pk/dictionary/35-flowers-plants-trees/1867-leaf",
+   "note": ""
+  },
+  "LEARN": {
+   "status": "FOUND",
+   "title": "learn",
+   "urdu": "سیکھنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5109-learn",
+   "note": ""
+  },
+  "LIFE-CYCLE": {
+   "status": "FOUND",
+   "title": "life cycle",
+   "urdu": "گردش زندگی",
+   "cat": "science",
+   "url": "https://psl.org.pk/dictionary/64-science/4196-life-cycle",
+   "note": ""
+  },
+  "LIZARD": {
+   "status": "FOUND",
+   "title": "Lizard",
+   "urdu": "چھپکلی",
+   "cat": "insects-spiders-reptiles",
+   "url": "https://psl.org.pk/dictionary/45-insects-spiders-reptiles/8064-lizard",
+   "note": ""
+  },
+  "LOOK": {
+   "status": "SUBSTITUTE",
+   "title": "See",
+   "urdu": "دیکهنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/8102-see",
+   "note": "Use SEE."
+  },
+  "LOVE": {
+   "status": "FOUND",
+   "title": "love",
+   "urdu": "پیار  کَرنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5122-love",
+   "note": ""
+  },
+  "MAKE": {
+   "status": "FOUND",
+   "title": "make",
+   "urdu": "بَنانا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5124-make",
+   "note": ""
+  },
+  "MALE": {
+   "status": "FOUND",
+   "title": "male",
+   "urdu": "نر",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5723-male",
+   "note": ""
+  },
+  "MAMMAL": {
+   "status": "FOUND",
+   "title": "mammals",
+   "urdu": "میمل",
+   "cat": "mammals",
+   "url": "https://psl.org.pk/dictionary/51-mammals/2884-mammals",
+   "note": ""
+  },
+  "MANGO": {
+   "status": "FOUND",
+   "title": "mango",
+   "urdu": "آم",
+   "cat": "fruits",
+   "url": "https://psl.org.pk/dictionary/38-fruits/2033-mango",
+   "note": ""
+  },
+  "MEET": {
+   "status": "FOUND",
+   "title": "meet",
+   "urdu": "مِلنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5128-meet",
+   "note": ""
+  },
+  "MOST": {
+   "status": "FOUND",
+   "title": "most",
+   "urdu": "سب سے زیادہ",
+   "cat": "pronouns",
+   "url": "https://psl.org.pk/dictionary/63-pronouns/4108-most",
+   "note": ""
+  },
+  "MOVE": {
+   "status": "FOUND",
+   "title": "Move",
+   "urdu": "حرکت",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/8101-move",
+   "note": ""
+  },
+  "NAME": {
+   "status": "FOUND",
+   "title": "name",
+   "urdu": "نام",
+   "cat": "banking",
+   "url": "https://psl.org.pk/dictionary/12-banking/600-name",
+   "note": ""
+  },
+  "NATURE": {
+   "status": "FOUND",
+   "title": "nature",
+   "urdu": "فطرت",
+   "cat": "nouns-general",
+   "url": "https://psl.org.pk/dictionary/57-nouns-general/3527-nature",
+   "note": ""
+  },
+  "NEED": {
+   "status": "FOUND",
+   "title": "need",
+   "urdu": "ضرورت هونا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5134-need",
+   "note": ""
+  },
+  "NEW": {
+   "status": "FOUND",
+   "title": "new",
+   "urdu": "نیا",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5751-new",
+   "note": ""
+  },
+  "NOW": {
+   "status": "FOUND",
+   "title": "Now",
+   "urdu": "ابھی",
+   "cat": "adverbs",
+   "url": "https://psl.org.pk/dictionary/2-adverbs/248-now",
+   "note": ""
+  },
+  "OCTOPUS": {
+   "status": "FOUND",
+   "title": "octopus",
+   "urdu": "اَکٹوپس",
+   "cat": "marine-life",
+   "url": "https://psl.org.pk/dictionary/52-marine-life/2925-octopus",
+   "note": ""
+  },
+  "OXYGEN": {
+   "status": "FOUND",
+   "title": "oxygen",
+   "urdu": "آکسیجن",
+   "cat": "science",
+   "url": "https://psl.org.pk/dictionary/64-science/4217-oxygen",
+   "note": ""
+  },
+  "PAPAYA": {
+   "status": "FOUND",
+   "title": "papaya",
+   "urdu": "پپیتا",
+   "cat": "fruits",
+   "url": "https://psl.org.pk/dictionary/38-fruits/2036-papaya",
+   "note": ""
+  },
+  "PARROT": {
+   "status": "FOUND",
+   "title": "parrot",
+   "urdu": "طوطا",
+   "cat": "birds",
+   "url": "https://psl.org.pk/dictionary/17-birds/759-parrot",
+   "note": ""
+  },
+  "PLANT": {
+   "status": "SUBSTITUTE",
+   "title": "grow (plant)",
+   "urdu": "اگنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5065-grow-plant",
+   "note": "No noun entry for plant; the sign for a plant growing is used. Confirm."
+  },
+  "PROTECT": {
+   "status": "FOUND",
+   "title": "protect",
+   "urdu": "بچانا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5172-protect",
+   "note": ""
+  },
+  "REMEMBER": {
+   "status": "FOUND",
+   "title": "remember",
+   "urdu": "یاد کرنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5191-remember",
+   "note": ""
+  },
+  "REPTILE": {
+   "status": "FOUND",
+   "title": "reptile",
+   "urdu": "رینگنے والے جانور",
+   "cat": "insects-spiders-reptiles",
+   "url": "https://psl.org.pk/dictionary/45-insects-spiders-reptiles/2612-reptile",
+   "note": ""
+  },
+  "ROOT": {
+   "status": "FOUND",
+   "title": "root",
+   "urdu": "جڑ",
+   "cat": "flowers-plants-trees",
+   "url": "https://psl.org.pk/dictionary/35-flowers-plants-trees/1897-root",
+   "note": ""
+  },
+  "ROSE": {
+   "status": "FOUND",
+   "title": "rose",
+   "urdu": "گلاب",
+   "cat": "flowers-plants-trees",
+   "url": "https://psl.org.pk/dictionary/35-flowers-plants-trees/1898-rose",
+   "note": ""
+  },
+  "SAME": {
+   "status": "FOUND",
+   "title": "Same",
+   "urdu": "ایک جیسا",
+   "cat": "adverbs",
+   "url": "https://psl.org.pk/dictionary/2-adverbs/8056-same",
+   "note": ""
+  },
+  "SEE": {
+   "status": "FOUND",
+   "title": "See",
+   "urdu": "دیکهنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/8102-see",
+   "note": ""
+  },
+  "SEED": {
+   "status": "FOUND",
+   "title": "seed",
+   "urdu": "بيج",
+   "cat": "flowers-plants-trees",
+   "url": "https://psl.org.pk/dictionary/35-flowers-plants-trees/1901-seed",
+   "note": ""
+  },
+  "SHARK": {
+   "status": "FOUND",
+   "title": "shark",
+   "urdu": "شارک مچھلی",
+   "cat": "marine-life",
+   "url": "https://psl.org.pk/dictionary/52-marine-life/2932-shark",
+   "note": ""
+  },
+  "SIX": {
+   "status": "FOUND",
+   "title": "Six",
+   "urdu": "چھ",
+   "cat": "numbers",
+   "url": "https://psl.org.pk/dictionary/58-numbers/8033-six",
+   "note": ""
+  },
+  "SKELETON": {
+   "status": "FOUND",
+   "title": "Skeleton",
+   "urdu": "ڈھانچَ",
+   "cat": "body-anatomy",
+   "url": "https://psl.org.pk/dictionary/18-body-anatomy/836-skeleton",
+   "note": ""
+  },
+  "SNAIL": {
+   "status": "FOUND",
+   "title": "snail",
+   "urdu": "گُھونگا",
+   "cat": "marine-life",
+   "url": "https://psl.org.pk/dictionary/52-marine-life/2933-snail",
+   "note": ""
+  },
+  "SPECIAL": {
+   "status": "FOUND",
+   "title": "special",
+   "urdu": "خاص",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5888-special",
+   "note": ""
+  },
+  "START": {
+   "status": "FOUND",
+   "title": "Start",
+   "urdu": "شروع",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/8046-start",
+   "note": ""
+  },
+  "STAY": {
+   "status": "FOUND",
+   "title": "stay",
+   "urdu": "ٹھہرنا",
+   "cat": "verbs",
+   "url": "https://psl.org.pk/dictionary/72-verbs/5265-stay",
+   "note": ""
+  },
+  "STEM": {
+   "status": "FOUND",
+   "title": "stem",
+   "urdu": "ڈالی",
+   "cat": "flowers-plants-trees",
+   "url": "https://psl.org.pk/dictionary/35-flowers-plants-trees/1905-stem",
+   "note": ""
+  },
+  "STRANGE": {
+   "status": "FOUND",
+   "title": "strange",
+   "urdu": "عجیب",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5900-strange",
+   "note": ""
+  },
+  "SUNFLOWER": {
+   "status": "FOUND",
+   "title": "sunflower",
+   "urdu": "سُورج مُکھی",
+   "cat": "flowers-plants-trees",
+   "url": "https://psl.org.pk/dictionary/35-flowers-plants-trees/1906-sunflower",
+   "note": ""
+  },
+  "TINY": {
+   "status": "SUBSTITUTE",
+   "title": "tiny",
+   "urdu": "چھوٹا سا ۔",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5932-tiny",
+   "note": "Tiny used for small. No small entry."
+  },
+  "TODAY": {
+   "status": "FOUND",
+   "title": "today",
+   "urdu": "آج",
+   "cat": "calendar-time",
+   "url": "https://psl.org.pk/dictionary/22-calendar-time/1193-today",
+   "note": ""
+  },
+  "TREE": {
+   "status": "FOUND",
+   "title": "tree",
+   "urdu": "درخت",
+   "cat": "flowers-plants-trees",
+   "url": "https://psl.org.pk/dictionary/35-flowers-plants-trees/1910-tree",
+   "note": ""
+  },
+  "TWO": {
+   "status": "FOUND",
+   "title": "two",
+   "urdu": "دو",
+   "cat": "numbers",
+   "url": "https://psl.org.pk/dictionary/58-numbers/7775-two",
+   "note": ""
+  },
+  "VERTEBRATE": {
+   "status": "FOUND",
+   "title": "vertebrate",
+   "urdu": "ریڑھ دار",
+   "cat": "science",
+   "url": "https://psl.org.pk/dictionary/64-science/4257-vertebrate",
+   "note": ""
+  },
+  "WATER": {
+   "status": "SUBSTITUTE",
+   "title": "water",
+   "urdu": "پانی",
+   "cat": "drinks",
+   "url": "https://psl.org.pk/dictionary/31-drinks/7070-water",
+   "note": "Water (drink) used for the sea. No sea entry."
+  },
+  "YES": {
+   "status": "FOUND",
+   "title": "yes",
+   "urdu": "جی ہاں",
+   "cat": "sentences",
+   "url": "https://psl.org.pk/dictionary/65-sentences/4396-yes",
+   "note": ""
+  },
+  "YOUNG": {
+   "status": "FOUND",
+   "title": "young",
+   "urdu": "جَوان",
+   "cat": "adjectives",
+   "url": "https://psl.org.pk/dictionary/1-adjectives/5991-young",
+   "note": ""
+  }
+ }
+}

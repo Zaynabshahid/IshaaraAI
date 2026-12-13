@@ -20,3 +20,5 @@ videos/*/tests/*.blend
 prototype/data/source/
 prototype/data/library/
 prototype/output/
+# what make_collage.py finds once (YouTube's captions among it): made again when needed
+videos/*/output/collage/

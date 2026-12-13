@@ -1,0 +1,563 @@
+{
+ "heading": "Groups of Living Things",
+ "grade": "Grade 4 Science",
+ "file_name": "Living_Things_Lesson",
+ "pictures_credit": "Happy Learning English and learning junction",
+ "sources": [
+  {
+   "start": 0.0,
+   "url": "https://www.youtube.com/watch?v=LGxmZqQBOdU",
+   "channel": "Happy Learning English",
+   "title": "THE ANIMAL KINGDOM. VERTEBRATES AND INVERTEBRATES | Educational Videos for Kids"
+  },
+  {
+   "start": 413.0,
+   "url": "https://www.youtube.com/watch?v=FbrjnHm-CnI",
+   "channel": "learning junction",
+   "title": "Flowering and non flowering plants | Plant life cycle | Video for Kids"
+  }
+ ],
+ "question_signs": {
+  "A10": [
+   "BEAR",
+   "VERTEBRATE"
+  ]
+ },
+ "segments": [
+  {
+   "id": "intro",
+   "card": true,
+   "title": "Groups of Living Things",
+   "title_ur": "جانداروں کے گروہ",
+   "text": "A Grade 4 science lesson in Pakistan Sign Language",
+   "text_ur": "پاکستانی اشاروں کی زبان میں جماعت چہارم کا سائنس کا سبق",
+   "note": "Ishaara AI, by Zaynab Shahid and Laiba Riaz",
+   "gloss_line": "HELLO | WE LEARN | ALIVE CATEGORY"
+  },
+  {
+   "id": "G01",
+   "part": "Part 1: Animals",
+   "video": [
+    6.4,
+    14.2
+   ],
+   "en": "Hello, friends! Today we meet a group of living things that I really love.",
+   "ur": "ہیلو دوستو! آج ہم جانداروں کے ایک گروہ سے ملیں گے جو مجھے بہت پسند ہے۔"
+  },
+  {
+   "id": "G02",
+   "part": "Part 1: Animals",
+   "video": [
+    17.2,
+    21.9
+   ],
+   "en": "Today we get to know the animal kingdom.",
+   "ur": "آج ہم جانوروں کی دنیا کو جانیں گے۔"
+  },
+  {
+   "id": "compare",
+   "card": true,
+   "title": "Plants and animals",
+   "title_ur": "پودے اور جانور",
+   "text": "Plants make their own food and stay in one place. Animals eat food and move from place to place.",
+   "text_ur": "پودے اپنی خوراک خود بناتے ہیں اور ایک جگہ رہتے ہیں۔ جانور خوراک کھاتے ہیں اور جگہ جگہ جاتے ہیں۔",
+   "gloss_line": "PLANT | EAT MAKE | STAY | FS:ANIMAL | EAT | MOVE"
+  },
+  {
+   "id": "part1",
+   "card": true,
+   "title": "Part 1: Animals",
+   "title_ur": "حصہ 1: جانور",
+   "text": "Animals with a backbone, and animals without a backbone",
+   "text_ur": "ریڑھ کی ہڈی والے جانور، اور بغیر ریڑھ کی ہڈی کے جانور",
+   "gloss_line": "VERTEBRATE | INVERTEBRATE"
+  },
+  {
+   "id": "A01",
+   "part": "Part 1: Animals",
+   "video": [
+    32.1,
+    42.4
+   ],
+   "en": "Animals are in two big groups: vertebrates and invertebrates.",
+   "ur": "جانوروں کے دو بڑے گروہ ہیں: ریڑھ دار اور بے ریڑھ۔"
+  },
+  {
+   "id": "A02",
+   "part": "Part 1: Animals",
+   "video": [
+    44.2,
+    60.6
+   ],
+   "en": "Vertebrates, like the elephant, the parrot and the frog, have a skeleton inside. They have bones.",
+   "ur": "ریڑھ دار جانوروں، جیسے ہاتھی، طوطا اور مینڈک، کے جسم کے اندر ڈھانچہ ہوتا ہے۔ ان کی ہڈیاں ہوتی ہیں۔"
+  },
+  {
+   "id": "A03",
+   "part": "Part 1: Animals",
+   "video": [
+    61.6,
+    77.9
+   ],
+   "en": "Look! This is the skeleton of an elephant, a frog and a fish.",
+   "ur": "دیکھیں! یہ ہاتھی، مینڈک اور مچھلی کا ڈھانچہ ہے۔"
+  },
+  {
+   "id": "A04",
+   "part": "Part 1: Animals",
+   "video": [
+    78.4,
+    95.6
+   ],
+   "en": "Invertebrates have no bones. There is no skeleton inside them, like the ant and the snail.",
+   "ur": "بے ریڑھ جانوروں کی ہڈیاں نہیں ہوتیں۔ ان کے اندر ڈھانچہ نہیں ہوتا، جیسے چیونٹی اور گھونگا۔"
+  },
+  {
+   "id": "A05",
+   "part": "Part 1: Animals",
+   "video": [
+    96.2,
+    119.8
+   ],
+   "en": "Vertebrates are in five groups. Mammals, like the dog. Birds, like the parrot. Reptiles, like the lizard.",
+   "ur": "ریڑھ دار جانوروں کے پانچ گروہ ہیں۔ ممالیہ، جیسے کتا۔ پرندے، جیسے طوطا۔ رینگنے والے جانور، جیسے چھپکلی۔"
+  },
+  {
+   "id": "A06",
+   "part": "Part 1: Animals",
+   "video": [
+    120.0,
+    131.6
+   ],
+   "en": "Fish, like the shark. Amphibians, like the frog.",
+   "ur": "مچھلیاں، جیسے شارک۔ جل تھلیے، جیسے مینڈک۔"
+  },
+  {
+   "id": "A07",
+   "part": "Part 1: Animals",
+   "video": [
+    132.8,
+    152.6
+   ],
+   "en": "Remember: there are five groups of vertebrates. Mammals, birds, reptiles, fish and amphibians.",
+   "ur": "یاد رکھیں: ریڑھ دار جانوروں کے پانچ گروہ ہیں۔ ممالیہ، پرندے، رینگنے والے جانور، مچھلیاں اور جل تھلیے۔"
+  },
+  {
+   "id": "A08",
+   "part": "Part 1: Animals",
+   "video": [
+    153.0,
+    177.9
+   ],
+   "en": "Invertebrates are of many different kinds, like the crab, the octopus and the worm.",
+   "ur": "بے ریڑھ جانور کئی طرح کے ہیں، جیسے کیکڑا، آکٹوپس اور کیچوا۔"
+  },
+  {
+   "id": "A08b",
+   "part": "Part 1: Animals",
+   "video": [
+    178.3,
+    188.6
+   ],
+   "en": "Echinoderms, like this spiky sea urchin, and sponges.",
+   "ur": "ایکائنوڈرمز، جیسے یہ کانٹے دار سمندری خارپشت، اور اسفنج۔"
+  },
+  {
+   "id": "A09",
+   "part": "Part 1: Animals",
+   "video": [
+    189.6,
+    195.7
+   ],
+   "en": "The jellyfish is an invertebrate too.",
+   "ur": "جیلی فش بھی بے ریڑھ جانور ہے۔"
+  },
+  {
+   "id": "A09b",
+   "part": "Part 1: Animals",
+   "video": [
+    195.9,
+    198.6
+   ],
+   "en": "They really have strange names!",
+   "ur": "ان کے نام واقعی عجیب ہیں!"
+  },
+  {
+   "id": "A09c",
+   "part": "Part 1: Animals",
+   "video": [
+    201.4,
+    214.8
+   ],
+   "en": "Arthropods, molluscs, annelids, echinoderms, sponges and cnidarians: the six groups of invertebrates. They are very interesting!",
+   "ur": "آرتھروپوڈز، مولسکس، اینیلڈز، ایکائنوڈرمز، اسفنج اور نائڈیرینز: بے ریڑھ جانوروں کے چھ گروہ۔ یہ بہت دلچسپ ہیں!"
+  },
+  {
+   "id": "A10",
+   "part": "Part 1: Animals",
+   "video": [
+    221.5,
+    244.8
+   ],
+   "en": "Let us check. Is the bear a vertebrate? Yes! The bear has bones. It is a mammal.",
+   "ur": "آئیں جانچیں۔ کیا ریچھ ریڑھ دار ہے؟ جی ہاں! ریچھ کی ہڈیاں ہوتی ہیں۔ یہ ممالیہ ہے۔"
+  },
+  {
+   "id": "A11",
+   "part": "Part 1: Animals",
+   "video": [
+    246.7,
+    259.0
+   ],
+   "en": "The slug is like a snail with no shell. It is an invertebrate. It has no bones.",
+   "ur": "سلگ بغیر خول کے گھونگے جیسا ہے۔ یہ بے ریڑھ جانور ہے۔ اس کی ہڈیاں نہیں ہوتیں۔"
+  },
+  {
+   "id": "A12",
+   "part": "Part 1: Animals",
+   "video": [
+    259.2,
+    268.3
+   ],
+   "en": "The eagle has bones. It is a bird, so it is a vertebrate.",
+   "ur": "عقاب کی ہڈیاں ہوتی ہیں۔ یہ پرندہ ہے، اس لیے ریڑھ دار ہے۔"
+  },
+  {
+   "id": "A13",
+   "part": "Part 1: Animals",
+   "video": [
+    268.5,
+    296.0
+   ],
+   "en": "Bees have no bones. They are invertebrates, and they make honey.",
+   "ur": "شہد کی مکھیوں کی ہڈیاں نہیں ہوتیں۔ یہ بے ریڑھ جانور ہیں اور شہد بناتی ہیں۔"
+  },
+  {
+   "id": "R01",
+   "part": "Part 1: Animals",
+   "video": [
+    297.7,
+    305.2
+   ],
+   "en": "Now we know more about the animal kingdom, and about vertebrates and invertebrates.",
+   "ur": "اب ہم جانوروں کی دنیا، اور ریڑھ دار اور بے ریڑھ جانوروں کے بارے میں زیادہ جانتے ہیں۔"
+  },
+  {
+   "id": "R02",
+   "part": "Part 1: Animals",
+   "video": [
+    307.2,
+    312.6
+   ],
+   "en": "Let us look at it again, so we do not forget. Let us review!",
+   "ur": "آئیں اسے دوبارہ دیکھیں تاکہ ہم بھول نہ جائیں۔ آئیں دہرائیں!"
+  },
+  {
+   "id": "R03",
+   "part": "Part 1: Animals",
+   "video": [
+    315.6,
+    324.3
+   ],
+   "en": "The animal kingdom has two main groups: vertebrates and invertebrates.",
+   "ur": "جانوروں کی دنیا کے دو بڑے گروہ ہیں: ریڑھ دار اور بے ریڑھ۔"
+  },
+  {
+   "id": "R04",
+   "part": "Part 1: Animals",
+   "video": [
+    324.8,
+    344.6
+   ],
+   "en": "Vertebrates have bones, a skeleton inside. They are in five groups: mammals, birds, reptiles, fish and amphibians.",
+   "ur": "ریڑھ دار جانوروں کی ہڈیاں، یعنی اندر ڈھانچہ ہوتا ہے۔ ان کے پانچ گروہ ہیں: ممالیہ، پرندے، رینگنے والے جانور، مچھلیاں اور جل تھلیے۔"
+  },
+  {
+   "id": "R05",
+   "part": "Part 1: Animals",
+   "video": [
+    347.4,
+    370.9
+   ],
+   "en": "Invertebrates have no skeleton inside and no bones. They are in six groups: arthropods, molluscs, annelids, echinoderms, sponges and cnidarians.",
+   "ur": "بے ریڑھ جانوروں کے اندر ڈھانچہ اور ہڈیاں نہیں ہوتیں۔ ان کے چھ گروہ ہیں: آرتھروپوڈز، مولسکس، اینیلڈز، ایکائنوڈرمز، اسفنج اور نائڈیرینز۔"
+  },
+  {
+   "id": "A14",
+   "part": "Part 1: Animals",
+   "video": [
+    372.8,
+    399.1
+   ],
+   "en": "We must take care of nature, the home of all animals. Let us keep the forests and the seas clean.",
+   "ur": "ہمیں فطرت کا خیال رکھنا چاہیے، جو سب جانوروں کا گھر ہے۔ آئیں جنگلوں اور سمندروں کو صاف رکھیں۔"
+  },
+  {
+   "id": "A15",
+   "part": "Part 1: Animals",
+   "video": [
+    399.2,
+    401.0
+   ],
+   "en": "Goodbye, friends!",
+   "ur": "خدا حافظ دوستو!"
+  },
+  {
+   "id": "part2",
+   "card": true,
+   "title": "Part 2: Plants",
+   "title_ur": "حصہ 2: پودے",
+   "text": "Plants with flowers, and plants without flowers",
+   "text_ur": "پھول دار پودے، اور بغیر پھول کے پودے",
+   "gloss_line": "PLANT FLOWER | PLANT FLOWER NOT"
+  },
+  {
+   "id": "P01",
+   "part": "Part 2: Plants",
+   "video": [
+    413.5,
+    426.4
+   ],
+   "en": "Today we learn about flowering and non-flowering plants. Flowers are beautiful.",
+   "ur": "آج ہم پھول دار اور بغیر پھول کے پودوں کے بارے میں سیکھیں گے۔ پھول خوبصورت ہوتے ہیں۔"
+  },
+  {
+   "id": "P02",
+   "part": "Part 2: Plants",
+   "video": [
+    426.4,
+    432.4
+   ],
+   "en": "These are the fruits of flowering plants. Small seeds are inside the fruits.",
+   "ur": "یہ پھول دار پودوں کے پھل ہیں۔ پھلوں کے اندر چھوٹے بیج ہوتے ہیں۔"
+  },
+  {
+   "id": "P03",
+   "part": "Part 2: Plants",
+   "video": [
+    432.4,
+    443.5
+   ],
+   "en": "Flowering plants make flowers. From the flowers, new plants can grow.",
+   "ur": "پھول دار پودے پھول بناتے ہیں۔ پھولوں سے نئے پودے اگ سکتے ہیں۔"
+  },
+  {
+   "id": "P03b",
+   "part": "Part 2: Plants",
+   "video": [
+    443.4,
+    450.2
+   ],
+   "en": "You can easily see flowering plants. Most plants on land are flowering plants.",
+   "ur": "پھول دار پودے آسانی سے نظر آتے ہیں۔ خشکی کے زیادہ تر پودے پھول دار ہوتے ہیں۔"
+  },
+  {
+   "id": "P04",
+   "part": "Part 2: Plants",
+   "video": [
+    450.7,
+    474.0
+   ],
+   "en": "Look at this garden: the hibiscus, the rose, the sunflower, the mango tree and the papaya. They are flowering plants.",
+   "ur": "اس باغ کو دیکھیں: گڑہل، گلاب، سورج مکھی، آم کا درخت اور پپیتا۔ یہ سب پھول دار پودے ہیں۔"
+  },
+  {
+   "id": "L01",
+   "part": "Part 2: Plants",
+   "video": [
+    473.9,
+    477.8
+   ],
+   "en": "Let us look at the life cycle of flowering plants.",
+   "ur": "آئیں پھول دار پودوں کا دورِ حیات دیکھیں۔"
+  },
+  {
+   "id": "L02",
+   "part": "Part 2: Plants",
+   "video": [
+    478.4,
+    487.4
+   ],
+   "en": "Seed. Plants start life as seeds. A seed has a hard cover that protects the baby plant inside.",
+   "ur": "بیج۔ پودے اپنی زندگی بیج سے شروع کرتے ہیں۔ بیج کا سخت خول اندر موجود ننھے پودے کی حفاظت کرتا ہے۔"
+  },
+  {
+   "id": "L03",
+   "part": "Part 2: Plants",
+   "video": [
+    487.8,
+    497.4
+   ],
+   "en": "Germination. The seed needs air, water and soil to grow. First tiny roots come out, then the stem grows.",
+   "ur": "انکھوا پھوٹنا۔ بیج کو اگنے کے لیے ہوا، پانی اور مٹی چاہیے۔ پہلے چھوٹی جڑیں نکلتی ہیں، پھر تنا بڑھتا ہے۔"
+  },
+  {
+   "id": "L04",
+   "part": "Part 2: Plants",
+   "video": [
+    498.2,
+    505.4
+   ],
+   "en": "Seedling. A young plant comes out. You can see small leaves on the tiny plant.",
+   "ur": "پنیری۔ ایک ننھا پودا نکلتا ہے۔ ننھے پودے پر چھوٹے پتے نظر آتے ہیں۔"
+  },
+  {
+   "id": "L05",
+   "part": "Part 2: Plants",
+   "video": [
+    506.2,
+    514.8
+   ],
+   "en": "Mature plant. The young plant grows into a big plant with roots, stems and leaves.",
+   "ur": "بالغ پودا۔ ننھا پودا بڑھ کر جڑوں، تنوں اور پتوں والا بڑا پودا بن جاتا ہے۔"
+  },
+  {
+   "id": "L06",
+   "part": "Part 2: Plants",
+   "video": [
+    515.6,
+    528.0
+   ],
+   "en": "Flowering. The big plant makes flowers, and the flowers make seeds. The seeds fall down, and the life cycle starts again.",
+   "ur": "پھول آنا۔ بڑا پودا پھول بناتا ہے، اور پھول بیج بناتے ہیں۔ بیج نیچے گرتے ہیں اور دورِ حیات پھر سے شروع ہو جاتا ہے۔"
+  },
+  {
+   "id": "L07",
+   "part": "Part 2: Plants",
+   "video": [
+    528.7,
+    539.3
+   ],
+   "en": "This is the life cycle of a plant: seed, germination, seedling, mature plant, flowering, and again.",
+   "ur": "یہ پودے کا دورِ حیات ہے: بیج، انکھوا، پنیری، بالغ پودا، پھول، اور پھر سے۔"
+  },
+  {
+   "id": "P05",
+   "part": "Part 2: Plants",
+   "video": [
+    540.9,
+    554.9
+   ],
+   "en": "The fern has no flowers. Plants with no flowers are called non-flowering plants.",
+   "ur": "فرن کے پھول نہیں ہوتے۔ جن پودوں کے پھول نہیں ہوتے انہیں بغیر پھول کے پودے کہتے ہیں۔"
+  },
+  {
+   "id": "P06",
+   "part": "Part 2: Plants",
+   "video": [
+    554.9,
+    570.8
+   ],
+   "en": "Under the fern's leaves are little bags of spores. New plants grow from the spores.",
+   "ur": "فرن کے پتوں کے نیچے سپورز کی چھوٹی تھیلیاں ہوتی ہیں۔ سپورز سے نئے پودے اگتے ہیں۔"
+  },
+  {
+   "id": "P07",
+   "part": "Part 2: Plants",
+   "video": [
+    570.8,
+    587.2
+   ],
+   "en": "Non-flowering plants are of two kinds. Mosses and ferns use spores. Pine trees use seeds.",
+   "ur": "بغیر پھول کے پودوں کی دو قسمیں ہیں۔ کائی اور فرن سپورز سے اگتے ہیں۔ چیڑ کے درخت بیجوں سے۔"
+  },
+  {
+   "id": "F01",
+   "part": "Part 2: Plants",
+   "video": [
+    587.1,
+    593.9
+   ],
+   "en": "Now the life cycle of a non-flowering plant, the fern. It uses spores to make new plants.",
+   "ur": "اب بغیر پھول کے پودے، فرن، کا دورِ حیات۔ یہ نئے پودے بنانے کے لیے سپورز استعمال کرتا ہے۔"
+  },
+  {
+   "id": "F02",
+   "part": "Part 2: Plants",
+   "video": [
+    594.6,
+    604.4
+   ],
+   "en": "First, tiny spores appear under the leaves, in spore cases called sporangia.",
+   "ur": "پہلے پتوں کے نیچے چھوٹے سپورز نکلتے ہیں، سپور کی تھیلیوں میں جنہیں سپورینجیا کہتے ہیں۔"
+  },
+  {
+   "id": "F03",
+   "part": "Part 2: Plants",
+   "video": [
+    605.2,
+    618.8
+   ],
+   "en": "Next, the grown plant makes male and female cells. They join, and a new fern grows.",
+   "ur": "پھر بڑا پودا نر اور مادہ خلیے بناتا ہے۔ یہ آپس میں ملتے ہیں اور نیا فرن اگتا ہے۔"
+  },
+  {
+   "id": "F04",
+   "part": "Part 2: Plants",
+   "video": [
+    619.3,
+    626.5
+   ],
+   "en": "Last, the fern grows and lets out spores. Then the life cycle starts again.",
+   "ur": "آخر میں فرن بڑا ہو کر سپورز چھوڑتا ہے۔ پھر دورِ حیات دوبارہ شروع ہوتا ہے۔"
+  },
+  {
+   "id": "P08",
+   "part": "Part 2: Plants",
+   "video": [
+    627.2,
+    644.6
+   ],
+   "en": "Pine trees make their seeds in cones. New plants grow from the seeds.",
+   "ur": "چیڑ کے درخت اپنے بیج کونز میں بناتے ہیں۔ بیجوں سے نئے پودے اگتے ہیں۔"
+  },
+  {
+   "id": "P09",
+   "part": "Part 2: Plants",
+   "video": [
+    644.6,
+    657.9
+   ],
+   "en": "Plants give us oxygen to breathe. We should take care of plants.",
+   "ur": "پودے ہمیں سانس لینے کے لیے آکسیجن دیتے ہیں۔ ہمیں پودوں کا خیال رکھنا چاہیے۔"
+  },
+  {
+   "id": "P10",
+   "part": "Part 2: Plants",
+   "video": [
+    657.8,
+    664.4
+   ],
+   "en": "Now you know a lot about flowering and non-flowering plants. Goodbye!",
+   "ur": "اب آپ پھول دار اور بغیر پھول کے پودوں کے بارے میں بہت کچھ جانتے ہیں۔ خدا حافظ!"
+  },
+  {
+   "id": "same",
+   "card": true,
+   "title": "Same and different",
+   "title_ur": "ایک جیسے اور مختلف",
+   "text": "All plants have roots, stems and leaves. Flowering plants make flowers and seeds. Non-flowering plants make spores or cones.",
+   "text_ur": "سب پودوں کی جڑیں، تنے اور پتے ہوتے ہیں۔ پھول دار پودے پھول اور بیج بناتے ہیں۔ بغیر پھول کے پودے سپورز یا کون بناتے ہیں۔",
+   "gloss_line": "PLANT ALL | ROOT STEM LEAF SAME | FLOWER PLANT | FLOWER SEED MAKE | PLANT FLOWER NOT | FS:SPORE CONE"
+  },
+  {
+   "id": "diversity",
+   "card": true,
+   "title": "So many kinds of life",
+   "title_ur": "زندگی کی کتنی ہی قسمیں",
+   "text": "There are many different animals and plants. Every one is special. Let us protect them all.",
+   "text_ur": "جانوروں اور پودوں کی بہت سی مختلف قسمیں ہیں۔ ہر ایک خاص ہے۔ آئیں ہم ان سب کی حفاظت کریں۔",
+   "gloss_line": "FS:ANIMAL PLANT | CATEGORY DIFFERENT | EVERY SPECIAL | WE ALL PROTECT"
+  },
+  {
+   "id": "end",
+   "card": true,
+   "title": "Well done!",
+   "title_ur": "شاباش!",
+   "text": "You have learned about the groups of living things.",
+   "text_ur": "آپ نے جانداروں کے گروہوں کے بارے میں سیکھ لیا۔",
+   "credits": true,
+   "gloss_line": "YOU LEARN FINISH"
+  }
+ ]
+}

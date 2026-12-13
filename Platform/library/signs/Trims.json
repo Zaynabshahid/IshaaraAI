@@ -8,17 +8,6 @@
   "flags": [],
   "cut": true
  },
- "ALL": {
-  "start": 1.58,
-  "end": 5.49,
-  "duration": 9.4,
-  "second_start": 5.33,
-  "second_end": 7.79,
-  "flags": [
-   "no clear rest between the two performances"
-  ],
-  "cut": true
- },
  "AROUND": {
   "start": 1.94,
   "end": 5.85,
@@ -131,15 +120,6 @@
   "flags": [],
   "cut": true
  },
- "FINISH": {
-  "start": 1.2,
-  "end": 4.0,
-  "duration": 8.84,
-  "second_start": 5.84,
-  "second_end": 8.24,
-  "flags": [],
-  "cut": true
- },
  "FOUR": {
   "start": 2.57,
   "end": 5.0,
@@ -207,84 +187,6 @@
   ],
   "cut": true
  },
- "LETTER-A": {
-  "start": 1.28,
-  "end": 3.84,
-  "duration": 7.24,
-  "second_start": 4.72,
-  "second_end": 6.6,
-  "flags": [],
-  "cut": true
- },
- "LETTER-C": {
-  "start": 1.24,
-  "end": 3.6,
-  "duration": 7.16,
-  "second_start": 4.48,
-  "second_end": 6.52,
-  "flags": [],
-  "cut": true
- },
- "LETTER-E": {
-  "start": 1.08,
-  "end": 3.6,
-  "duration": 7.16,
-  "second_start": 4.4,
-  "second_end": 6.44,
-  "flags": [],
-  "cut": true
- },
- "LETTER-I": {
-  "start": 0.76,
-  "end": 3.24,
-  "duration": 6.6,
-  "second_start": 3.08,
-  "second_end": 5.36,
-  "flags": [
-   "no clear rest between the two performances"
-  ],
-  "cut": true
- },
- "LETTER-L": {
-  "start": 0.92,
-  "end": 2.84,
-  "duration": 6.16,
-  "second_start": 3.96,
-  "second_end": 5.44,
-  "flags": [],
-  "cut": true
- },
- "LETTER-N": {
-  "start": 0.96,
-  "end": 2.5,
-  "duration": 5.64,
-  "second_start": 2.6,
-  "second_end": 5.0,
-  "flags": [
-   "the two performances differ in length (1.2 s and 2.4 s)"
-  ],
-  "cut": true
- },
- "LETTER-O": {
-  "start": 0.96,
-  "end": 2.46,
-  "duration": 5.92,
-  "second_start": 2.56,
-  "second_end": 5.16,
-  "flags": [
-   "the two performances differ in length (1.2 s and 2.6 s)"
-  ],
-  "cut": true
- },
- "LETTER-R": {
-  "start": 1.68,
-  "end": 3.64,
-  "duration": 7.32,
-  "second_start": 4.72,
-  "second_end": 6.04,
-  "flags": [],
-  "cut": true
- },
  "LETTER-T": {
   "start": 1.6,
   "end": 3.92,
@@ -292,17 +194,6 @@
   "second_start": 4.52,
   "second_end": 6.44,
   "flags": [],
-  "cut": true
- },
- "LETTER-U": {
-  "start": 1.36,
-  "end": 3.08,
-  "duration": 6.8,
-  "second_start": 3.2,
-  "second_end": 5.44,
-  "flags": [
-   "the two performances differ in length (1.4 s and 2.2 s)"
-  ],
   "cut": true
  },
  "LETTER-V": {
@@ -343,39 +234,12 @@
   ],
   "cut": true
  },
- "LOOK": {
-  "start": 0.73,
-  "end": 3.7,
-  "duration": 9.56,
-  "second_start": 5.71,
-  "second_end": 8.31,
-  "flags": [],
-  "cut": true
- },
  "MORE": {
   "start": 1.78,
   "end": 4.42,
   "duration": 8.4,
   "second_start": 4.56,
   "second_end": 6.7,
-  "flags": [],
-  "cut": true
- },
- "MOVE": {
-  "start": 0.87,
-  "end": 3.2,
-  "duration": 8.69,
-  "second_start": 5.44,
-  "second_end": 7.37,
-  "flags": [],
-  "cut": true
- },
- "NAME": {
-  "start": 2.02,
-  "end": 3.91,
-  "duration": 9.88,
-  "second_start": 4.84,
-  "second_end": 6.77,
   "flags": [],
   "cut": true
  },
@@ -394,17 +258,6 @@
   "duration": 11.44,
   "second_start": 5.64,
   "second_end": 9.83,
-  "flags": [
-   "no clear rest between the two performances"
-  ],
-  "cut": true
- },
- "NOW": {
-  "start": 1.52,
-  "end": 4.52,
-  "duration": 8.72,
-  "second_start": 4.36,
-  "second_end": 6.8,
   "flags": [
    "no clear rest between the two performances"
   ],
@@ -497,15 +350,6 @@
   "flags": [],
   "cut": true
  },
- "SAME": {
-  "start": 1.43,
-  "end": 4.06,
-  "duration": 10.66,
-  "second_start": 6.97,
-  "second_end": 9.24,
-  "flags": [],
-  "cut": true
- },
  "SEASON": {
   "start": 1.65,
   "end": 5.24,
@@ -522,17 +366,6 @@
   "second_start": 5.73,
   "second_end": 8.75,
   "flags": [],
-  "cut": true
- },
- "SO": {
-  "start": 1.44,
-  "end": 5.0,
-  "duration": 8.64,
-  "second_start": 4.84,
-  "second_end": 7.2,
-  "flags": [
-   "no clear rest between the two performances"
-  ],
   "cut": true
  },
  "SOLAR-SYSTEM": {
@@ -615,15 +448,6 @@
   ],
   "cut": true
  },
- "THIS": {
-  "start": 1.5,
-  "end": 3.75,
-  "duration": 9.0,
-  "second_start": 5.61,
-  "second_end": 7.35,
-  "flags": [],
-  "cut": true
- },
  "TILT": {
   "start": 0.56,
   "end": 3.56,
@@ -648,15 +472,6 @@
   "duration": 9.31,
   "second_start": 5.04,
   "second_end": 7.86,
-  "flags": [],
-  "cut": true
- },
- "TWO": {
-  "start": 2.3,
-  "end": 4.96,
-  "duration": 10.89,
-  "second_start": 6.46,
-  "second_end": 8.84,
   "flags": [],
   "cut": true
  },
@@ -725,39 +540,12 @@
   "flags": [],
   "cut": true
  },
- "YES": {
-  "start": 0.1,
-  "end": 2.73,
-  "duration": 7.13,
-  "second_start": 3.84,
-  "second_end": 6.14,
-  "flags": [],
-  "cut": true
- },
- "YOU": {
-  "start": 1.74,
-  "end": 4.01,
-  "duration": 7.67,
-  "second_start": 4.13,
-  "second_end": 5.99,
-  "flags": [],
-  "cut": true
- },
  "ADVENTURE": {
   "start": 1.66,
   "end": 4.04,
   "duration": 8.32,
   "second_start": 4.16,
   "second_end": 7.07,
-  "flags": [],
-  "cut": true
- },
- "AFTER": {
-  "start": 1.28,
-  "end": 3.96,
-  "duration": 7.88,
-  "second_start": 4.4,
-  "second_end": 6.32,
   "flags": [],
   "cut": true
  },
@@ -785,15 +573,6 @@
   "duration": 10.0,
   "second_start": 5.28,
   "second_end": 8.43,
-  "flags": [],
-  "cut": true
- },
- "CATEGORY": {
-  "start": 2.42,
-  "end": 6.32,
-  "duration": 12.44,
-  "second_start": 7.33,
-  "second_end": 11.63,
   "flags": [],
   "cut": true
  },
@@ -855,39 +634,12 @@
   "flags": [],
   "cut": true
  },
- "COVER": {
-  "start": 1.21,
-  "end": 4.2,
-  "duration": 8.92,
-  "second_start": 4.72,
-  "second_end": 7.31,
-  "flags": [],
-  "cut": true
- },
  "DANGER": {
   "start": 1.57,
   "end": 4.84,
   "duration": 10.0,
   "second_start": 4.92,
   "second_end": 8.39,
-  "flags": [],
-  "cut": true
- },
- "DIFFERENT": {
-  "start": 2.02,
-  "end": 5.88,
-  "duration": 10.92,
-  "second_start": 6.21,
-  "second_end": 9.35,
-  "flags": [],
-  "cut": true
- },
- "EARTH-ALT": {
-  "start": 1.29,
-  "end": 4.32,
-  "duration": 8.96,
-  "second_start": 4.84,
-  "second_end": 7.35,
   "flags": [],
   "cut": true
  },
@@ -911,17 +663,6 @@
   ],
   "cut": true
  },
- "EVERY": {
-  "start": 1.74,
-  "end": 4.52,
-  "duration": 8.2,
-  "second_start": 4.36,
-  "second_end": 6.75,
-  "flags": [
-   "no clear rest between the two performances"
-  ],
-  "cut": true
- },
  "EXAM": {
   "start": 1.37,
   "end": 4.03,
@@ -940,15 +681,6 @@
   "duration": 9.92,
   "second_start": 5.36,
   "second_end": 8.39,
-  "flags": [],
-  "cut": true
- },
- "FALL": {
-  "start": 1.2,
-  "end": 4.64,
-  "duration": 9.4,
-  "second_start": 4.88,
-  "second_end": 7.8,
   "flags": [],
   "cut": true
  },
@@ -976,15 +708,6 @@
   "duration": 8.2,
   "second_start": 4.2,
   "second_end": 6.7,
-  "flags": [],
-  "cut": true
- },
- "FIVE": {
-  "start": 1.8,
-  "end": 3.91,
-  "duration": 9.43,
-  "second_start": 5.71,
-  "second_end": 7.47,
   "flags": [],
   "cut": true
  },
@@ -1024,17 +747,6 @@
   "second_start": 5.04,
   "second_end": 7.34,
   "flags": [],
-  "cut": true
- },
- "HELLO": {
-  "start": 1.41,
-  "end": 5.12,
-  "duration": 8.96,
-  "second_start": 4.96,
-  "second_end": 7.31,
-  "flags": [
-   "no clear rest between the two performances"
-  ],
   "cut": true
  },
  "HELP": {
@@ -1111,36 +823,6 @@
   "flags": [],
   "cut": true
  },
- "LEARN": {
-  "start": 1.33,
-  "end": 4.52,
-  "duration": 9.6,
-  "second_start": 4.88,
-  "second_end": 8.11,
-  "flags": [],
-  "cut": true
- },
- "LETTER-G": {
-  "start": 1.16,
-  "end": 2.92,
-  "duration": 6.16,
-  "second_start": 4.2,
-  "second_end": 5.64,
-  "flags": [],
-  "cut": true
- },
- "LETTER-P": {
-  "start": 1.56,
-  "end": 3.24,
-  "duration": 7.04,
-  "second_start": 3.08,
-  "second_end": 5.56,
-  "flags": [
-   "no clear rest between the two performances",
-   "the two performances differ in length (1.3 s and 2.5 s)"
-  ],
-  "cut": true
- },
  "LUCKY": {
   "start": 1.29,
   "end": 3.96,
@@ -1212,15 +894,6 @@
   "duration": 10.2,
   "second_start": 4.96,
   "second_end": 8.31,
-  "flags": [],
-  "cut": true
- },
- "MUST": {
-  "start": 1.77,
-  "end": 5.04,
-  "duration": 10.56,
-  "second_start": 5.92,
-  "second_end": 9.07,
   "flags": [],
   "cut": true
  },
@@ -1311,15 +984,6 @@
   "flags": [],
   "cut": true
  },
- "PROTECT": {
-  "start": 2.24,
-  "end": 4.37,
-  "duration": 8.84,
-  "second_start": 4.97,
-  "second_end": 7.12,
-  "flags": [],
-  "cut": true
- },
  "REACH": {
   "start": 1.84,
   "end": 4.0,
@@ -1359,15 +1023,6 @@
   ],
   "cut": true
  },
- "REMEMBER": {
-  "start": 1.33,
-  "end": 4.43,
-  "duration": 9.31,
-  "second_start": 4.75,
-  "second_end": 7.78,
-  "flags": [],
-  "cut": true
- },
  "SAVE": {
   "start": 2.98,
   "end": 5.96,
@@ -1377,30 +1032,12 @@
   "flags": [],
   "cut": true
  },
- "SEE": {
-  "start": 0.73,
-  "end": 3.7,
-  "duration": 9.56,
-  "second_start": 5.71,
-  "second_end": 8.31,
-  "flags": [],
-  "cut": true
- },
  "SHADOW": {
   "start": 1.05,
   "end": 4.39,
   "duration": 11.64,
   "second_start": 5.36,
   "second_end": 8.5,
-  "flags": [],
-  "cut": true
- },
- "SIX": {
-  "start": 1.37,
-  "end": 4.33,
-  "duration": 9.62,
-  "second_start": 6.37,
-  "second_end": 8.94,
   "flags": [],
   "cut": true
  },
@@ -1450,15 +1087,6 @@
   "duration": 9.28,
   "second_start": 4.64,
   "second_end": 7.55,
-  "flags": [],
-  "cut": true
- },
- "SPECIAL": {
-  "start": 1.33,
-  "end": 5.0,
-  "duration": 10.0,
-  "second_start": 5.36,
-  "second_end": 8.51,
   "flags": [],
   "cut": true
  },
@@ -1527,15 +1155,6 @@
   "flags": [],
   "cut": true
  },
- "WE": {
-  "start": 1.66,
-  "end": 4.62,
-  "duration": 9.48,
-  "second_start": 4.72,
-  "second_end": 7.79,
-  "flags": [],
-  "cut": true
- },
  "WEAR": {
   "start": 1.21,
   "end": 4.2,
@@ -1599,6 +1218,1172 @@
   "second_start": 5.04,
   "second_end": 7.63,
   "flags": [],
+  "cut": true
+ },
+ "ALIVE": {
+  "start": 1.24,
+  "end": 4.84,
+  "duration": 10.28,
+  "second_start": 6.04,
+  "second_end": 8.76,
+  "flags": [],
+  "cut": true
+ },
+ "ALL": {
+  "start": 1.58,
+  "end": 5.49,
+  "duration": 9.4,
+  "second_start": 5.33,
+  "second_end": 7.79,
+  "flags": [
+   "no clear rest between the two performances"
+  ],
+  "cut": true
+ },
+ "AMPHIBIAN": {
+  "start": 1.45,
+  "end": 6.44,
+  "duration": 12.64,
+  "second_start": 6.88,
+  "second_end": 11.23,
+  "flags": [],
+  "cut": true
+ },
+ "ANT": {
+  "start": 1.72,
+  "end": 5.44,
+  "duration": 11.52,
+  "second_start": 6.56,
+  "second_end": 9.88,
+  "flags": [],
+  "cut": true
+ },
+ "BEAR": {
+  "start": 1.61,
+  "end": 5.52,
+  "duration": 10.96,
+  "second_start": 6.08,
+  "second_end": 9.31,
+  "flags": [],
+  "cut": true
+ },
+ "BEAUTIFUL": {
+  "start": 1.33,
+  "end": 4.71,
+  "duration": 10.48,
+  "second_start": 5.28,
+  "second_end": 9.03,
+  "flags": [],
+  "cut": true
+ },
+ "BEE": {
+  "start": 0.56,
+  "end": 3.12,
+  "duration": 6.68,
+  "second_start": 3.88,
+  "second_end": 5.72,
+  "flags": [],
+  "cut": true
+ },
+ "BIRD": {
+  "start": 1.3,
+  "end": 3.51,
+  "duration": 7.84,
+  "second_start": 4.16,
+  "second_end": 6.26,
+  "flags": [],
+  "cut": true
+ },
+ "BODY": {
+  "start": 1.4,
+  "end": 4.76,
+  "duration": 9.68,
+  "second_start": 5.32,
+  "second_end": 8.16,
+  "flags": [],
+  "cut": true
+ },
+ "BONE": {
+  "start": 1.41,
+  "end": 4.92,
+  "duration": 10.08,
+  "second_start": 5.12,
+  "second_end": 8.51,
+  "flags": [],
+  "cut": true
+ },
+ "BREATHE": {
+  "start": 1.41,
+  "end": 5.28,
+  "duration": 11.16,
+  "second_start": 5.96,
+  "second_end": 9.51,
+  "flags": [],
+  "cut": true
+ },
+ "CARE": {
+  "start": 1.77,
+  "end": 3.83,
+  "duration": 10.09,
+  "second_start": 7.01,
+  "second_end": 8.68,
+  "flags": [],
+  "cut": true
+ },
+ "CATEGORY": {
+  "start": 2.42,
+  "end": 6.32,
+  "duration": 12.44,
+  "second_start": 7.33,
+  "second_end": 11.63,
+  "flags": [],
+  "cut": true
+ },
+ "CLEAN": {
+  "start": 1.37,
+  "end": 6.32,
+  "duration": 12.68,
+  "second_start": 7.12,
+  "second_end": 11.19,
+  "flags": [],
+  "cut": true
+ },
+ "CONE": {
+  "start": 1.25,
+  "end": 4.64,
+  "duration": 10.0,
+  "second_start": 5.08,
+  "second_end": 8.19,
+  "flags": [],
+  "cut": true
+ },
+ "CONIFER": {
+  "start": 1.53,
+  "end": 5.78,
+  "duration": 11.16,
+  "second_start": 5.88,
+  "second_end": 9.43,
+  "flags": [],
+  "cut": true
+ },
+ "CRAB": {
+  "start": 1.25,
+  "end": 3.87,
+  "duration": 9.2,
+  "second_start": 5.41,
+  "second_end": 7.67,
+  "flags": [],
+  "cut": true
+ },
+ "DIFFERENT": {
+  "start": 2.02,
+  "end": 5.88,
+  "duration": 10.92,
+  "second_start": 6.21,
+  "second_end": 9.35,
+  "flags": [],
+  "cut": true
+ },
+ "DOG": {
+  "start": 1.62,
+  "end": 4.68,
+  "duration": 8.6,
+  "second_start": 4.93,
+  "second_end": 6.98,
+  "flags": [],
+  "cut": true
+ },
+ "DOWN": {
+  "start": 0.87,
+  "end": 3.7,
+  "duration": 8.69,
+  "second_start": 5.41,
+  "second_end": 7.84,
+  "flags": [],
+  "cut": true
+ },
+ "EAGLE": {
+  "start": 3.34,
+  "end": 6.63,
+  "duration": 15.7,
+  "second_start": 11.38,
+  "second_end": 14.31,
+  "flags": [],
+  "cut": true
+ },
+ "EARTH-ALT": {
+  "start": 1.25,
+  "end": 4.4,
+  "duration": 8.96,
+  "second_start": 4.8,
+  "second_end": 7.35,
+  "flags": [],
+  "cut": true
+ },
+ "EARTHWORM": {
+  "start": 1.69,
+  "end": 4.75,
+  "duration": 10.76,
+  "second_start": 6.33,
+  "second_end": 9.11,
+  "flags": [],
+  "cut": true
+ },
+ "EAT": {
+  "start": 0.93,
+  "end": 4.2,
+  "duration": 10.39,
+  "second_start": 6.34,
+  "second_end": 9.24,
+  "flags": [],
+  "cut": true
+ },
+ "ELEPHANT": {
+  "start": 1.65,
+  "end": 5.12,
+  "duration": 10.4,
+  "second_start": 5.72,
+  "second_end": 8.59,
+  "flags": [],
+  "cut": true
+ },
+ "EVERY": {
+  "start": 1.74,
+  "end": 4.52,
+  "duration": 8.2,
+  "second_start": 4.36,
+  "second_end": 6.75,
+  "flags": [
+   "no clear rest between the two performances"
+  ],
+  "cut": true
+ },
+ "EXAMPLE": {
+  "start": 2.05,
+  "end": 8.14,
+  "duration": 13.48,
+  "second_start": 8.32,
+  "second_end": 12.34,
+  "flags": [],
+  "cut": true
+ },
+ "FINISH": {
+  "start": 1.2,
+  "end": 4.0,
+  "duration": 8.84,
+  "second_start": 5.84,
+  "second_end": 8.24,
+  "flags": [],
+  "cut": true
+ },
+ "FISH": {
+  "start": 1.45,
+  "end": 4.32,
+  "duration": 9.04,
+  "second_start": 5.08,
+  "second_end": 7.26,
+  "flags": [],
+  "cut": true
+ },
+ "FIVE": {
+  "start": 1.8,
+  "end": 3.91,
+  "duration": 9.43,
+  "second_start": 5.71,
+  "second_end": 7.47,
+  "flags": [],
+  "cut": true
+ },
+ "FLOWER": {
+  "start": 1.5,
+  "end": 4.16,
+  "duration": 7.8,
+  "second_start": 4.0,
+  "second_end": 6.3,
+  "flags": [
+   "no clear rest between the two performances"
+  ],
+  "cut": true
+ },
+ "FROG": {
+  "start": 1.77,
+  "end": 6.36,
+  "duration": 12.04,
+  "second_start": 6.72,
+  "second_end": 10.31,
+  "flags": [],
+  "cut": true
+ },
+ "FRUIT": {
+  "start": 1.22,
+  "end": 3.11,
+  "duration": 7.36,
+  "second_start": 3.92,
+  "second_end": 5.74,
+  "flags": [],
+  "cut": true
+ },
+ "GARDEN": {
+  "start": 1.48,
+  "end": 4.4,
+  "duration": 9.04,
+  "second_start": 4.24,
+  "second_end": 7.2,
+  "flags": [
+   "no clear rest between the two performances"
+  ],
+  "cut": true
+ },
+ "GIVE": {
+  "start": 1.24,
+  "end": 4.48,
+  "duration": 9.32,
+  "second_start": 5.0,
+  "second_end": 7.8,
+  "flags": [],
+  "cut": true
+ },
+ "GROW": {
+  "start": 3.22,
+  "end": 5.92,
+  "duration": 12.89,
+  "second_start": 7.17,
+  "second_end": 9.47,
+  "flags": [],
+  "cut": true
+ },
+ "HELLO": {
+  "start": 1.41,
+  "end": 5.12,
+  "duration": 8.96,
+  "second_start": 4.96,
+  "second_end": 7.31,
+  "flags": [
+   "no clear rest between the two performances"
+  ],
+  "cut": true
+ },
+ "HIBISCUS": {
+  "start": 1.45,
+  "end": 5.24,
+  "duration": 10.32,
+  "second_start": 5.08,
+  "second_end": 8.55,
+  "flags": [
+   "no clear rest between the two performances"
+  ],
+  "cut": true
+ },
+ "HONEY": {
+  "start": 1.33,
+  "end": 4.96,
+  "duration": 10.92,
+  "second_start": 5.44,
+  "second_end": 9.19,
+  "flags": [],
+  "cut": true
+ },
+ "HOUSE": {
+  "start": 1.57,
+  "end": 4.0,
+  "duration": 10.46,
+  "second_start": 6.97,
+  "second_end": 9.08,
+  "flags": [],
+  "cut": true
+ },
+ "HURRY": {
+  "start": 2.86,
+  "end": 5.15,
+  "duration": 11.96,
+  "second_start": 6.0,
+  "second_end": 8.82,
+  "flags": [],
+  "cut": true
+ },
+ "INSIDE": {
+  "start": 1.69,
+  "end": 5.28,
+  "duration": 10.4,
+  "second_start": 5.36,
+  "second_end": 8.63,
+  "flags": [],
+  "cut": true
+ },
+ "INVERTEBRATE": {
+  "start": 1.37,
+  "end": 4.12,
+  "duration": 8.56,
+  "second_start": 4.48,
+  "second_end": 7.11,
+  "flags": [],
+  "cut": true
+ },
+ "JELLYFISH": {
+  "start": 1.41,
+  "end": 5.64,
+  "duration": 11.92,
+  "second_start": 6.89,
+  "second_end": 10.43,
+  "flags": [],
+  "cut": true
+ },
+ "LEAF": {
+  "start": 1.38,
+  "end": 4.16,
+  "duration": 8.12,
+  "second_start": 4.36,
+  "second_end": 6.67,
+  "flags": [],
+  "cut": true
+ },
+ "LEARN": {
+  "start": 1.33,
+  "end": 4.52,
+  "duration": 9.6,
+  "second_start": 4.88,
+  "second_end": 8.11,
+  "flags": [],
+  "cut": true
+ },
+ "LETTER-A": {
+  "start": 1.28,
+  "end": 3.84,
+  "duration": 7.24,
+  "second_start": 4.72,
+  "second_end": 6.6,
+  "flags": [],
+  "cut": true
+ },
+ "LETTER-E": {
+  "start": 1.08,
+  "end": 3.6,
+  "duration": 7.16,
+  "second_start": 4.4,
+  "second_end": 6.44,
+  "flags": [],
+  "cut": true
+ },
+ "LETTER-F": {
+  "start": 0.96,
+  "end": 3.96,
+  "duration": 6.16,
+  "second_start": 4.12,
+  "second_end": 5.32,
+  "flags": [
+   "the two performances differ in length (2.6 s and 1.2 s)"
+  ],
+  "cut": true
+ },
+ "LETTER-G": {
+  "start": 1.16,
+  "end": 2.92,
+  "duration": 6.16,
+  "second_start": 4.2,
+  "second_end": 5.64,
+  "flags": [],
+  "cut": true
+ },
+ "LETTER-I": {
+  "start": 0.76,
+  "end": 3.24,
+  "duration": 6.6,
+  "second_start": 3.08,
+  "second_end": 5.36,
+  "flags": [
+   "no clear rest between the two performances"
+  ],
+  "cut": true
+ },
+ "LETTER-L": {
+  "start": 0.92,
+  "end": 2.84,
+  "duration": 6.16,
+  "second_start": 3.96,
+  "second_end": 5.44,
+  "flags": [],
+  "cut": true
+ },
+ "LETTER-M": {
+  "start": 0.8,
+  "end": 2.8,
+  "duration": 6.04,
+  "second_start": 3.64,
+  "second_end": 5.36,
+  "flags": [],
+  "cut": true
+ },
+ "LETTER-N": {
+  "start": 0.96,
+  "end": 2.5,
+  "duration": 5.64,
+  "second_start": 2.6,
+  "second_end": 5.0,
+  "flags": [
+   "the two performances differ in length (1.2 s and 2.4 s)"
+  ],
+  "cut": true
+ },
+ "LETTER-O": {
+  "start": 0.96,
+  "end": 2.52,
+  "duration": 5.92,
+  "second_start": 2.84,
+  "second_end": 5.16,
+  "flags": [
+   "the two performances differ in length (1.2 s and 2.3 s)"
+  ],
+  "cut": true
+ },
+ "LETTER-P": {
+  "start": 1.56,
+  "end": 3.24,
+  "duration": 7.04,
+  "second_start": 3.08,
+  "second_end": 5.56,
+  "flags": [
+   "no clear rest between the two performances",
+   "the two performances differ in length (1.3 s and 2.5 s)"
+  ],
+  "cut": true
+ },
+ "LETTER-R": {
+  "start": 1.68,
+  "end": 3.64,
+  "duration": 7.32,
+  "second_start": 4.72,
+  "second_end": 6.04,
+  "flags": [],
+  "cut": true
+ },
+ "LETTER-S": {
+  "start": 1.76,
+  "end": 3.92,
+  "duration": 7.44,
+  "second_start": 4.76,
+  "second_end": 6.32,
+  "flags": [],
+  "cut": true
+ },
+ "LETTER-U": {
+  "start": 1.36,
+  "end": 3.08,
+  "duration": 6.8,
+  "second_start": 3.2,
+  "second_end": 5.44,
+  "flags": [
+   "the two performances differ in length (1.4 s and 2.2 s)"
+  ],
+  "cut": true
+ },
+ "LIZARD": {
+  "start": 0.87,
+  "end": 3.13,
+  "duration": 9.16,
+  "second_start": 5.64,
+  "second_end": 7.54,
+  "flags": [],
+  "cut": true
+ },
+ "LOOK": {
+  "start": 0.77,
+  "end": 3.7,
+  "duration": 9.56,
+  "second_start": 5.74,
+  "second_end": 8.27,
+  "flags": [],
+  "cut": true
+ },
+ "MAKE": {
+  "start": 1.21,
+  "end": 4.52,
+  "duration": 9.52,
+  "second_start": 4.76,
+  "second_end": 7.99,
+  "flags": [],
+  "cut": true
+ },
+ "MAMMAL": {
+  "start": 1.25,
+  "end": 7.08,
+  "duration": 15.44,
+  "second_start": 8.89,
+  "second_end": 13.75,
+  "flags": [],
+  "cut": true
+ },
+ "MANGO": {
+  "start": 1.61,
+  "end": 6.49,
+  "duration": 11.12,
+  "second_start": 6.93,
+  "second_end": 9.59,
+  "flags": [
+   "the two performances differ in length (4.5 s and 2.7 s)"
+  ],
+  "cut": true
+ },
+ "MOVE": {
+  "start": 0.87,
+  "end": 3.2,
+  "duration": 8.69,
+  "second_start": 5.44,
+  "second_end": 7.37,
+  "flags": [],
+  "cut": true
+ },
+ "MUST": {
+  "start": 1.77,
+  "end": 5.04,
+  "duration": 10.56,
+  "second_start": 5.92,
+  "second_end": 9.07,
+  "flags": [],
+  "cut": true
+ },
+ "NAME": {
+  "start": 2.02,
+  "end": 3.91,
+  "duration": 9.88,
+  "second_start": 4.84,
+  "second_end": 6.77,
+  "flags": [],
+  "cut": true
+ },
+ "NATURE": {
+  "start": 2.78,
+  "end": 5.95,
+  "duration": 12.35,
+  "second_start": 6.51,
+  "second_end": 9.49,
+  "flags": [],
+  "cut": true
+ },
+ "OCTOPUS": {
+  "start": 1.37,
+  "end": 4.55,
+  "duration": 10.4,
+  "second_start": 5.84,
+  "second_end": 8.79,
+  "flags": [],
+  "cut": true
+ },
+ "OXYGEN": {
+  "start": 1.73,
+  "end": 5.04,
+  "duration": 9.31,
+  "second_start": 5.16,
+  "second_end": 7.94,
+  "flags": [],
+  "cut": true
+ },
+ "PAPAYA": {
+  "start": 1.21,
+  "end": 4.63,
+  "duration": 10.92,
+  "second_start": 5.64,
+  "second_end": 9.23,
+  "flags": [],
+  "cut": true
+ },
+ "PARROT": {
+  "start": 1.37,
+  "end": 4.43,
+  "duration": 11.72,
+  "second_start": 5.56,
+  "second_end": 8.62,
+  "flags": [],
+  "cut": true
+ },
+ "PLANT": {
+  "start": 1.29,
+  "end": 5.07,
+  "duration": 11.6,
+  "second_start": 5.4,
+  "second_end": 8.74,
+  "flags": [],
+  "cut": true
+ },
+ "PROTECT": {
+  "start": 2.24,
+  "end": 4.41,
+  "duration": 8.84,
+  "second_start": 4.97,
+  "second_end": 7.12,
+  "flags": [],
+  "cut": true
+ },
+ "REMEMBER": {
+  "start": 1.33,
+  "end": 4.43,
+  "duration": 9.31,
+  "second_start": 4.75,
+  "second_end": 7.78,
+  "flags": [],
+  "cut": true
+ },
+ "REPTILE": {
+  "start": 1.38,
+  "end": 3.67,
+  "duration": 8.12,
+  "second_start": 4.36,
+  "second_end": 6.58,
+  "flags": [],
+  "cut": true
+ },
+ "ROOT": {
+  "start": 1.37,
+  "end": 4.88,
+  "duration": 9.4,
+  "second_start": 4.72,
+  "second_end": 7.91,
+  "flags": [
+   "no clear rest between the two performances"
+  ],
+  "cut": true
+ },
+ "ROSE": {
+  "start": 1.45,
+  "end": 5.29,
+  "duration": 9.04,
+  "second_start": 5.13,
+  "second_end": 7.63,
+  "flags": [
+   "no clear rest between the two performances"
+  ],
+  "cut": true
+ },
+ "SAME": {
+  "start": 1.43,
+  "end": 4.06,
+  "duration": 10.66,
+  "second_start": 6.97,
+  "second_end": 9.24,
+  "flags": [],
+  "cut": true
+ },
+ "SEED": {
+  "start": 1.38,
+  "end": 3.31,
+  "duration": 7.48,
+  "second_start": 3.15,
+  "second_end": 6.11,
+  "flags": [
+   "no clear rest between the two performances",
+   "the two performances differ in length (1.6 s and 3.0 s)"
+  ],
+  "cut": true
+ },
+ "SHARK": {
+  "start": 1.49,
+  "end": 4.96,
+  "duration": 10.92,
+  "second_start": 6.29,
+  "second_end": 9.23,
+  "flags": [],
+  "cut": true
+ },
+ "SKELETON": {
+  "start": 1.37,
+  "end": 4.92,
+  "duration": 10.08,
+  "second_start": 4.76,
+  "second_end": 8.43,
+  "flags": [
+   "no clear rest between the two performances"
+  ],
+  "cut": true
+ },
+ "SNAIL": {
+  "start": 1.41,
+  "end": 4.48,
+  "duration": 9.56,
+  "second_start": 5.53,
+  "second_end": 8.03,
+  "flags": [],
+  "cut": true
+ },
+ "SO": {
+  "start": 1.44,
+  "end": 5.0,
+  "duration": 8.64,
+  "second_start": 4.84,
+  "second_end": 7.2,
+  "flags": [
+   "no clear rest between the two performances"
+  ],
+  "cut": true
+ },
+ "SPECIAL": {
+  "start": 1.33,
+  "end": 5.0,
+  "duration": 10.0,
+  "second_start": 5.36,
+  "second_end": 8.47,
+  "flags": [],
+  "cut": true
+ },
+ "STAY": {
+  "start": 1.29,
+  "end": 4.2,
+  "duration": 8.28,
+  "second_start": 4.44,
+  "second_end": 6.79,
+  "flags": [],
+  "cut": true
+ },
+ "STEM": {
+  "start": 1.65,
+  "end": 5.56,
+  "duration": 9.92,
+  "second_start": 5.4,
+  "second_end": 8.43,
+  "flags": [
+   "no clear rest between the two performances"
+  ],
+  "cut": true
+ },
+ "SUNFLOWER": {
+  "start": 1.53,
+  "end": 4.84,
+  "duration": 9.48,
+  "second_start": 5.04,
+  "second_end": 7.79,
+  "flags": [],
+  "cut": true
+ },
+ "THIS": {
+  "start": 1.5,
+  "end": 3.75,
+  "duration": 9.0,
+  "second_start": 5.61,
+  "second_end": 7.35,
+  "flags": [],
+  "cut": true
+ },
+ "TINY": {
+  "start": 1.5,
+  "end": 3.71,
+  "duration": 8.8,
+  "second_start": 4.72,
+  "second_end": 6.94,
+  "flags": [],
+  "cut": true
+ },
+ "TODAY": {
+  "start": 1.45,
+  "end": 4.28,
+  "duration": 9.2,
+  "second_start": 5.45,
+  "second_end": 7.55,
+  "flags": [],
+  "cut": true
+ },
+ "TREE": {
+  "start": 1.54,
+  "end": 4.52,
+  "duration": 8.64,
+  "second_start": 4.64,
+  "second_end": 7.15,
+  "flags": [],
+  "cut": true
+ },
+ "TWO": {
+  "start": 2.3,
+  "end": 4.96,
+  "duration": 10.89,
+  "second_start": 6.46,
+  "second_end": 8.84,
+  "flags": [],
+  "cut": true
+ },
+ "VERTEBRATE": {
+  "start": 1.45,
+  "end": 4.64,
+  "duration": 9.28,
+  "second_start": 4.92,
+  "second_end": 7.75,
+  "flags": [],
+  "cut": true
+ },
+ "WATER": {
+  "start": 0.16,
+  "end": 2.36,
+  "duration": 8.14,
+  "second_start": 4.84,
+  "second_end": 7.52,
+  "flags": [],
+  "cut": true
+ },
+ "WE": {
+  "start": 1.66,
+  "end": 4.62,
+  "duration": 9.48,
+  "second_start": 4.72,
+  "second_end": 7.79,
+  "flags": [],
+  "cut": true
+ },
+ "YES": {
+  "start": 0.1,
+  "end": 2.73,
+  "duration": 7.13,
+  "second_start": 3.84,
+  "second_end": 6.14,
+  "flags": [],
+  "cut": true
+ },
+ "YOU": {
+  "start": 1.74,
+  "end": 4.01,
+  "duration": 7.67,
+  "second_start": 4.13,
+  "second_end": 5.99,
+  "flags": [],
+  "cut": true
+ },
+ "AFTER": {
+  "start": 1.28,
+  "end": 3.96,
+  "duration": 7.88,
+  "second_start": 4.4,
+  "second_end": 6.32,
+  "flags": [],
+  "cut": true
+ },
+ "AGAIN": {
+  "start": 1.12,
+  "end": 3.08,
+  "duration": 7.44,
+  "second_start": 3.96,
+  "second_end": 6.0,
+  "flags": [],
+  "cut": true
+ },
+ "BABY": {
+  "start": 1.37,
+  "end": 5.2,
+  "duration": 11.08,
+  "second_start": 5.76,
+  "second_end": 9.39,
+  "flags": [],
+  "cut": true
+ },
+ "COVER": {
+  "start": 1.21,
+  "end": 4.2,
+  "duration": 8.92,
+  "second_start": 4.72,
+  "second_end": 7.31,
+  "flags": [],
+  "cut": true
+ },
+ "EASY": {
+  "start": 1.73,
+  "end": 5.44,
+  "duration": 10.52,
+  "second_start": 5.28,
+  "second_end": 9.03,
+  "flags": [
+   "no clear rest between the two performances"
+  ],
+  "cut": true
+ },
+ "FALL": {
+  "start": 1.2,
+  "end": 4.64,
+  "duration": 9.4,
+  "second_start": 4.88,
+  "second_end": 7.8,
+  "flags": [],
+  "cut": true
+ },
+ "FEMALE": {
+  "start": 1.49,
+  "end": 5.0,
+  "duration": 10.4,
+  "second_start": 5.48,
+  "second_end": 8.91,
+  "flags": [],
+  "cut": true
+ },
+ "FINALLY": {
+  "start": 1.08,
+  "end": 3.76,
+  "duration": 9.64,
+  "second_start": 4.32,
+  "second_end": 7.08,
+  "flags": [],
+  "cut": true
+ },
+ "FIRST": {
+  "start": 1.38,
+  "end": 4.04,
+  "duration": 8.12,
+  "second_start": 3.88,
+  "second_end": 6.63,
+  "flags": [
+   "no clear rest between the two performances"
+  ],
+  "cut": true
+ },
+ "FORGET": {
+  "start": 1.3,
+  "end": 4.4,
+  "duration": 7.64,
+  "second_start": 4.24,
+  "second_end": 6.27,
+  "flags": [
+   "no clear rest between the two performances"
+  ],
+  "cut": true
+ },
+ "GOODBYE": {
+  "start": 1.65,
+  "end": 5.24,
+  "duration": 10.2,
+  "second_start": 5.68,
+  "second_end": 8.71,
+  "flags": [],
+  "cut": true
+ },
+ "HARD": {
+  "start": 1.33,
+  "end": 4.8,
+  "duration": 10.4,
+  "second_start": 5.6,
+  "second_end": 8.75,
+  "flags": [],
+  "cut": true
+ },
+ "JOIN": {
+  "start": 1.33,
+  "end": 4.07,
+  "duration": 10.4,
+  "second_start": 5.04,
+  "second_end": 7.66,
+  "flags": [],
+  "cut": true
+ },
+ "LETTER-C": {
+  "start": 1.24,
+  "end": 3.6,
+  "duration": 7.16,
+  "second_start": 4.48,
+  "second_end": 6.52,
+  "flags": [],
+  "cut": true
+ },
+ "LETTER-H": {
+  "start": 1.04,
+  "end": 3.2,
+  "duration": 6.4,
+  "second_start": 3.96,
+  "second_end": 5.76,
+  "flags": [],
+  "cut": true
+ },
+ "LIFE-CYCLE": {
+  "start": 1.41,
+  "end": 5.16,
+  "duration": 10.56,
+  "second_start": 5.52,
+  "second_end": 9.11,
+  "flags": [],
+  "cut": true
+ },
+ "LOVE": {
+  "start": 1.53,
+  "end": 4.8,
+  "duration": 10.08,
+  "second_start": 5.52,
+  "second_end": 8.43,
+  "flags": [],
+  "cut": true
+ },
+ "MALE": {
+  "start": 1.25,
+  "end": 4.4,
+  "duration": 9.56,
+  "second_start": 5.04,
+  "second_end": 8.07,
+  "flags": [],
+  "cut": true
+ },
+ "MEET": {
+  "start": 1.29,
+  "end": 4.64,
+  "duration": 9.88,
+  "second_start": 4.88,
+  "second_end": 8.27,
+  "flags": [],
+  "cut": true
+ },
+ "MOST": {
+  "start": 1.86,
+  "end": 5.64,
+  "duration": 10.6,
+  "second_start": 6.13,
+  "second_end": 9.07,
+  "flags": [],
+  "cut": true
+ },
+ "NOW": {
+  "start": 1.52,
+  "end": 4.52,
+  "duration": 8.72,
+  "second_start": 4.36,
+  "second_end": 6.8,
+  "flags": [
+   "no clear rest between the two performances"
+  ],
+  "cut": true
+ },
+ "SEE": {
+  "start": 0.77,
+  "end": 3.7,
+  "duration": 9.56,
+  "second_start": 5.74,
+  "second_end": 8.27,
+  "flags": [],
+  "cut": true
+ },
+ "SIX": {
+  "start": 1.37,
+  "end": 4.3,
+  "duration": 9.62,
+  "second_start": 6.37,
+  "second_end": 8.94,
+  "flags": [],
+  "cut": true
+ },
+ "START": {
+  "start": 1.23,
+  "end": 3.23,
+  "duration": 9.41,
+  "second_start": 6.14,
+  "second_end": 7.77,
+  "flags": [],
+  "cut": true
+ },
+ "STRANGE": {
+  "start": 1.29,
+  "end": 4.44,
+  "duration": 8.8,
+  "second_start": 4.84,
+  "second_end": 7.35,
+  "flags": [],
+  "cut": true
+ },
+ "YOUNG": {
+  "start": 1.49,
+  "end": 5.16,
+  "duration": 9.96,
+  "second_start": 5.0,
+  "second_end": 8.35,
+  "flags": [
+   "no clear rest between the two performances"
+  ],
   "cut": true
  }
 }

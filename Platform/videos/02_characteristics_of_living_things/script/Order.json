@@ -1,0 +1,1071 @@
+[
+ {
+  "id": "G01",
+  "tier": "CORE",
+  "start_sec": 6.4,
+  "end_sec": 14.2,
+  "caption_en": "Hello, friends! Today we meet a group of living things that I really love.",
+  "caption_ur": "ہیلو دوستو! آج ہم جانداروں کے ایک گروہ سے ملیں گے جو مجھے بہت پسند ہے۔",
+  "clips": [
+   "HELLO",
+   "TODAY",
+   "ALIVE",
+   "CATEGORY",
+   "MEET",
+   "LOVE"
+  ],
+  "missing": []
+ },
+ {
+  "id": "G02",
+  "tier": "CORE",
+  "start_sec": 17.2,
+  "end_sec": 21.9,
+  "caption_en": "Today we get to know the animal kingdom.",
+  "caption_ur": "آج ہم جانوروں کی دنیا کو جانیں گے۔",
+  "clips": [
+   "TODAY",
+   "WE",
+   "LETTER-A",
+   "LETTER-N",
+   "LETTER-I",
+   "LETTER-M",
+   "LETTER-A",
+   "LETTER-L",
+   "KNOW"
+  ],
+  "missing": []
+ },
+ {
+  "id": "A01",
+  "tier": "CORE",
+  "start_sec": 32.1,
+  "end_sec": 42.4,
+  "caption_en": "Animals are in two big groups: vertebrates and invertebrates.",
+  "caption_ur": "جانوروں کے دو بڑے گروہ ہیں: ریڑھ دار اور بے ریڑھ۔",
+  "clips": [
+   "LETTER-A",
+   "LETTER-N",
+   "LETTER-I",
+   "LETTER-M",
+   "LETTER-A",
+   "LETTER-L",
+   "CATEGORY",
+   "TWO",
+   "VERTEBRATE",
+   "INVERTEBRATE"
+  ],
+  "missing": []
+ },
+ {
+  "id": "A02",
+  "tier": "CORE",
+  "start_sec": 44.2,
+  "end_sec": 60.6,
+  "caption_en": "Vertebrates, like the elephant, the parrot and the frog, have a skeleton inside. They have bones.",
+  "caption_ur": "ریڑھ دار جانوروں، جیسے ہاتھی، طوطا اور مینڈک، کے جسم کے اندر ڈھانچہ ہوتا ہے۔ ان کی ہڈیاں ہوتی ہیں۔",
+  "clips": [
+   "VERTEBRATE",
+   "EXAMPLE",
+   "ELEPHANT",
+   "PARROT",
+   "FROG",
+   "BODY",
+   "INSIDE",
+   "SKELETON",
+   "BONE"
+  ],
+  "missing": []
+ },
+ {
+  "id": "A03",
+  "tier": "CORE",
+  "start_sec": 61.6,
+  "end_sec": 77.9,
+  "caption_en": "Look! This is the skeleton of an elephant, a frog and a fish.",
+  "caption_ur": "دیکھیں! یہ ہاتھی، مینڈک اور مچھلی کا ڈھانچہ ہے۔",
+  "clips": [
+   "LOOK",
+   "ELEPHANT",
+   "SKELETON",
+   "FROG",
+   "SKELETON",
+   "FISH",
+   "SKELETON"
+  ],
+  "missing": []
+ },
+ {
+  "id": "A04",
+  "tier": "CORE",
+  "start_sec": 78.4,
+  "end_sec": 95.6,
+  "caption_en": "Invertebrates have no bones. There is no skeleton inside them, like the ant and the snail.",
+  "caption_ur": "بے ریڑھ جانوروں کی ہڈیاں نہیں ہوتیں۔ ان کے اندر ڈھانچہ نہیں ہوتا، جیسے چیونٹی اور گھونگا۔",
+  "clips": [
+   "INVERTEBRATE",
+   "BONE",
+   "BODY",
+   "INSIDE",
+   "SKELETON",
+   "EXAMPLE",
+   "ANT",
+   "SNAIL"
+  ],
+  "missing": []
+ },
+ {
+  "id": "A05",
+  "tier": "CORE",
+  "start_sec": 96.2,
+  "end_sec": 119.8,
+  "caption_en": "Vertebrates are in five groups. Mammals, like the dog. Birds, like the parrot. Reptiles, like the lizard.",
+  "caption_ur": "ریڑھ دار جانوروں کے پانچ گروہ ہیں۔ ممالیہ، جیسے کتا۔ پرندے، جیسے طوطا۔ رینگنے والے جانور، جیسے چھپکلی۔",
+  "clips": [
+   "VERTEBRATE",
+   "CATEGORY",
+   "FIVE",
+   "MAMMAL",
+   "EXAMPLE",
+   "DOG",
+   "BIRD",
+   "EXAMPLE",
+   "PARROT",
+   "REPTILE",
+   "EXAMPLE",
+   "LIZARD"
+  ],
+  "missing": []
+ },
+ {
+  "id": "A06",
+  "tier": "CORE",
+  "start_sec": 120.0,
+  "end_sec": 131.6,
+  "caption_en": "Fish, like the shark. Amphibians, like the frog.",
+  "caption_ur": "مچھلیاں، جیسے شارک۔ جل تھلیے، جیسے مینڈک۔",
+  "clips": [
+   "FISH",
+   "EXAMPLE",
+   "SHARK",
+   "AMPHIBIAN",
+   "EXAMPLE",
+   "FROG"
+  ],
+  "missing": []
+ },
+ {
+  "id": "A07",
+  "tier": "CORE",
+  "start_sec": 132.8,
+  "end_sec": 152.6,
+  "caption_en": "Remember: there are five groups of vertebrates. Mammals, birds, reptiles, fish and amphibians.",
+  "caption_ur": "یاد رکھیں: ریڑھ دار جانوروں کے پانچ گروہ ہیں۔ ممالیہ، پرندے، رینگنے والے جانور، مچھلیاں اور جل تھلیے۔",
+  "clips": [
+   "REMEMBER",
+   "VERTEBRATE",
+   "CATEGORY",
+   "FIVE",
+   "MAMMAL",
+   "BIRD",
+   "REPTILE",
+   "FISH",
+   "AMPHIBIAN"
+  ],
+  "missing": []
+ },
+ {
+  "id": "A08",
+  "tier": "CORE",
+  "start_sec": 153.0,
+  "end_sec": 177.9,
+  "caption_en": "Invertebrates are of many different kinds, like the crab, the octopus and the worm.",
+  "caption_ur": "بے ریڑھ جانور کئی طرح کے ہیں، جیسے کیکڑا، آکٹوپس اور کیچوا۔",
+  "clips": [
+   "INVERTEBRATE",
+   "CATEGORY",
+   "DIFFERENT",
+   "EXAMPLE",
+   "CRAB",
+   "OCTOPUS",
+   "EARTHWORM"
+  ],
+  "missing": []
+ },
+ {
+  "id": "A08b",
+  "tier": "CORE",
+  "start_sec": 178.3,
+  "end_sec": 188.6,
+  "caption_en": "Echinoderms, like this spiky sea urchin, and sponges.",
+  "caption_ur": "ایکائنوڈرمز، جیسے یہ کانٹے دار سمندری خارپشت، اور اسفنج۔",
+  "clips": [
+   "EXAMPLE",
+   "THIS",
+   "LETTER-U",
+   "LETTER-R",
+   "LETTER-C",
+   "LETTER-H",
+   "LETTER-I",
+   "LETTER-N",
+   "LETTER-S",
+   "LETTER-P",
+   "LETTER-O",
+   "LETTER-N",
+   "LETTER-G",
+   "LETTER-E"
+  ],
+  "missing": []
+ },
+ {
+  "id": "A09",
+  "tier": "CORE",
+  "start_sec": 189.6,
+  "end_sec": 195.7,
+  "caption_en": "The jellyfish is an invertebrate too.",
+  "caption_ur": "جیلی فش بھی بے ریڑھ جانور ہے۔",
+  "clips": [
+   "JELLYFISH",
+   "INVERTEBRATE",
+   "SAME"
+  ],
+  "missing": []
+ },
+ {
+  "id": "A09b",
+  "tier": "CORE",
+  "start_sec": 195.9,
+  "end_sec": 198.6,
+  "caption_en": "They really have strange names!",
+  "caption_ur": "ان کے نام واقعی عجیب ہیں!",
+  "clips": [
+   "NAME",
+   "STRANGE"
+  ],
+  "missing": []
+ },
+ {
+  "id": "A09c",
+  "tier": "CORE",
+  "start_sec": 201.4,
+  "end_sec": 214.8,
+  "caption_en": "Arthropods, molluscs, annelids, echinoderms, sponges and cnidarians: the six groups of invertebrates. They are very interesting!",
+  "caption_ur": "آرتھروپوڈز، مولسکس، اینیلڈز، ایکائنوڈرمز، اسفنج اور نائڈیرینز: بے ریڑھ جانوروں کے چھ گروہ۔ یہ بہت دلچسپ ہیں!",
+  "clips": [
+   "INVERTEBRATE",
+   "CATEGORY",
+   "SIX",
+   "INTERESTING"
+  ],
+  "missing": []
+ },
+ {
+  "id": "A10",
+  "tier": "CORE",
+  "start_sec": 221.5,
+  "end_sec": 244.8,
+  "caption_en": "Let us check. Is the bear a vertebrate? Yes! The bear has bones. It is a mammal.",
+  "caption_ur": "آئیں جانچیں۔ کیا ریچھ ریڑھ دار ہے؟ جی ہاں! ریچھ کی ہڈیاں ہوتی ہیں۔ یہ ممالیہ ہے۔",
+  "clips": [
+   "CHECK",
+   "BEAR",
+   "VERTEBRATE",
+   "YES",
+   "BEAR",
+   "BONE",
+   "MAMMAL"
+  ],
+  "missing": []
+ },
+ {
+  "id": "A11",
+  "tier": "CORE",
+  "start_sec": 246.7,
+  "end_sec": 259.0,
+  "caption_en": "The slug is like a snail with no shell. It is an invertebrate. It has no bones.",
+  "caption_ur": "سلگ بغیر خول کے گھونگے جیسا ہے۔ یہ بے ریڑھ جانور ہے۔ اس کی ہڈیاں نہیں ہوتیں۔",
+  "clips": [
+   "LETTER-S",
+   "LETTER-L",
+   "LETTER-U",
+   "LETTER-G",
+   "SNAIL",
+   "SAME",
+   "INVERTEBRATE",
+   "BONE"
+  ],
+  "missing": []
+ },
+ {
+  "id": "A12",
+  "tier": "CORE",
+  "start_sec": 259.2,
+  "end_sec": 268.3,
+  "caption_en": "The eagle has bones. It is a bird, so it is a vertebrate.",
+  "caption_ur": "عقاب کی ہڈیاں ہوتی ہیں۔ یہ پرندہ ہے، اس لیے ریڑھ دار ہے۔",
+  "clips": [
+   "EAGLE",
+   "BONE",
+   "BIRD",
+   "SO",
+   "VERTEBRATE"
+  ],
+  "missing": []
+ },
+ {
+  "id": "A13",
+  "tier": "CORE",
+  "start_sec": 268.5,
+  "end_sec": 296.0,
+  "caption_en": "Bees have no bones. They are invertebrates, and they make honey.",
+  "caption_ur": "شہد کی مکھیوں کی ہڈیاں نہیں ہوتیں۔ یہ بے ریڑھ جانور ہیں اور شہد بناتی ہیں۔",
+  "clips": [
+   "BEE",
+   "BONE",
+   "INVERTEBRATE",
+   "HONEY",
+   "MAKE"
+  ],
+  "missing": []
+ },
+ {
+  "id": "R01",
+  "tier": "CORE",
+  "start_sec": 297.7,
+  "end_sec": 305.2,
+  "caption_en": "Now we know more about the animal kingdom, and about vertebrates and invertebrates.",
+  "caption_ur": "اب ہم جانوروں کی دنیا، اور ریڑھ دار اور بے ریڑھ جانوروں کے بارے میں زیادہ جانتے ہیں۔",
+  "clips": [
+   "NOW",
+   "WE",
+   "KNOW",
+   "LETTER-A",
+   "LETTER-N",
+   "LETTER-I",
+   "LETTER-M",
+   "LETTER-A",
+   "LETTER-L",
+   "VERTEBRATE",
+   "INVERTEBRATE"
+  ],
+  "missing": []
+ },
+ {
+  "id": "R02",
+  "tier": "CORE",
+  "start_sec": 307.2,
+  "end_sec": 312.6,
+  "caption_en": "Let us look at it again, so we do not forget. Let us review!",
+  "caption_ur": "آئیں اسے دوبارہ دیکھیں تاکہ ہم بھول نہ جائیں۔ آئیں دہرائیں!",
+  "clips": [
+   "AGAIN",
+   "LOOK",
+   "FORGET"
+  ],
+  "missing": []
+ },
+ {
+  "id": "R03",
+  "tier": "CORE",
+  "start_sec": 315.6,
+  "end_sec": 324.3,
+  "caption_en": "The animal kingdom has two main groups: vertebrates and invertebrates.",
+  "caption_ur": "جانوروں کی دنیا کے دو بڑے گروہ ہیں: ریڑھ دار اور بے ریڑھ۔",
+  "clips": [
+   "LETTER-A",
+   "LETTER-N",
+   "LETTER-I",
+   "LETTER-M",
+   "LETTER-A",
+   "LETTER-L",
+   "CATEGORY",
+   "TWO",
+   "VERTEBRATE",
+   "INVERTEBRATE"
+  ],
+  "missing": []
+ },
+ {
+  "id": "R04",
+  "tier": "CORE",
+  "start_sec": 324.8,
+  "end_sec": 344.6,
+  "caption_en": "Vertebrates have bones, a skeleton inside. They are in five groups: mammals, birds, reptiles, fish and amphibians.",
+  "caption_ur": "ریڑھ دار جانوروں کی ہڈیاں، یعنی اندر ڈھانچہ ہوتا ہے۔ ان کے پانچ گروہ ہیں: ممالیہ، پرندے، رینگنے والے جانور، مچھلیاں اور جل تھلیے۔",
+  "clips": [
+   "VERTEBRATE",
+   "BONE",
+   "BODY",
+   "INSIDE",
+   "SKELETON",
+   "CATEGORY",
+   "FIVE",
+   "MAMMAL",
+   "BIRD",
+   "REPTILE",
+   "FISH",
+   "AMPHIBIAN"
+  ],
+  "missing": []
+ },
+ {
+  "id": "R05",
+  "tier": "CORE",
+  "start_sec": 347.4,
+  "end_sec": 370.9,
+  "caption_en": "Invertebrates have no skeleton inside and no bones. They are in six groups: arthropods, molluscs, annelids, echinoderms, sponges and cnidarians.",
+  "caption_ur": "بے ریڑھ جانوروں کے اندر ڈھانچہ اور ہڈیاں نہیں ہوتیں۔ ان کے چھ گروہ ہیں: آرتھروپوڈز، مولسکس، اینیلڈز، ایکائنوڈرمز، اسفنج اور نائڈیرینز۔",
+  "clips": [
+   "INVERTEBRATE",
+   "BODY",
+   "INSIDE",
+   "SKELETON",
+   "BONE",
+   "CATEGORY",
+   "SIX"
+  ],
+  "missing": []
+ },
+ {
+  "id": "A14",
+  "tier": "CORE",
+  "start_sec": 372.8,
+  "end_sec": 399.1,
+  "caption_en": "We must take care of nature, the home of all animals. Let us keep the forests and the seas clean.",
+  "caption_ur": "ہمیں فطرت کا خیال رکھنا چاہیے، جو سب جانوروں کا گھر ہے۔ آئیں جنگلوں اور سمندروں کو صاف رکھیں۔",
+  "clips": [
+   "NATURE",
+   "ALL",
+   "LETTER-A",
+   "LETTER-N",
+   "LETTER-I",
+   "LETTER-M",
+   "LETTER-A",
+   "LETTER-L",
+   "HOUSE",
+   "WE",
+   "CARE",
+   "MUST",
+   "TREE",
+   "WATER",
+   "CLEAN"
+  ],
+  "missing": []
+ },
+ {
+  "id": "A15",
+  "tier": "CORE",
+  "start_sec": 399.2,
+  "end_sec": 401.0,
+  "caption_en": "Goodbye, friends!",
+  "caption_ur": "خدا حافظ دوستو!",
+  "clips": [
+   "GOODBYE"
+  ],
+  "missing": []
+ },
+ {
+  "id": "P01",
+  "tier": "CORE",
+  "start_sec": 413.5,
+  "end_sec": 426.4,
+  "caption_en": "Today we learn about flowering and non-flowering plants. Flowers are beautiful.",
+  "caption_ur": "آج ہم پھول دار اور بغیر پھول کے پودوں کے بارے میں سیکھیں گے۔ پھول خوبصورت ہوتے ہیں۔",
+  "clips": [
+   "TODAY",
+   "WE",
+   "LEARN",
+   "PLANT",
+   "FLOWER",
+   "PLANT",
+   "FLOWER",
+   "BEAUTIFUL"
+  ],
+  "missing": []
+ },
+ {
+  "id": "P02",
+  "tier": "CORE",
+  "start_sec": 426.4,
+  "end_sec": 432.4,
+  "caption_en": "These are the fruits of flowering plants. Small seeds are inside the fruits.",
+  "caption_ur": "یہ پھول دار پودوں کے پھل ہیں۔ پھلوں کے اندر چھوٹے بیج ہوتے ہیں۔",
+  "clips": [
+   "THIS",
+   "FRUIT",
+   "FLOWER",
+   "PLANT",
+   "FRUIT",
+   "INSIDE",
+   "SEED",
+   "TINY"
+  ],
+  "missing": []
+ },
+ {
+  "id": "P03",
+  "tier": "CORE",
+  "start_sec": 432.4,
+  "end_sec": 443.5,
+  "caption_en": "Flowering plants make flowers. From the flowers, new plants can grow.",
+  "caption_ur": "پھول دار پودے پھول بناتے ہیں۔ پھولوں سے نئے پودے اگ سکتے ہیں۔",
+  "clips": [
+   "FLOWER",
+   "PLANT",
+   "FLOWER",
+   "MAKE",
+   "NEW",
+   "PLANT",
+   "GROW"
+  ],
+  "missing": []
+ },
+ {
+  "id": "P03b",
+  "tier": "CORE",
+  "start_sec": 443.4,
+  "end_sec": 450.2,
+  "caption_en": "You can easily see flowering plants. Most plants on land are flowering plants.",
+  "caption_ur": "پھول دار پودے آسانی سے نظر آتے ہیں۔ خشکی کے زیادہ تر پودے پھول دار ہوتے ہیں۔",
+  "clips": [
+   "FLOWER",
+   "PLANT",
+   "SEE",
+   "EASY",
+   "PLANT",
+   "MOST",
+   "FLOWER"
+  ],
+  "missing": []
+ },
+ {
+  "id": "P04",
+  "tier": "CORE",
+  "start_sec": 450.7,
+  "end_sec": 474.0,
+  "caption_en": "Look at this garden: the hibiscus, the rose, the sunflower, the mango tree and the papaya. They are flowering plants.",
+  "caption_ur": "اس باغ کو دیکھیں: گڑہل، گلاب، سورج مکھی، آم کا درخت اور پپیتا۔ یہ سب پھول دار پودے ہیں۔",
+  "clips": [
+   "GARDEN",
+   "LOOK",
+   "HIBISCUS",
+   "ROSE",
+   "SUNFLOWER",
+   "MANGO",
+   "TREE",
+   "PAPAYA",
+   "ALL",
+   "FLOWER",
+   "PLANT"
+  ],
+  "missing": []
+ },
+ {
+  "id": "L01",
+  "tier": "CORE",
+  "start_sec": 473.9,
+  "end_sec": 477.8,
+  "caption_en": "Let us look at the life cycle of flowering plants.",
+  "caption_ur": "آئیں پھول دار پودوں کا دورِ حیات دیکھیں۔",
+  "clips": [
+   "FLOWER",
+   "PLANT",
+   "LIFE-CYCLE",
+   "LOOK"
+  ],
+  "missing": []
+ },
+ {
+  "id": "L02",
+  "tier": "CORE",
+  "start_sec": 478.4,
+  "end_sec": 487.4,
+  "caption_en": "Seed. Plants start life as seeds. A seed has a hard cover that protects the baby plant inside.",
+  "caption_ur": "بیج۔ پودے اپنی زندگی بیج سے شروع کرتے ہیں۔ بیج کا سخت خول اندر موجود ننھے پودے کی حفاظت کرتا ہے۔",
+  "clips": [
+   "SEED",
+   "PLANT",
+   "START",
+   "SEED",
+   "HARD",
+   "COVER",
+   "INSIDE",
+   "BABY",
+   "PLANT",
+   "PROTECT"
+  ],
+  "missing": []
+ },
+ {
+  "id": "L03",
+  "tier": "CORE",
+  "start_sec": 487.8,
+  "end_sec": 497.4,
+  "caption_en": "Germination. The seed needs air, water and soil to grow. First tiny roots come out, then the stem grows.",
+  "caption_ur": "انکھوا پھوٹنا۔ بیج کو اگنے کے لیے ہوا، پانی اور مٹی چاہیے۔ پہلے چھوٹی جڑیں نکلتی ہیں، پھر تنا بڑھتا ہے۔",
+  "clips": [
+   "SEED",
+   "GROW",
+   "NEED",
+   "LETTER-A",
+   "LETTER-I",
+   "LETTER-R",
+   "WATER",
+   "LETTER-S",
+   "LETTER-O",
+   "LETTER-I",
+   "LETTER-L",
+   "FIRST",
+   "ROOT",
+   "TINY",
+   "AFTER",
+   "STEM",
+   "GROW"
+  ],
+  "missing": []
+ },
+ {
+  "id": "L04",
+  "tier": "CORE",
+  "start_sec": 498.2,
+  "end_sec": 505.4,
+  "caption_en": "Seedling. A young plant comes out. You can see small leaves on the tiny plant.",
+  "caption_ur": "پنیری۔ ایک ننھا پودا نکلتا ہے۔ ننھے پودے پر چھوٹے پتے نظر آتے ہیں۔",
+  "clips": [
+   "YOUNG",
+   "PLANT",
+   "TINY",
+   "LEAF",
+   "SEE"
+  ],
+  "missing": []
+ },
+ {
+  "id": "L05",
+  "tier": "CORE",
+  "start_sec": 506.2,
+  "end_sec": 514.8,
+  "caption_en": "Mature plant. The young plant grows into a big plant with roots, stems and leaves.",
+  "caption_ur": "بالغ پودا۔ ننھا پودا بڑھ کر جڑوں، تنوں اور پتوں والا بڑا پودا بن جاتا ہے۔",
+  "clips": [
+   "YOUNG",
+   "PLANT",
+   "GROW",
+   "BIG",
+   "PLANT",
+   "ROOT",
+   "STEM",
+   "LEAF"
+  ],
+  "missing": []
+ },
+ {
+  "id": "L06",
+  "tier": "CORE",
+  "start_sec": 515.6,
+  "end_sec": 528.0,
+  "caption_en": "Flowering. The big plant makes flowers, and the flowers make seeds. The seeds fall down, and the life cycle starts again.",
+  "caption_ur": "پھول آنا۔ بڑا پودا پھول بناتا ہے، اور پھول بیج بناتے ہیں۔ بیج نیچے گرتے ہیں اور دورِ حیات پھر سے شروع ہو جاتا ہے۔",
+  "clips": [
+   "BIG",
+   "PLANT",
+   "FLOWER",
+   "MAKE",
+   "FLOWER",
+   "SEED",
+   "MAKE",
+   "SEED",
+   "DOWN",
+   "FALL",
+   "LIFE-CYCLE",
+   "AGAIN",
+   "START"
+  ],
+  "missing": []
+ },
+ {
+  "id": "L07",
+  "tier": "CORE",
+  "start_sec": 528.7,
+  "end_sec": 539.3,
+  "caption_en": "This is the life cycle of a plant: seed, germination, seedling, mature plant, flowering, and again.",
+  "caption_ur": "یہ پودے کا دورِ حیات ہے: بیج، انکھوا، پنیری، بالغ پودا، پھول، اور پھر سے۔",
+  "clips": [
+   "THIS",
+   "PLANT",
+   "LIFE-CYCLE",
+   "SEED",
+   "GROW",
+   "YOUNG",
+   "PLANT",
+   "BIG",
+   "PLANT",
+   "FLOWER",
+   "AGAIN"
+  ],
+  "missing": []
+ },
+ {
+  "id": "P05",
+  "tier": "CORE",
+  "start_sec": 540.9,
+  "end_sec": 554.9,
+  "caption_en": "The fern has no flowers. Plants with no flowers are called non-flowering plants.",
+  "caption_ur": "فرن کے پھول نہیں ہوتے۔ جن پودوں کے پھول نہیں ہوتے انہیں بغیر پھول کے پودے کہتے ہیں۔",
+  "clips": [
+   "LETTER-F",
+   "LETTER-E",
+   "LETTER-R",
+   "LETTER-N",
+   "FLOWER",
+   "PLANT",
+   "FLOWER",
+   "NAME",
+   "THIS"
+  ],
+  "missing": []
+ },
+ {
+  "id": "P06",
+  "tier": "CORE",
+  "start_sec": 554.9,
+  "end_sec": 570.8,
+  "caption_en": "Under the fern's leaves are little bags of spores. New plants grow from the spores.",
+  "caption_ur": "فرن کے پتوں کے نیچے سپورز کی چھوٹی تھیلیاں ہوتی ہیں۔ سپورز سے نئے پودے اگتے ہیں۔",
+  "clips": [
+   "LEAF",
+   "DOWN",
+   "LETTER-S",
+   "LETTER-P",
+   "LETTER-O",
+   "LETTER-R",
+   "LETTER-E",
+   "TINY",
+   "NEW",
+   "PLANT",
+   "GROW"
+  ],
+  "missing": []
+ },
+ {
+  "id": "P07",
+  "tier": "CORE",
+  "start_sec": 570.8,
+  "end_sec": 587.2,
+  "caption_en": "Non-flowering plants are of two kinds. Mosses and ferns use spores. Pine trees use seeds.",
+  "caption_ur": "بغیر پھول کے پودوں کی دو قسمیں ہیں۔ کائی اور فرن سپورز سے اگتے ہیں۔ چیڑ کے درخت بیجوں سے۔",
+  "clips": [
+   "PLANT",
+   "FLOWER",
+   "CATEGORY",
+   "TWO",
+   "LETTER-M",
+   "LETTER-O",
+   "LETTER-S",
+   "LETTER-S",
+   "LETTER-F",
+   "LETTER-E",
+   "LETTER-R",
+   "LETTER-N",
+   "LETTER-S",
+   "LETTER-P",
+   "LETTER-O",
+   "LETTER-R",
+   "LETTER-E",
+   "CONIFER",
+   "TREE",
+   "SEED"
+  ],
+  "missing": []
+ },
+ {
+  "id": "F01",
+  "tier": "CORE",
+  "start_sec": 587.1,
+  "end_sec": 593.9,
+  "caption_en": "Now the life cycle of a non-flowering plant, the fern. It uses spores to make new plants.",
+  "caption_ur": "اب بغیر پھول کے پودے، فرن، کا دورِ حیات۔ یہ نئے پودے بنانے کے لیے سپورز استعمال کرتا ہے۔",
+  "clips": [
+   "NOW",
+   "PLANT",
+   "FLOWER",
+   "LETTER-F",
+   "LETTER-E",
+   "LETTER-R",
+   "LETTER-N",
+   "LIFE-CYCLE",
+   "LETTER-S",
+   "LETTER-P",
+   "LETTER-O",
+   "LETTER-R",
+   "LETTER-E",
+   "NEW",
+   "PLANT",
+   "MAKE"
+  ],
+  "missing": []
+ },
+ {
+  "id": "F02",
+  "tier": "CORE",
+  "start_sec": 594.6,
+  "end_sec": 604.4,
+  "caption_en": "First, tiny spores appear under the leaves, in spore cases called sporangia.",
+  "caption_ur": "پہلے پتوں کے نیچے چھوٹے سپورز نکلتے ہیں، سپور کی تھیلیوں میں جنہیں سپورینجیا کہتے ہیں۔",
+  "clips": [
+   "FIRST",
+   "LEAF",
+   "DOWN",
+   "LETTER-S",
+   "LETTER-P",
+   "LETTER-O",
+   "LETTER-R",
+   "LETTER-E",
+   "TINY"
+  ],
+  "missing": []
+ },
+ {
+  "id": "F03",
+  "tier": "CORE",
+  "start_sec": 605.2,
+  "end_sec": 618.8,
+  "caption_en": "Next, the grown plant makes male and female cells. They join, and a new fern grows.",
+  "caption_ur": "پھر بڑا پودا نر اور مادہ خلیے بناتا ہے۔ یہ آپس میں ملتے ہیں اور نیا فرن اگتا ہے۔",
+  "clips": [
+   "AFTER",
+   "BIG",
+   "PLANT",
+   "MALE",
+   "FEMALE",
+   "MAKE",
+   "JOIN",
+   "NEW",
+   "LETTER-F",
+   "LETTER-E",
+   "LETTER-R",
+   "LETTER-N",
+   "GROW"
+  ],
+  "missing": []
+ },
+ {
+  "id": "F04",
+  "tier": "CORE",
+  "start_sec": 619.3,
+  "end_sec": 626.5,
+  "caption_en": "Last, the fern grows and lets out spores. Then the life cycle starts again.",
+  "caption_ur": "آخر میں فرن بڑا ہو کر سپورز چھوڑتا ہے۔ پھر دورِ حیات دوبارہ شروع ہوتا ہے۔",
+  "clips": [
+   "FINALLY",
+   "LETTER-F",
+   "LETTER-E",
+   "LETTER-R",
+   "LETTER-N",
+   "GROW",
+   "LETTER-S",
+   "LETTER-P",
+   "LETTER-O",
+   "LETTER-R",
+   "LETTER-E",
+   "GIVE",
+   "LIFE-CYCLE",
+   "AGAIN",
+   "START"
+  ],
+  "missing": []
+ },
+ {
+  "id": "P08",
+  "tier": "CORE",
+  "start_sec": 627.2,
+  "end_sec": 644.6,
+  "caption_en": "Pine trees make their seeds in cones. New plants grow from the seeds.",
+  "caption_ur": "چیڑ کے درخت اپنے بیج کونز میں بناتے ہیں۔ بیجوں سے نئے پودے اگتے ہیں۔",
+  "clips": [
+   "CONIFER",
+   "TREE",
+   "CONE",
+   "INSIDE",
+   "SEED",
+   "NEW",
+   "PLANT",
+   "GROW"
+  ],
+  "missing": []
+ },
+ {
+  "id": "P09",
+  "tier": "CORE",
+  "start_sec": 644.6,
+  "end_sec": 657.9,
+  "caption_en": "Plants give us oxygen to breathe. We should take care of plants.",
+  "caption_ur": "پودے ہمیں سانس لینے کے لیے آکسیجن دیتے ہیں۔ ہمیں پودوں کا خیال رکھنا چاہیے۔",
+  "clips": [
+   "PLANT",
+   "OXYGEN",
+   "GIVE",
+   "WE",
+   "BREATHE",
+   "PLANT",
+   "CARE",
+   "MUST"
+  ],
+  "missing": []
+ },
+ {
+  "id": "P10",
+  "tier": "CORE",
+  "start_sec": 657.8,
+  "end_sec": 664.4,
+  "caption_en": "Now you know a lot about flowering and non-flowering plants. Goodbye!",
+  "caption_ur": "اب آپ پھول دار اور بغیر پھول کے پودوں کے بارے میں بہت کچھ جانتے ہیں۔ خدا حافظ!",
+  "clips": [
+   "NOW",
+   "YOU",
+   "KNOW",
+   "PLANT",
+   "FLOWER",
+   "PLANT",
+   "FLOWER",
+   "GOODBYE"
+  ],
+  "missing": []
+ },
+ {
+  "id": "intro",
+  "tier": "CORE",
+  "start_sec": 0,
+  "end_sec": 0,
+  "caption_en": "A Grade 4 science lesson in Pakistan Sign Language",
+  "caption_ur": "پاکستانی اشاروں کی زبان میں جماعت چہارم کا سائنس کا سبق",
+  "clips": [
+   "HELLO",
+   "WE",
+   "LEARN",
+   "ALIVE",
+   "CATEGORY"
+  ],
+  "missing": []
+ },
+ {
+  "id": "compare",
+  "tier": "CORE",
+  "start_sec": 0,
+  "end_sec": 0,
+  "caption_en": "Plants make their own food and stay in one place. Animals eat food and move from place to place.",
+  "caption_ur": "پودے اپنی خوراک خود بناتے ہیں اور ایک جگہ رہتے ہیں۔ جانور خوراک کھاتے ہیں اور جگہ جگہ جاتے ہیں۔",
+  "clips": [
+   "PLANT",
+   "EAT",
+   "MAKE",
+   "STAY",
+   "LETTER-A",
+   "LETTER-N",
+   "LETTER-I",
+   "LETTER-M",
+   "LETTER-A",
+   "LETTER-L",
+   "EAT",
+   "MOVE"
+  ],
+  "missing": []
+ },
+ {
+  "id": "part1",
+  "tier": "CORE",
+  "start_sec": 0,
+  "end_sec": 0,
+  "caption_en": "Animals with a backbone, and animals without a backbone",
+  "caption_ur": "ریڑھ کی ہڈی والے جانور، اور بغیر ریڑھ کی ہڈی کے جانور",
+  "clips": [
+   "VERTEBRATE",
+   "INVERTEBRATE"
+  ],
+  "missing": []
+ },
+ {
+  "id": "part2",
+  "tier": "CORE",
+  "start_sec": 0,
+  "end_sec": 0,
+  "caption_en": "Plants with flowers, and plants without flowers",
+  "caption_ur": "پھول دار پودے، اور بغیر پھول کے پودے",
+  "clips": [
+   "PLANT",
+   "FLOWER",
+   "PLANT",
+   "FLOWER"
+  ],
+  "missing": []
+ },
+ {
+  "id": "same",
+  "tier": "CORE",
+  "start_sec": 0,
+  "end_sec": 0,
+  "caption_en": "All plants have roots, stems and leaves. Flowering plants make flowers and seeds. Non-flowering plants make spores or cones.",
+  "caption_ur": "سب پودوں کی جڑیں، تنے اور پتے ہوتے ہیں۔ پھول دار پودے پھول اور بیج بناتے ہیں۔ بغیر پھول کے پودے سپورز یا کون بناتے ہیں۔",
+  "clips": [
+   "PLANT",
+   "ALL",
+   "ROOT",
+   "STEM",
+   "LEAF",
+   "SAME",
+   "FLOWER",
+   "PLANT",
+   "FLOWER",
+   "SEED",
+   "MAKE",
+   "PLANT",
+   "FLOWER",
+   "LETTER-S",
+   "LETTER-P",
+   "LETTER-O",
+   "LETTER-R",
+   "LETTER-E",
+   "CONE"
+  ],
+  "missing": []
+ },
+ {
+  "id": "diversity",
+  "tier": "CORE",
+  "start_sec": 0,
+  "end_sec": 0,
+  "caption_en": "There are many different animals and plants. Every one is special. Let us protect them all.",
+  "caption_ur": "جانوروں اور پودوں کی بہت سی مختلف قسمیں ہیں۔ ہر ایک خاص ہے۔ آئیں ہم ان سب کی حفاظت کریں۔",
+  "clips": [
+   "LETTER-A",
+   "LETTER-N",
+   "LETTER-I",
+   "LETTER-M",
+   "LETTER-A",
+   "LETTER-L",
+   "PLANT",
+   "CATEGORY",
+   "DIFFERENT",
+   "EVERY",
+   "SPECIAL",
+   "WE",
+   "ALL",
+   "PROTECT"
+  ],
+  "missing": []
+ },
+ {
+  "id": "end",
+  "tier": "CORE",
+  "start_sec": 0,
+  "end_sec": 0,
+  "caption_en": "You have learned about the groups of living things.",
+  "caption_ur": "آپ نے جانداروں کے گروہوں کے بارے میں سیکھ لیا۔",
+  "clips": [
+   "YOU",
+   "LEARN",
+   "FINISH"
+  ],
+  "missing": []
+ }
+]

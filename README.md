@@ -14,7 +14,10 @@ Final Year Design Project, BS Computer Science (Session 2023 to 2027), School of
 
 | No. | Topic | Grade | Status |
 |---|---|---|---|
-| 01 | Earth in the Solar System | 4 | Video built. Not yet checked by a PSL signer |
+| 01 | Earth in the Solar System | 4 | Video and collage built. Not yet checked by a PSL signer |
+| 02 | Groups of Living Things | 4 | Video and collage built. Not yet checked by a PSL signer |
+
+Each video is made in two forms: the PSL lesson, and a collage that shows the original YouTube video, with its sound, inside the lesson's screen while AJ signs each sentence (`Platform/pipeline/make_collage.py`).
 
 ## Folders
 
@@ -54,7 +57,12 @@ Final Year Design Project, BS Computer Science (Session 2023 to 2027), School of
 
 | Part | Work |
 |---|---|
-| Video 1 | To be added by Laiba, who will continue the work on this video |
+| Video 1: collage | Made the collage of the lesson: the original YouTube video with its sound inside the lesson's screen, so that the source can be seen and followed. Kept each sentence of the narration together with AJ's signing (whole sentences, without pauses), labelled the YouTube channel and the full video title, and reduced the cognitive load after feedback (one picture, AJ large, the gloss strip under the captions) |
+| Video 1: story part | Signed the story part of the YouTube video that the lesson had left out (40 more signs from the PSL dictionary), so that AJ also signs it in the collage |
+| Collage in the pipeline | Turned the collage into a pipeline step for every video (`make_collage.py --video`), taking the channels and titles of the YouTube videos from the lesson file |
+| Video 2: choosing the videos | Scored 16 candidate YouTube videos for Grade 4, Chapter 1 (section 1) against the syllabus with the same criteria as video 1, and chose one video for animals and one for plants (`source/Scores.xlsx`) |
+| Video 2: glosses and signs | Wrote the PSL gloss sequence and the English and Urdu captions for all 47 sentences and 7 title cards; took all 106 signs from the PSL dictionary (psl.org.pk), with fingerspelling where no sign exists, and listed the substitutes a PSL signer should check |
+| Video 2: lesson video | Built the lesson video (15.6 minutes) and its collage (17.3 minutes), checked them, and signed every part the narrators speak after review |
 
 ## Copyright
 
@@ -88,4 +96,5 @@ Final Year Design Project, BS Computer Science (Session 2023 to 2027), School of
 | Video | Copyright owners | Full list |
 |---|---|---|
 | 01 Earth in the Solar System | Smile and Learn English, FESF, Adobe (Mixamo), National Curriculum Council | [Video 1](Platform/videos/01_earth_in_the_solar_system/README.md#copyright) |
+| 02 Groups of Living Things | Happy Learning English, learning junction, FESF, Adobe (Mixamo), National Curriculum Council | [Video 2](Platform/videos/02_characteristics_of_living_things/README.md#copyright) |
 | Prototype: States of Matter | FESF, Adobe (Mixamo), pixiv Inc., Three.js Authors, VRM sample avatars (CC0) | [Prototype](Platform/prototype/README.md#copyright) |

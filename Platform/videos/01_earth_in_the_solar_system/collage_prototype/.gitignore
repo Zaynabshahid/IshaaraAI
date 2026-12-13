@@ -1,0 +1,9 @@
+# the collage shows the YouTube video of Smile and Learn: never commit or share it
+*.mp4
+segment_starts.json
+story_starts.json
+Story_timing.json
+story_signs.json
+sign_starts.json
+story_sign_starts.json
+narration_words.json

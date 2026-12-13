@@ -100,8 +100,11 @@ def build_plan(lesson, glosses, rules, only):
             continue
         seg = dict(seg)
         if seg.get("card"):
-            seg["items"] = [{"type": "sign", "sign": s, "disp": i} for i, s in enumerate(seg["signs"])]
-            seg["chips"] = [{"text": s.replace("-", " ")} for s in seg["signs"]]
+            if seg.get("gloss_line"):                  # a card written like a sentence (it may fingerspell or use NOT)
+                seg["items"], seg["chips"] = expand(seg, rules, [])
+            else:
+                seg["items"] = [{"type": "sign", "sign": s, "disp": i} for i, s in enumerate(seg["signs"])]
+                seg["chips"] = [{"text": s.replace("-", " ")} for s in seg["signs"]]
             seg["min_seconds"] = 7.0 if seg.get("credits") else 4.0
         else:
             seg["items"], seg["chips"] = expand(units[seg["id"]], rules, lesson.get("question_signs", {}).get(seg["id"], []))

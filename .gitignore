@@ -38,3 +38,6 @@ Submissions/**/*.html
 Research/Literature_Review/*.pdf
 
 # Lesson videos, signs and motion data: see Platform/.gitignore
+
+# finished lesson videos kept outside their video folder (too large for GitHub, and they show YouTube videos)
+/*.mp4
