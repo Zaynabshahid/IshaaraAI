@@ -1,0 +1,101 @@
+/* Shared by every page: the silver and periwinkle colours, the silk background, the logo and the glossy button. */
+:root {
+  --ink: #2b2f3d;
+  --ink-2: #555b78;
+  --muted: #6b7088;
+  --violet: #6c6ed6;
+  --font: var(--font-inter), "Inter", "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 16px/1.5 var(--font); color: var(--ink); background: #eef0f6; }
+button, input { font: inherit; color: inherit; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* the silk */
+.silk { position: absolute; inset: 0; width: 100%; height: 100%; }
+.sway { animation: sway 16s ease-in-out infinite alternate; }
+.sway-b { animation-duration: 20s; animation-delay: -6s; }
+.sway-c { animation-duration: 24s; animation-delay: -11s; }
+
+/* the logo */
+.wordmark { display: block; height: auto; overflow: visible; filter: drop-shadow(0 6px 14px rgba(86, 91, 133, .16)); }
+.wordmark.animated .wm-line { transform-box: fill-box; transform-origin: left; animation: draw 1s .9s cubic-bezier(.2, .7, .2, 1) both; }
+.wordmark.animated .wm-dot { animation: hop 2.4s ease-in-out infinite; }
+.wordmark.animated .wm-dot-2 { animation-delay: .25s; }
+.wordmark.animated .wm-head { transform-box: fill-box; transform-origin: 50% 100%; animation: nod 3.4s ease-in-out infinite; }
+
+/* the glossy periwinkle button, with a hand that waves hello */
+.cta {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  height: 56px;
+  padding: 0 10px 0 30px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, .7);
+  color: #fff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  cursor: pointer;
+  background: linear-gradient(135deg, #858be3 0%, #9c92e2 50%, #b59ade 100%);
+  box-shadow: 0 12px 28px rgba(120, 120, 210, .35), inset 0 1px 0 rgba(255, 255, 255, .55),
+              inset 0 -8px 16px rgba(90, 90, 180, .15);
+  text-shadow: 0 1px 2px rgba(70, 70, 150, .3);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.cta::after {                                          /* a shine that sweeps across on hover */
+  content: "";
+  position: absolute;
+  top: 0; bottom: 0; left: -60%;
+  width: 40%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .45), transparent);
+  transform: skewX(-20deg);
+  transition: left .7s ease;
+}
+.cta:hover { transform: translateY(-2px); box-shadow: 0 16px 34px rgba(120, 120, 210, .45), inset 0 1px 0 rgba(255, 255, 255, .55); }
+.cta:hover::after { left: 120%; }
+.cta:active { transform: translateY(0) scale(.98); }
+.cta:focus-visible { outline: 3px solid var(--violet); outline-offset: 3px; }
+.cta:disabled { opacity: .7; cursor: progress; }
+.cta-hand {
+  display: grid;
+  place-items: center;
+  width: 38px; height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .95);
+  box-shadow: 0 2px 6px rgba(90, 95, 180, .25);
+}
+.cta-hand svg {
+  width: 20px; height: 20px;
+  fill: none; stroke: #6a6fc9; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+  transform-origin: 60% 90%;
+  animation: wave 4s 2s ease-in-out infinite;
+}
+.cta:hover .cta-hand svg, .cta:focus-visible .cta-hand svg { animation: wave-now .9s ease-in-out infinite; }
+
+@keyframes sway { from { transform: translate(0, 0); } to { transform: translate(-30px, 14px); } }
+@keyframes draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes hop { 0%, 100% { translate: 0 0; } 50% { translate: 0 -5px; } }
+@keyframes nod { 0%, 100% { rotate: 0deg; } 30% { rotate: -9deg; } 60% { rotate: 7deg; } }
+@keyframes wave {
+  0%, 70%, 100% { rotate: 0deg; }
+  76% { rotate: 16deg; } 82% { rotate: -10deg; } 88% { rotate: 14deg; } 94% { rotate: -6deg; }
+}
+@keyframes wave-now { 0%, 100% { rotate: -10deg; } 50% { rotate: 16deg; } }
+@keyframes appear { from { opacity: 0; scale: .97; } to { opacity: 1; scale: 1; } }
+@keyframes rise { from { opacity: 0; translate: 0 18px; } to { opacity: 1; translate: 0 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

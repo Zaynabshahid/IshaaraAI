@@ -24,7 +24,7 @@ Each video is made in two forms: the PSL lesson, and a collage that shows the or
 | Folder | What is inside |
 |---|---|
 | [Documentation](Documentation/README.md) | Project documents. Start here |
-| `Platform/frontend` | Website for students (not built yet) |
+| `Platform/frontend` | Website for students, in Next.js (React): a first page, a login, and a playlist of all lessons, each as the PSL lesson or with the YouTube video ([how to open it](Platform/frontend/README.md)) |
 | `Platform/backend` | Server and database (not built yet) |
 | `Platform/pipeline` | Scripts used for every lesson video |
 | `Platform/library` | Signs, motion data, avatars and models shared by all videos |
@@ -62,6 +62,7 @@ Each video is made in two forms: the PSL lesson, and a collage that shows the or
 | Collage in the pipeline | Turned the collage into a pipeline step for every video (`make_collage.py --video`), taking the channels and titles of the YouTube videos from the lesson file |
 | Video 2: choosing the videos | Scored 16 candidate YouTube videos for Grade 4, Chapter 1 (section 1) against the syllabus with the same criteria as video 1, and chose one video for animals and one for plants (`source/Scores.xlsx`) |
 | Video 2: glosses and signs | Wrote the PSL gloss sequence and the English and Urdu captions for all 47 sentences and 7 title cards; took all 106 signs from the PSL dictionary (psl.org.pk), with fingerspelling where no sign exists, and listed the substitutes a PSL signer should check |
+| Website | Built the website in `Platform/frontend` with Next.js (React): a glass first page with the drawn ISHAARA AI logo, a glass login page, and the playlist: both versions of every lesson, the sentences in English and Urdu to jump to, and the next lesson playing on |
 | Video 2: lesson video | Built the lesson video (15.6 minutes) and its collage (17.3 minutes), checked them, and signed every part the narrators speak after review |
 
 ## Copyright

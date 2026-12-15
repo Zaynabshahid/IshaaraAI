@@ -1,5 +1,4 @@
-// made by build_site.py: do not edit
-window.LESSONS = [
+[
  {
   "number": 1,
   "folder": "01_earth_in_the_solar_system",
@@ -313,7 +312,7 @@ window.LESSONS = [
   ],
   "versions": {
    "psl": {
-    "src": "../../Earth_Lesson.mp4",
+    "src": "/media/Earth_Lesson.mp4",
     "seconds": 737.9,
     "starts": {
      "intro": 0.0,
@@ -356,7 +355,7 @@ window.LESSONS = [
     }
    },
    "collage": {
-    "src": "../videos/01_earth_in_the_solar_system/collage_prototype/Earth_Lesson_Collage.mp4",
+    "src": "/media/Platform/videos/01_earth_in_the_solar_system/collage_prototype/Earth_Lesson_Collage.mp4",
     "seconds": 1080.7,
     "starts": {
      "intro": 0.0,
@@ -854,7 +853,7 @@ window.LESSONS = [
   ],
   "versions": {
    "psl": {
-    "src": "../videos/02_characteristics_of_living_things/output/Living_Things_Lesson.mp4",
+    "src": "/media/Platform/videos/02_characteristics_of_living_things/output/Living_Things_Lesson.mp4",
     "seconds": 937.7,
     "starts": {
      "intro": 0.0,
@@ -914,7 +913,7 @@ window.LESSONS = [
     }
    },
    "collage": {
-    "src": "../videos/02_characteristics_of_living_things/output/Living_Things_Lesson_Collage.mp4",
+    "src": "/media/Platform/videos/02_characteristics_of_living_things/output/Living_Things_Lesson_Collage.mp4",
     "seconds": 1035.1,
     "starts": {
      "intro": 0.0,
@@ -975,4 +974,4 @@ window.LESSONS = [
    }
   }
  }
-];
+]

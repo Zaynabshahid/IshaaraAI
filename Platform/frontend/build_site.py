@@ -1,14 +1,15 @@
 """
-Writes lessons.js, the playlist of the website, from the lesson video folders.
+Writes data/lessons.json, the playlist of the website, from the lesson video folders.
 
 For every folder in Platform/videos it reads script/Lesson.json and the timing files made by make_lesson.py and
 make_collage.py, and finds the two videos of the lesson:
   the PSL lesson                 output/<file_name>.mp4 (or the project folder, where video 1 was kept)
   the lesson with the YouTube    output/<file_name>_Collage.mp4 (or the collage_prototype folder of the video)
-The website plays the videos from where they are; they are not copied (they show YouTube videos and the PSL
-dictionary's signs, which are not ours to share). A lesson without its videos is listed as "not made yet".
+The website plays the videos from where they are, through its /media/ address (app/media/[...path]/route.js); they
+are not copied (they show YouTube videos and the PSL dictionary's signs, which are not ours to share). A lesson
+without its videos is listed as "not made yet".
 
-Usage (from this folder):  python build_site.py      then open index.html in Chrome, Edge or Safari
+Usage (from this folder):  python3 build_site.py      then  npm run dev  and open http://localhost:3000
 """
 from __future__ import annotations
 
@@ -18,6 +19,7 @@ import shutil
 import subprocess
 import sys
 from pathlib import Path
+from urllib.parse import quote
 
 HERE = Path(__file__).resolve().parent
 PLATFORM = HERE.parent
@@ -46,7 +48,8 @@ def version(video: Path | None, timing: Path | None) -> dict | None:
     starts = {}
     if timing and timing.exists():
         starts = {t["segment"]: t["start_seconds"] for t in json.loads(timing.read_text(encoding="utf-8"))}
-    return {"src": Path(os.path.relpath(video, HERE)).as_posix(), "seconds": seconds(video), "starts": starts}
+    return {"src": "/media/" + quote(Path(os.path.relpath(video, PROJECT)).as_posix()), "seconds": seconds(video),
+            "starts": starts}
 
 
 def lesson_entry(folder: Path, number: int) -> dict | None:
@@ -94,9 +97,10 @@ def main() -> int:
             lessons.append(entry)
             found = [k for k, v in entry["versions"].items() if v]
             print(f"{n:02d} {entry['title']}: {', '.join(found) or 'no videos yet'}")
-    (HERE / "lessons.js").write_text("// made by build_site.py: do not edit\nwindow.LESSONS = "
-                                     + json.dumps(lessons, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
-    print(f"wrote lessons.js ({len(lessons)} lessons)")
+    out = HERE / "data" / "lessons.json"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(json.dumps(lessons, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"wrote data/lessons.json ({len(lessons)} lessons)")
     return 0
 
 
