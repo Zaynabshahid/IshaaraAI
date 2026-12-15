@@ -6,7 +6,8 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import Silk from "./Silk";
 import Logo from "./Logo";
-import { getUser, isAdmin, signOut } from "../lib/session";
+import { getUser, isAdmin } from "../lib/session";
+import { signOutEverywhere } from "../lib/db";
 
 function Chevron() {
   return <svg className="hub-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>;
@@ -22,8 +23,8 @@ export default function Hub({ trail = [], wide = false, children }) {
     setUser(who);
   }, [router]);
 
-  function leave() {
-    signOut();
+  async function leave() {
+    await signOutEverywhere();
     router.push("/login");
   }
 

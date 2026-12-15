@@ -23,12 +23,5 @@ export const when = (iso) => {
   catch { return ""; }
 };
 
-// Puts an uploaded video on the site, or hides it. Returns the upload's new details, or throws with the reason.
-export async function setOnSite(id, onSite) {
-  const r = await fetch(`/api/admin/uploads/${encodeURIComponent(id)}`, {
-    method: "PATCH", headers: { "content-type": "application/json" }, body: JSON.stringify({ on_site: onSite }),
-  });
-  const body = await r.json().catch(() => ({}));
-  if (!r.ok) throw new Error(body.error || "That did not work.");
-  return body;
-}
+// The actions of the admin pages, on the shared database (lib/db.js)
+export { setOnSite, deleteUpload, setLessonHidden, deleteLesson, uploadVideo, listPeople, setRole, declineAdmin, setParts } from "../lib/db";

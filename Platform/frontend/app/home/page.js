@@ -92,16 +92,16 @@ export default function Home() {
               const offset = i - active;
               const mine = lessonsFor(lessons, g.n);
               const count = mine.length;
-              const open = gradeOpen(lessons, g.n);
+              const isOpen = gradeOpen(lessons, g.n);
               const names = SUBJECTS.filter((s) => mine.some((l) => placeOf(l).subject === s.key)).map((s) => s.name);
-              const note = g.ready || !open ? g.note : names.join(" and ") || "New lessons";
+              const note = g.ready || !isOpen ? g.note : names.join(" and ") || "New lessons";
               return (
                 <button
                   key={g.n}
                   type="button"
-                  className={`grade-card g${g.n}${offset === 0 ? " is-active" : ""}${open ? "" : " is-soon"}`}
+                  className={`grade-card g${g.n}${offset === 0 ? " is-active" : ""}${isOpen ? "" : " is-soon"}`}
                   style={{ "--o": offset, "--a": Math.abs(offset) }}
-                  aria-label={`Grade ${g.n}. ${open ? `${count} ${count === 1 ? "lesson" : "lessons"}` : "Coming soon"}`}
+                  aria-label={`Grade ${g.n}. ${isOpen ? `${count} ${count === 1 ? "lesson" : "lessons"}` : "Coming soon"}`}
                   aria-current={offset === 0 ? "true" : undefined}
                   tabIndex={offset === 0 ? 0 : -1}
                   onClick={() => open(i)}
@@ -114,7 +114,7 @@ export default function Home() {
                   </span>
                   <span className="gc-note">{note}</span>
                   <span className="gc-foot">
-                    {open ? (
+                    {isOpen ? (
                       <>
                         <span className="gc-count">{lessons ? `${count} ${count === 1 ? "lesson" : "lessons"} ready` : ""}</span>
                         <span className="gc-open">Open <Hand /></span>

@@ -1,9 +1,10 @@
 "use client";
 // Lesson library: every lesson and upload, with its status, a preview, and a button to put it on the site or hide it.
-import { useState } from "react";
+import { useRef, useState } from "react";
+import PartsEditor, { cleanParts, rowsFrom } from "../../../components/PartsEditor";
 import Link from "next/link";
 import Icon from "../../../components/Icon";
-import { useAdmin, size, clock, when, setOnSite } from "../../../components/AdminContext";
+import { useAdmin, size, clock, when, setOnSite, setLessonHidden, setParts } from "../../../components/AdminContext";
 
 const FILTERS = [
   { key: "all", label: "All" },
@@ -18,19 +19,27 @@ export default function Library() {
   const [watch, setWatch] = useState(null);     // a lesson or upload to preview
   const [busy, setBusy] = useState("");          // the lesson or upload being changed
   const [note, setNote] = useState(null);        // { ok, text }
+  const [editing, setEditing] = useState(null);  // { upload, rows, error, saving }: the parts of an upload
+  const editPlayer = useRef(null);
+
+  async function saveParts() {
+    const { parts, error } = cleanParts(editing.rows, editing.upload.seconds);
+    if (error) { setEditing((e) => ({ ...e, error })); return; }
+    setEditing((e) => ({ ...e, saving: true, error: "" }));
+    try {
+      await setParts(editing.upload.id, parts);
+      await refresh();
+      setNote({ ok: true, text: parts.length ? `The parts of “${editing.upload.title}” are saved: learners see them under the video.` : `“${editing.upload.title}” has no parts now.` });
+      setEditing(null);
+    } catch (e) { setEditing((x) => ({ ...x, saving: false, error: e.message })); }
+  }
 
   // put on the site, or hide: a signed lesson (by its folder) or an uploaded video (by its id)
   async function toggle(kind, item, onSite) {
     setBusy(kind === "upload" ? item.id : item.folder); setNote(null);
     try {
       if (kind === "upload") await setOnSite(item.id, onSite);
-      else {
-        const r = await fetch("/api/admin/visibility", {
-          method: "POST", headers: { "content-type": "application/json" },
-          body: JSON.stringify({ folder: item.folder, hidden: !onSite }),
-        });
-        if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || "That did not work.");
-      }
+      else await setLessonHidden(item.folder, !onSite);
       await refresh();
       setNote({ ok: true, text: onSite ? `“${item.title}” is on the site: learners can watch it now.` : `“${item.title}” is hidden from learners.` });
     } catch (e) { setNote({ ok: false, text: e.message }); }
@@ -106,10 +115,13 @@ export default function Library() {
               <ul className="lib-facts">
                 <li><span>Uploaded</span><b>{when(u.uploaded_at)}</b></li>
                 <li><span>File</span><b>{size(u.size)}{u.seconds ? ` · ${clock(u.seconds)}` : ""}</b></li>
+                <li><span>Parts</span><b>{u.parts?.length || "none"}</b></li>
               </ul>
               {u.src ? (
                 <div className="lib-actions">
                   <button type="button" className="ghost small round" title="Preview" aria-label={`Preview ${u.title}`} onClick={() => setWatch(u)}><Icon name="play" /></button>
+                  <button type="button" className="ghost small round" title="Parts" aria-label={`Parts of ${u.title}`}
+                          onClick={() => setEditing({ upload: u, rows: rowsFrom(u.parts), error: "", saving: false })}><Icon name="clock" /></button>
                   {u.on_site
                     ? <button type="button" className="ghost small warn" disabled={busy === u.id} onClick={() => toggle("upload", u, false)}><Icon name="eyeOff" /> Hide</button>
                     : <button type="button" className="solid small" disabled={busy === u.id} onClick={() => toggle("upload", u, true)}><Icon name="eye" /> Put on the site</button>}
@@ -123,6 +135,23 @@ export default function Library() {
               {filter === "wait" && <Link href="/admin/upload" className="cta small">Upload a video</Link>}
             </div>
           )}
+        </div>
+      )}
+
+      {editing && (
+        <div className="modal-back" onClick={() => !editing.saving && setEditing(null)}>
+          <div className="modal wide parts-modal" role="dialog" aria-modal="true" aria-labelledby="parts-title" onClick={(e) => e.stopPropagation()}>
+            <h2 id="parts-title">Parts of “{editing.upload.title}”</h2>
+            <p className="rowi-meta">Play the video, pause where a part starts, and press <b>Now</b>. Learners see these as &ldquo;Go to a part&rdquo;.</p>
+            {editing.upload.src && <video ref={editPlayer} src={editing.upload.src} controls playsInline preload="metadata" />}
+            <PartsEditor rows={editing.rows} onChange={(rows) => setEditing((e) => ({ ...e, rows }))} disabled={editing.saving}
+                         getTime={editing.upload.src ? () => editPlayer.current?.currentTime || 0 : null} />
+            {editing.error && <p className="form-error" role="alert"><Icon name="alert" /> {editing.error}</p>}
+            <div className="modal-actions">
+              <button type="button" className="ghost" onClick={() => setEditing(null)} disabled={editing.saving}>Cancel</button>
+              <button type="button" className="solid" onClick={saveParts} disabled={editing.saving}>{editing.saving ? "Saving…" : "Save parts"}</button>
+            </div>
+          </div>
         </div>
       )}
 

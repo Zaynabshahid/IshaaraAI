@@ -3,7 +3,7 @@
 The website where students, teachers and parents watch the lessons, made with **Next.js** (React). It has six pages for learners, and admin pages:
 
 1. **The first page** (`/`): a frosted glass panel over silver, white and soft periwinkle silk waves. On it: the name ISHAARA AI drawn as a logo (chunky slate-periwinkle letters with inline cuts, two dots over an A, an R whose leg kicks down to a periwinkle line, and a last I that is a little person who nods), the tagline "Learning that speaks with your hands", the Begin Learning button (with a small hand that waves), and the signing people standing in an arched glass window. Begin Learning, a click anywhere, a key (Enter, Space, arrow down), scrolling down or a swipe up slides it up like a window and opens the login.
-2. **The login** (`/login`): the same silk, two signers in an arched glass window, and a frosted glass card with the small logo, a Learner / Admin switch (`/login?as=admin` opens it on Admin), the fields (email or username, password with show and hide), Forgot password, Sign in, Google, Facebook and X, Create an account, and Continue as guest.
+2. **The login** (`/login`): the same silk, two signers in an arched glass window, and a frosted glass card with the small logo, a Learner / Admin switch (`/login?as=admin` opens it on Admin), the fields (email, password with show and hide), Forgot password, Sign in, Google, Facebook and X, Create an account, and Continue as guest.
 3. **Home** (`/home`), opened after the login: the grades as glass cards in a deck that slides (arrows, dots, arrow keys, a swipe or a sideways scroll). The card in the middle opens its grade. Only Grade 4 has lessons; Grades 5 and 6 open an empty page for now.
 4. **A grade** (`/grade/4`): Science and Maths as two cards, each with a drawing in an arched glass window. Maths says its lessons are on the way.
 5. **A subject** (`/grade/4/science`): the playlist. The lesson to watch next (or to continue) as a large card, then every lesson of the subject with its parts, length and how much was watched. A lesson opens on the watch page. Lessons an admin has hidden are not shown, and uploaded videos are listed with the lessons of their class and subject.
@@ -11,12 +11,15 @@ The website where students, teachers and parents watch the lessons, made with **
 7. **The admin pages** (`/admin`), in the same glass look, for someone signed in as Admin:
    - **Dashboard**: "Hello, *name*", how many lessons are on the site, hidden and uploaded, three cards (Upload a video, Remove a video, Lesson library) and the latest uploads.
    - **Upload a video** (`/admin/upload`): drag and drop or browse, a preview of the video, the lesson's details (title, class, subject, chapter, link to the original video, notes), a box to confirm the team may use the video, a progress bar (with Cancel), and then a page that shows the video uploaded with its details.
-   - **Remove a video** (`/admin/remove`): hide a lesson from learners and show it again (nothing is deleted), or **Delete** any video (for good; it asks first). Deleting an upload also deletes its file; deleting a signed lesson only takes it off the website (it is listed in `data/removed.json`), and its video files stay on the computer.
+   - **Remove a video** (`/admin/remove`): hide a lesson from learners and show it again (nothing is deleted), or **Delete** any video (for good; it asks first). Deleting an upload also deletes its file; deleting a signed lesson only takes it off the website (it is marked in the database), and its video files stay on the computers.
    - **Lesson library** (`/admin/library`): every lesson and upload as a card, with its status (on the site or hidden), a preview, and **Hide** / **Put on the site**. Every uploaded video is on the site as soon as it is uploaded: it appears in the learners' playlist after the signed lessons, as just the video (no versions or sentences). Only MP4 uploads can be played in the browser, so only they are shown. What an admin uploads, hides or deletes also reaches the learners' pages that are already open, within about 8 seconds, without reloading; if the lesson being watched is taken off, the watch page says so. An admin on the learners' pages sees exactly what learners see (hidden lessons are previewed in the Library).
+   - **People** (`/admin/people`): every account, learner or admin, and **Make admin** / **Make learner** (an admin cannot change their own role). Someone who uses **Create an admin account** on the Admin side of the login asks to be an admin: they are listed first, with **Approve** / **Decline**, and cannot open the admin pages until a **manager** approves them. Only managers (set in Supabase, for example Laiba and Zaynab) see these buttons; admins upload, hide and delete videos but cannot approve admins or change roles.
 
 Every page has the same borders: a light periwinkle and lavender gradient edge around the large glass parts, and a soft lavender line around buttons, fields and chips (`app/edges.css`).
 
-**The login is a design for now, not real accounts.** There is no server with accounts yet: Sign in checks the fields and remembers the name and email in this browser only (never the password), then opens the home page (or the admin pages, for Admin). Anyone can choose Admin: **the admin pages are not protected yet**, so their API answers only to this computer (`npm run dev` listens on localhost only, and requests with another host name are refused). Forgot password and Google, Facebook and X say they are not connected yet. Real accounts (a server, stored passwords, password reset) have to be added before real learners use the site.
+**Accounts, uploads, and what is hidden or deleted are kept in a shared database** (Supabase, with the video files in Cloudflare R2, set up below), so every laptop that runs the site with the same keys shows the same thing: a video one admin uploads, hides or deletes is uploaded, hidden or deleted for every admin and every learner. Supabase keeps the passwords (the website never does) and the database itself decides who may do what (`Platform/backend/supabase/schema.sql`): anyone can watch what is on the site, and only an admin account can upload, hide, delete or make admins. Choosing Admin on the login lets in only an admin account. A guest has no account. Forgot password and Google, Facebook and X are not connected yet.
+
+The signed lessons (made by the pipeline) are not in the database: their videos stay on each computer, as before, and the database only remembers which of them are hidden or deleted.
 
 | File | What it is |
 |---|---|
@@ -33,17 +36,19 @@ Every page has the same borders: a light periwinkle and lavender gradient edge a
 | app/lessons/page.js | Sends the old address of the player on to the watch page |
 | app/edges.css | The borders of every page |
 | app/layout.js, app/globals.css | The page around them, the colours, the silk, the logo's movement and the button |
-| app/admin/ (layout.js, page.js, upload/, remove/, library/), app/admin.css | The admin pages |
-| app/api/lessons/route.js | The lessons for the learners' pages, without the hidden ones |
-| app/api/admin/ (overview, upload, uploads/[id], visibility) | What the admin pages read and change (this computer only) |
-| lib/admin-server.js | Reads and writes the admin's files: data/hidden.json and Platform/uploads |
+| app/admin/ (layout.js, page.js, upload/, remove/, library/, people/), app/admin.css | The admin pages |
+| app/api/lessons/route.js | The lessons for the learners' pages: the signed lessons not hidden or deleted, and the uploaded videos on the site (from the database) |
+| lib/db.js | The shared database from the browser: sign up, sign in, the admin's videos (upload, hide, delete), the signed lessons' settings, the people and their roles |
+| lib/lessons-server.js | For /api/lessons: data/lessons.json and what the database says |
+| .env.example | The keys the site needs (Supabase and Cloudflare R2), copied to .env.local (kept out of git) |
+| ../backend/supabase/schema.sql | The database: its tables and who may do what |
+| lib/r2.js, app/api/videos/route.js | The video files in Cloudflare R2: signed links to upload (admins only, checked with the database), play and delete them |
 | components/AdminContext.js, components/Icon.js | The admin signed in and their data, shared by the admin pages; the small icons |
-| data/hidden.json | The lessons hidden from learners (made by Remove a video) |
 | app/media/[...path]/route.js | Plays the lesson videos from the video folders (only .mp4 files inside the project folder). A video that is not where the playlist says is also looked for, by its name, in the output and collage_prototype folders of every lesson |
 | components/Logo.js | The ISHAARA AI logo, drawn |
 | components/Silk.js | The silk background |
 | components/Hand.js | The hand on the buttons: the "hand" icon of Lucide (lucide.dev), ISC licence: free to use, keep the credit |
-| lib/session.js | Who is signed in (this browser only) |
+| lib/session.js | Who is signed in, as this browser remembers it (the database checks it) |
 | public/assets/people.png | The five signing people. A stock illustration: check its licence before the site is published |
 | public/assets/signers.png | The two signers on the login. Check its licence before the site is published |
 | build_site.py | Writes data/lessons.json from the video folders |
@@ -68,10 +73,43 @@ npm run dev
 
 Then open http://localhost:3000 in Chrome, Edge or Safari.
 
-The videos are not copied into this folder: the site plays them from the video folders, where make_lesson.py and make_collage.py put them (they are kept out of git, because they show the YouTube videos and the PSL dictionary's signs). The page loads its font (Inter) from Google Fonts.
+## Setting up the database and the video storage (once for the team)
 
-Uploaded videos are saved in `Platform/uploads/<date-time>_<title>/` (the video, and upload.json with its details). They are kept out of git, because they may be someone else's videos. Uploading only saves the video; upload.json says whether it is on the site (`on_site`).
+The accounts and data are in **Supabase**; the video files are in **Cloudflare R2** (no small limit on a file's size; 10 GB free, and watching is free). One person sets both up; everyone then uses the same `.env.local`.
 
-Not to be put online before the owners of the YouTube videos and FESF give permission.
+**Supabase (accounts and data)**
 
-The earlier browser demo is separate and stays in `Platform/prototype`.
+1. Make a free account at https://supabase.com and a **New project** (name `ishaara-ai`, a generated database password kept safe, the region nearest to you). Keep **Enable Data API** on.
+2. In the project: **SQL Editor**, **New query**, paste all of `Platform/backend/supabase/schema.sql`, **Run**.
+3. **Authentication**, **Sign In / Providers**, **Email**: for the team phase, turn **Confirm email** off (otherwise every new account must first open a link in an email, and Supabase's free email sending is limited to a few emails an hour).
+4. **Project Settings**, **API** (or the **Connect** button): copy the **Project URL** and the **anon / publishable key** (not the service_role / secret key).
+
+**Cloudflare R2 (the video files)**
+
+5. Make an account at https://dash.cloudflare.com, open **R2 Object Storage** and subscribe to the free plan (Cloudflare asks for a card; the first 10 GB of storage are free).
+6. **Create bucket**, named `ishaara-videos`. Leave public access **off**: the videos are played only through signed links.
+7. In the bucket: **Settings**, **CORS Policy**, **Add CORS policy**, and paste:
+   ```json
+   [
+     {
+       "AllowedOrigins": ["http://localhost:3000"],
+       "AllowedMethods": ["GET", "PUT", "HEAD"],
+       "AllowedHeaders": ["content-type"],
+       "MaxAgeSeconds": 3600
+     }
+   ]
+   ```
+   (Add the website's address here too once it is put online.)
+8. **R2 Object Storage**, **Manage API tokens** (or **API**, **Manage API tokens**), **Create API token**: permission **Object Read & Write**, only the bucket `ishaara-videos`. Copy the **Access Key ID** and the **Secret Access Key** (the secret is shown only once), and the **Account ID** (on the R2 overview page).
+
+**Connecting the website**
+
+9. In `Platform/frontend`, copy `.env.example` to `.env.local` and fill in all six values. Send the same file to your groupmate privately (not on GitHub, not in a public chat); she puts it in her own `Platform/frontend`. The R2 keys are secret: only the website's server reads them.
+10. Stop `npm run dev` (Ctrl+C) and start it again, so that it reads the keys.
+11. On the website, **Create an account** with your email. Then make it a manager: in Supabase's **SQL Editor** run
+    `update public.profiles set role = 'manager' where email = 'your@email';`
+    Do the same for the other manager. Managers are set only here. From then on, managers approve new admins (and make or unmake admins) on the **People** page.
+
+A video can be up to 4 GB. The free 10 GB hold the two lesson videos many times over; Cloudflare's dashboard shows how much is used.
+
+**Copyright.** The uploaded videos are kept private in R2: they play only through links the website makes, and only while they are on the site. Upload only videos the team may use (the upload page asks), and keep the site to the team until the owners of the YouTube videos and FESF have given permission.

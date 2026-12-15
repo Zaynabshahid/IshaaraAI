@@ -2,8 +2,9 @@
 // The login: the two signers in an arched glass window beside a frosted glass card with the small logo, the fields,
 // Sign in, other ways to sign in, a new account, and continuing as a guest.
 //
-// Note: there are no real accounts yet (see lib/session.js). Signing in checks the fields, remembers the name and
-// email in this browser only (never the password) and opens the home page (or the admin pages, for an admin).
+// The accounts are in the shared database (Supabase Auth, lib/db.js): Create an account makes one, Sign in checks the
+// email and password there (the website never keeps the password), and Admin lets in only an admin account. A guest
+// has no account. Google, Facebook and X are not connected yet.
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -11,6 +12,7 @@ import Silk from "../../components/Silk";
 import Logo from "../../components/Logo";
 import Hand from "../../components/Hand";
 import { getUser, signIn, homeFor } from "../../lib/session";
+import { dbReady, NOT_READY, signInWithEmail, signUpWithEmail } from "../../lib/db";
 
 const SOCIAL = [
   {
@@ -56,7 +58,7 @@ export default function Login() {
   const [busy, setBusy] = useState(false);
   const [role, setRole] = useState("learner");
   const admin = role === "admin";
-  const signup = mode === "signup" && !admin;
+  const signup = mode === "signup";
 
   useEffect(() => {
     const who = getUser();
@@ -71,17 +73,37 @@ export default function Login() {
     router.push(homeFor(user));
   }
 
-  function submit(e) {
+  async function submit(e) {
     e.preventDefault();
     setNote("");
     if (signup && !name.trim()) return setError("Please write your name.");
-    if (!email.trim()) return setError(signup ? "Please write your email." : "Please write your email or username.");
-    if (signup && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) return setError("That email does not look right.");
+    if (!email.trim()) return setError("Please write your email.");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) return setError("That email does not look right.");
     if (password.length < 6) return setError("The password needs at least 6 characters.");
+    if (!dbReady) return setError(NOT_READY);
     setError("");
-    const who = email.trim();
-    const first = (signup ? name.trim() : who.split("@")[0]) || (admin ? "Admin" : "Learner");
-    enter({ name: first, email: who.includes("@") ? who : "", ...(admin ? { role: "admin" } : {}) });
+    setBusy(true);
+    try {
+      if (signup) {
+        const user = await signUpWithEmail(name, email, password, admin);
+        if (!user) {
+          setBusy(false);
+          setMode("signin");
+          setPassword("");
+          setNote(admin
+            ? "Your admin account is made. A manager has to approve it; then sign in here."
+            : "Your account is made. Please open the link in the email we sent you, then sign in.");
+          return;
+        }
+        router.push(homeFor(user));
+      } else {
+        const user = await signInWithEmail(email, password, admin);
+        router.push(homeFor(user));
+      }
+    } catch (err) {
+      setBusy(false);
+      setError(err.message);
+    }
   }
 
   function switchMode(next) {
@@ -106,14 +128,14 @@ export default function Login() {
           <div className="role" role="radiogroup" aria-label="Sign in as">
             {[["learner", "Learner"], ["admin", "Admin"]].map(([k, label]) => (
               <button key={k} type="button" role="radio" aria-checked={role === k} className={role === k ? "on" : ""}
-                      onClick={() => { setRole(k); setError(""); setNote(""); if (k === "admin") setMode("signin"); }}>
+                      onClick={() => { setRole(k); setError(""); setNote(""); }}>
                 {label}
               </button>
             ))}
           </div>
-          <h1 id="login-title">{signup ? "Create account" : admin ? "Admin sign in" : "Sign in"}</h1>
+          <h1 id="login-title">{signup ? (admin ? "Create admin account" : "Create account") : admin ? "Admin sign in" : "Sign in"}</h1>
           <p className="login-sub">
-            {signup ? "Join Ishaara AI and learn science in sign language." : admin ? "Upload, hide and look after the lessons." : "Welcome back! Continue your lessons."}
+            {signup && admin ? "A manager approves it before you can open the admin pages." : signup ? "Join Ishaara AI and learn science in sign language." : admin ? "Upload, hide and look after the lessons." : "Welcome back! Continue your lessons."}
           </p>
 
           <form onSubmit={submit} noValidate>
@@ -125,12 +147,12 @@ export default function Login() {
               </label>
             )}
             <label className="field">
-              <span className="sr-only">{signup ? "Email" : "Email or username"}</span>
+              <span className="sr-only">Email</span>
               <input
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder={signup ? "Email" : "Email or username"}
-                type={signup ? "email" : "text"}
+                placeholder="Email"
+                type="email"
                 autoComplete={signup ? "email" : "username"}
               />
               <svg className="field-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-10 6L2 7" /></svg>
@@ -164,7 +186,7 @@ export default function Login() {
             {error && <p className="login-error" role="alert">{error}</p>}
 
             <button className="cta login-submit" type="submit" disabled={busy}>
-              {signup ? "Create account" : "Sign in"} <Hand />
+              {busy ? "One moment…" : signup ? "Create account" : "Sign in"} <Hand />
             </button>
           </form>
 
@@ -190,7 +212,15 @@ export default function Login() {
             Continue as guest
           </button>
           </>}
-          {admin && note && <p className="login-note" role="status">{note}</p>}
+          {admin && <>
+          {note && <p className="login-note" role="status">{note}</p>}
+          <p className="login-switch">
+            {signup ? "Already an admin? " : "New admin? "}
+            <button type="button" className="text-link" onClick={() => switchMode(signup ? "signin" : "signup")}>
+              {signup ? "Sign in" : "Create an admin account"}
+            </button>
+          </p>
+          </>}
         </section>
       </div>
     </main>

@@ -1,11 +1,12 @@
 "use client";
 // Remove a video: every video in one list. Hide takes it off the learners' site (it can be shown again); Delete
-// takes it off the website for good. For an upload, Delete also deletes the file; for a signed lesson the website
-// forgets it, but its video files (made by the pipeline, not in git) stay on this computer.
+// takes it off the website for good. For an upload, Delete also deletes the file from the database; for a signed
+// lesson the website forgets it, but its video files (made by the pipeline, not in git) stay on each computer.
+// Everything here is saved in the shared database, so every admin and learner sees the change.
 import { useState } from "react";
 import Link from "next/link";
 import Icon from "../../../components/Icon";
-import { useAdmin, size, clock, when, setOnSite } from "../../../components/AdminContext";
+import { useAdmin, size, clock, when, setOnSite, deleteUpload, setLessonHidden, deleteLesson } from "../../../components/AdminContext";
 
 export default function Remove() {
   const { data, refresh } = useAdmin();
@@ -23,17 +24,11 @@ export default function Remove() {
     const { kind, item } = ask;
     setBusy(true); setError("");
     try {
-      if (kind !== "delete" && item.id) await setOnSite(item.id, kind === "show");      // an uploaded video
-      else {
-        const r = kind === "delete"
-          ? await fetch(item.id ? `/api/admin/uploads/${encodeURIComponent(item.id)}` : `/api/admin/lessons/${encodeURIComponent(item.folder)}`, { method: "DELETE" })
-          : await fetch("/api/admin/visibility", {
-              method: "POST",
-              headers: { "content-type": "application/json" },
-              body: JSON.stringify({ folder: item.folder, hidden: kind === "hide" }),
-            });
-        if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || "That did not work.");
-      }
+      if (item.id) {                                   // an uploaded video
+        if (kind === "delete") await deleteUpload(item);
+        else await setOnSite(item.id, kind === "show");
+      } else if (kind === "delete") await deleteLesson(item.folder);
+      else await setLessonHidden(item.folder, kind === "hide");
       await refresh();
       setNote(kind === "delete" ? `“${item.title}” was deleted.` : kind === "hide" ? `“${item.title}” is hidden from learners.` : `“${item.title}” is on the site again.`);
       setAsk(null);
@@ -106,8 +101,8 @@ export default function Remove() {
             <p>
               {ask.kind === "delete"
                 ? ask.item.id
-                  ? "It is taken off the website, and the video and its details are deleted from this computer. This can't be undone."
-                  : "It is taken off the website for learners and admins, for good. Its video files stay on this computer."
+                  ? "It is taken off the website for everyone, and the video and its details are deleted from the database. This can't be undone."
+                  : "It is taken off the website for every learner and admin, for good. Its video files stay on the computers."
                 : ask.kind === "hide"
                 ? "Learners won't see it in the playlist. Nothing is deleted, and you can show it again here."
                 : "Learners will see it in the playlist again."}

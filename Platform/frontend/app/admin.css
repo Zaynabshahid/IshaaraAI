@@ -412,3 +412,23 @@
 .count-line b { color: var(--title); }
 .row-side { display: grid; grid-template-columns: 120px 140px 110px; align-items: center; justify-items: start; gap: 8px; }
 @media (max-width: 640px) { .row-side { grid-template-columns: auto auto auto; margin-left: 60px; } }
+
+/* People: the role and one button */
+.people-side { grid-template-columns: 120px 150px; }
+.st .icon { width: 14px; height: 14px; }
+.people-side { grid-template-columns: 150px auto; }
+.people-side .pair { display: inline-flex; gap: 8px; }
+
+/* Speed: the silk stays still on the admin pages. Its moving, blurred folds made the browser redraw the whole page
+   (and the glass blur on top of it) many times a second. */
+.admin .sway { animation: none; }
+
+/* the parts of an uploaded video (Upload a video, Library) */
+.parts-edit { display: grid; gap: 8px; }
+.part-row { display: grid; grid-template-columns: 1fr 84px auto auto; gap: 8px; align-items: center; }
+.part-row input { width: 100%; padding: 10px 12px; border-radius: 12px; border: 1px solid rgba(140, 150, 210, .35); background: rgba(255, 255, 255, .7); font: inherit; color: inherit; }
+.part-row .part-time { text-align: center; font-variant-numeric: tabular-nums; }
+.parts-edit > .ghost.small { justify-self: start; }
+.parts-modal { max-height: 90vh; overflow: auto; text-align: left; }
+.parts-modal video { width: 100%; border-radius: 14px; margin: 12px 0; background: #000; }
+@media (max-width: 640px) { .part-row { grid-template-columns: 1fr 70px auto; } .part-row .round { display: none; } }

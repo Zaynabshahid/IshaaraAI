@@ -1,7 +1,7 @@
-// Who is signed in, kept in this browser only. There is no server and no account database yet: signing in just
-// remembers the name, the email and the role chosen (learner or admin; never the password), so that the pages can
-// greet the learner and open the admin pages for an admin.
-// Before the site is used by real learners this has to be replaced by real accounts on a server.
+// Who is signed in, as this browser remembers it: the name, the email and the role (never the password), so that the
+// pages can greet the learner at once. The accounts themselves are in the shared database (lib/db.js), which checks
+// the password and the role: the admin pages ask the database again, and only an admin can change anything there.
+// A guest has no account and is remembered here only.
 const KEY = "ishaara.user";
 
 export function getUser() {
@@ -17,5 +17,7 @@ export function signOut() {
   try { window.localStorage.removeItem(KEY); } catch { /* nothing to do */ }
 }
 
-export const isAdmin = (user) => Boolean(user && user.role === "admin");
+// admins and managers open the admin pages; only managers approve new admins (People)
+export const isAdmin = (user) => Boolean(user && (user.role === "admin" || user.role === "manager"));
+export const isManager = (user) => Boolean(user && user.role === "manager");
 export const homeFor = (user) => (isAdmin(user) ? "/admin" : "/home");

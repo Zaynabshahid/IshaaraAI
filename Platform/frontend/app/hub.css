@@ -400,3 +400,7 @@ a.hub-out { display: inline-flex; align-items: center; text-decoration: none; }
   .ti-title { font-size: 17px; }
   .pl-head { flex-direction: column; align-items: flex-start; }
 }
+
+/* Speed: the silk stays still behind the lessons (moving blurred folds under the glass are heavy, most of all while a
+   video plays). It still sways on the first page and the login. */
+.hub .sway { animation: none; }

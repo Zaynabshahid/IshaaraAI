@@ -25,7 +25,7 @@ Each video is made in two forms: the PSL lesson, and a collage that shows the or
 |---|---|
 | [Documentation](Documentation/README.md) | Project documents. Start here |
 | `Platform/frontend` | Website for students, in Next.js (React): a first page, a login, the grades, the subjects, a playlist for each subject and a watch page for every lesson, and admin pages to upload, hide and see the lessons ([how to open it](Platform/frontend/README.md)) |
-| `Platform/backend` | Server and database (not built yet) |
+| `Platform/backend` | The shared database (Supabase): accounts, uploaded videos (files in Cloudflare R2), and which lessons are hidden or deleted |
 | `Platform/pipeline` | Scripts used for every lesson video |
 | `Platform/library` | Signs, motion data, avatars and models shared by all videos |
 | `Platform/videos` | One folder for each lesson video |

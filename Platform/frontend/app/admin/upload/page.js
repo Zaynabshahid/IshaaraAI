@@ -5,7 +5,8 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Icon from "../../../components/Icon";
 import Hand from "../../../components/Hand";
-import { useAdmin, size, clock, when, setOnSite } from "../../../components/AdminContext";
+import PartsEditor, { cleanParts } from "../../../components/PartsEditor";
+import { useAdmin, size, clock, when, setOnSite, uploadVideo } from "../../../components/AdminContext";
 
 const TYPES = [".mp4", ".mov", ".m4v", ".webm", ".mkv"];
 const MAX = 4 * 1024 ** 3;
@@ -17,6 +18,8 @@ export default function Upload() {
   const { user, refresh } = useAdmin();
   const [file, setFile] = useState(null);
   const [preview, setPreview] = useState("");
+  const [partRows, setPartRows] = useState([]);       // the parts of the video: { name, time }
+  const player = useRef(null);
   const [seconds, setSeconds] = useState(null);
   const [form, setForm] = useState(empty);
   const [drag, setDrag] = useState(false);
@@ -26,7 +29,7 @@ export default function Upload() {
   const [result, setResult] = useState(null);
   const [publishing, setPublishing] = useState(false);
   const input = useRef(null);
-  const xhr = useRef(null);
+  const xhr = useRef(null);                       // the upload under way ({ abort })
 
   useEffect(() => () => { if (preview) URL.revokeObjectURL(preview); }, [preview]);
 
@@ -49,28 +52,26 @@ export default function Upload() {
     if (!form.title.trim()) return setError("Please give the lesson a title.");
     if (form.source_url && !/^https?:\/\//i.test(form.source_url.trim())) return setError("The link to the original video should start with https://");
     if (!form.permission) return setError("Please confirm that the team may use this video.");
+    const { parts, error: partsError } = cleanParts(partRows, seconds);
+    if (partsError) return setError(partsError);
     setError("");
     setStage("uploading");
     const started = Date.now();
-    const req = new XMLHttpRequest();
-    xhr.current = req;
-    req.open("POST", "/api/admin/upload");
-    req.setRequestHeader("x-file-name", encodeURIComponent(file.name));
-    req.setRequestHeader("x-meta", encodeURIComponent(JSON.stringify({ ...form, seconds, uploaded_by: user.name })));
-    req.upload.onprogress = (ev) => {
-      if (!ev.lengthComputable) return;
-      const secs = (Date.now() - started) / 1000;
-      setProgress({ sent: ev.loaded, total: ev.total, rate: secs > 0.3 ? ev.loaded / secs : 0 });
-    };
-    req.onload = () => {
-      let body = {};
-      try { body = JSON.parse(req.responseText); } catch { /* not JSON */ }
-      if (req.status === 201) { setResult(body); setStage("done"); refresh(); }
-      else { setError(body.error || "The upload did not work."); setStage("error"); }
-    };
-    req.onerror = () => { setError("The connection was lost during the upload."); setStage("error"); };
-    req.onabort = () => { setStage("pick"); setProgress({ sent: 0, total: 0, rate: 0 }); };
-    req.send(file);
+    let shown = 0;                                     // the progress is drawn at most 4 times a second
+    const job = uploadVideo(file, { ...form, seconds, parts, uploaded_by: user.name }, (sent, total) => {
+      const now = Date.now();
+      if (sent < total && now - shown < 250) return;
+      shown = now;
+      const secs = (now - started) / 1000;
+      setProgress({ sent, total, rate: secs > 0.3 ? sent / secs : 0 });
+    });
+    xhr.current = job;
+    job.promise
+      .then((saved) => { setResult(saved); setStage("done"); refresh(); })
+      .catch((err) => {
+        if (err.cancelled) { setStage("pick"); setProgress({ sent: 0, total: 0, rate: 0 }); return; }
+        setError(err.message); setStage("error");
+      });
   }
 
   async function putOnSite(on) {
@@ -81,7 +82,7 @@ export default function Upload() {
   }
 
   function again() {
-    setFile(null); setPreview(""); setSeconds(null); setForm(empty); setResult(null);
+    setFile(null); setPreview(""); setSeconds(null); setForm(empty); setResult(null); setPartRows([]);
     setProgress({ sent: 0, total: 0, rate: 0 }); setError(""); setStage("pick");
   }
 
@@ -104,6 +105,7 @@ export default function Upload() {
               {result.chapter && <div><dt>Chapter</dt><dd>{result.chapter}</dd></div>}
               <div><dt>File</dt><dd>{result.original_name} · {size(result.size)}{result.seconds ? ` · ${clock(result.seconds)}` : ""}</dd></div>
               <div><dt>Uploaded</dt><dd>{when(result.uploaded_at)} by {result.uploaded_by || "you"}</dd></div>
+              <div><dt>Parts</dt><dd>{result.parts?.length ? result.parts.map((p) => `${p.name} (${clock(p.start)})`).join(" · ") : "None (add them in the library)"}</dd></div>
               <div><dt>Status</dt><dd>{result.on_site
                 ? <span className="st live"><Icon name="eye" />On the site</span>
                 : <span className="st hidden"><Icon name="eyeOff" />Uploaded, not on the site yet</span>}</dd></div>
@@ -139,7 +141,7 @@ export default function Upload() {
     <section>
       <Link href="/admin" className="crumb"><Icon name="back" /> Dashboard</Link>
       <h1 className="page-title">Upload a video</h1>
-      <p className="page-sub">Add a lesson video. It is saved and shows in the library.</p>
+      <p className="page-sub">Add a lesson video. It is saved in the shared database: every admin and learner sees it.</p>
 
       <form className="upload-grid" onSubmit={send} noValidate>
         <div className="glass-card">
@@ -161,7 +163,7 @@ export default function Upload() {
             </div>
           ) : (
             <div className="chosen">
-              <video src={preview} controls playsInline preload="metadata" onLoadedMetadata={(e) => setSeconds(e.currentTarget.duration)} />
+              <video ref={player} src={preview} controls playsInline preload="metadata" onLoadedMetadata={(e) => setSeconds(e.currentTarget.duration)} />
               <div className="chosen-info">
                 <span className="thumbi"><Icon name="film" /></span>
                 <div>
@@ -203,6 +205,11 @@ export default function Upload() {
             <span>Notes <em>(optional)</em></span>
             <textarea value={form.notes} onChange={set("notes")} rows={3} placeholder="Anything to remember about this video" disabled={uploading} />
           </label>
+          <div className="field labelled">
+            <span>Parts <em>(optional: shown as &ldquo;Go to a part&rdquo; for learners)</em></span>
+            <PartsEditor rows={partRows} onChange={setPartRows} disabled={uploading}
+                         getTime={file ? () => player.current?.currentTime || 0 : null} />
+          </div>
           <label className="check">
             <input type="checkbox" checked={form.permission} onChange={set("permission")} disabled={uploading} />
             <span>The team may use this video: it is ours, or its owner has given permission.</span>
