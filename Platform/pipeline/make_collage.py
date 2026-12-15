@@ -403,6 +403,7 @@ def make_plan(lesson_mp4, segments, starts, total, source_frames, story, span, s
         need = max(out + (b - a) for a, b, out in pieces) + 3
         add(max(length, need), ("play", mp4, first, length), ("pieces", pieces))
         plan[-1]["late"] = late
+        plan[-1]["segment"] = seg["id"]
         at = max(at, span(seg)[1])
 
     def unsigned(until):
@@ -436,6 +437,7 @@ def make_plan(lesson_mp4, segments, starts, total, source_frames, story, span, s
             unsigned(span(clip)[0] if clip else source_frames)
         if seg.get("card"):
             add(length, ("play", lesson_mp4, starts[n], length), ("hold", min(at or 3 * FPS, source_frames - 1)))  # at the start: the logo
+            plan[-1]["segment"] = seg["id"]
         else:
             sentence(seg, lesson_mp4, starts[n], length)
     unsigned(source_frames)                            # anything left of the YouTube video
@@ -586,6 +588,9 @@ def main() -> int:
     ap.add_argument("--narration", type=Path, help="default: script/Narration.json, if it is there")
     ap.add_argument("--story", type=Path, help="a folder with Story.mp4, Story_timing.json and story_script/: "
                                                "AJ also signs these sentences of the YouTube video")
+    ap.add_argument("--timing-only", action="store_true",
+                    help="only write <collage>_timing.json (when each segment starts in the collage), for a collage "
+                         "already made with the same files")
     ap.add_argument("--ffmpeg", default=shutil.which("ffmpeg") or "ffmpeg")
     args = ap.parse_args()
 
@@ -681,6 +686,17 @@ def main() -> int:
     frames = sum(p["frames"] for p in plan)
     print(f"{len(plan)} parts, {frames / FPS / 60:.1f} minutes", flush=True)
     out = args.out or video.output / f"{name}_Collage.mp4"
+    if not args.minutes:                               # when each segment starts in the collage (for the website)
+        timing, at = [], 0
+        for part in plan:
+            if part.get("segment") and part["right"][1] == lesson_mp4:
+                timing.append({"segment": part["segment"], "start_seconds": round(at / FPS, 2)})
+            at += part["frames"]
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.with_name(out.stem + "_timing.json").write_text(json.dumps(timing, indent=1), encoding="utf-8")
+        if args.timing_only:
+            print(f"wrote {out.stem}_timing.json")
+            return 0
     work = Path(tempfile.mkdtemp(prefix="collage_"))
     TEXTS = work
     try:
