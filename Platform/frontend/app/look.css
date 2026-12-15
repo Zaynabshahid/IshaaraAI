@@ -1,0 +1,73 @@
+/* The same look on every part of the site: the admin pages, the first page and the login get the navigation bar's
+   colours, the gradient edges, the light that follows the pointer, the ripples and the light and dark switch of the
+   learners' pages. Loaded after edges.css and before theme.css (the dark colours). */
+
+/* ---------- the colours the bar and the effects use ---------- */
+:is(.admin, .cover, .login) {
+  --link: #6064c4;
+  --title: #3d4163;
+  --glass-line: rgba(255, 255, 255, .95);
+  --soft-shadow: 0 14px 34px rgba(45, 50, 75, .12), inset 0 1px 0 rgba(255, 255, 255, .9);
+  --surface: rgba(255, 255, 255, .55);
+  --surface-strong: rgba(255, 255, 255, .85);
+  --glass-solid: linear-gradient(160deg, rgba(255, 255, 255, .92), rgba(244, 245, 252, .86));
+  --spot-color: rgba(255, 255, 255, .42);
+}
+
+/* ---------- the admin pages: the site's bar in place of their own ---------- */
+.nav.is-admin { width: min(1180px, calc(100% - 28px)); }
+.nav-chip {
+  flex: none; margin-left: -8px; padding: 4px 10px; border-radius: 999px;
+  font-size: 11.5px; font-weight: 750; letter-spacing: .07em; text-transform: uppercase;
+  color: var(--link); background: rgba(133, 139, 227, .14); border: 1px solid rgba(133, 139, 227, .3);
+}
+button.nu-item, button.nm-link { width: 100%; border: 0; background: none; font: inherit; font-weight: 600; cursor: pointer; text-align: left; }
+button.nu-item { font-size: 14px; }
+.admin .hub-lights { z-index: 1; }
+.admin-main { z-index: 2; }
+@media (max-width: 1180px) { .nav.is-admin .nav-link { padding: 0 11px; } }
+
+/* the gradient edge around the admin's cards, panels and questions (the corner glow of a dashboard card moves into
+   its background, so that the edge can use ::before as on every other page) */
+:is(.acard, .lib-card, .admin .glass-card, .admin .panel, .modal)::before {
+  content: ""; position: absolute; inset: 0; z-index: 5; width: auto; height: auto; border-radius: inherit;
+  padding: var(--edge-w, 1.5px); background: var(--edge-fill, var(--edge));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+}
+.admin .glass-card, .admin .panel, .lib-card, .modal { position: relative; }
+.acard { background: radial-gradient(240px circle at calc(100% - 40px) 10px, var(--tone-glow), transparent 70%), var(--glass); }
+.acard:hover, .lib-card:hover { --edge-fill: var(--edge-strong); }
+.acard { --edge-w: 2px; }
+.lib-card { --edge-fill: var(--edge-soft); }
+.modal { --edge-w: 2px; }
+
+/* the soft line around the admin's buttons, chips, fields and rows */
+:is(.ghost, .chip, .seg, .chips, .search, .thumbi, .publish, .field select, .field textarea, .part-row input, .notice) { border-color: var(--line-soft); }
+
+/* the light that follows the pointer over the admin's cards */
+:is(.acard, .lib-card, .admin .glass-card)::after {
+  content: ""; position: absolute; inset: 0; z-index: 4; border-radius: inherit; pointer-events: none;
+  background: radial-gradient(380px circle at var(--mx, 50%) var(--my, 50%), var(--spot-color), transparent 46%);
+  opacity: 0; transition: opacity .35s ease;
+}
+:is(.acard, .lib-card, .admin .glass-card):hover::after { opacity: 1; }
+
+/* the ripple, on the admin's buttons and the login's choices too */
+:is(.ghost, .solid, .seg button, .chips button, .role button, .login-social button) { position: relative; overflow: hidden; }
+
+/* ---------- the first page and the login: the light and dark switch in the corner ---------- */
+.corner-theme {
+  position: fixed; top: 18px; right: 18px; z-index: 30;
+  width: 46px; height: 46px;
+  -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+  box-shadow: var(--soft-shadow);
+  animation: drop-in .6s .3s cubic-bezier(.2, .8, .25, 1) both;
+}
+.cover .hub-lights, .login .hub-lights { z-index: 0; }
+.login-wrap { z-index: 1; }
+.cover .glass { z-index: 1; }
+.cover.lifted .corner-theme { opacity: 0; transition: opacity .3s; }

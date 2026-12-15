@@ -219,7 +219,7 @@
 }
 .wl-item:focus-visible { outline: 3px solid var(--violet); outline-offset: 2px; }
 .wl-art { position: relative; display: block; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; border: 1px solid #fff; }
-.wl-art { background: radial-gradient(120% 90% at 30% 10%, #f4f2fd 0%, #e1e4fa 45%, #d6d6f4 100%); }
+.wl-art { background: var(--art-bg); }
 .wl-len {
   position: absolute; right: 6px; bottom: 6px; padding: 1px 7px; border-radius: 999px; font-size: 11px; font-weight: 700;
   color: var(--title); background: rgba(255, 255, 255, .85); font-variant-numeric: tabular-nums;

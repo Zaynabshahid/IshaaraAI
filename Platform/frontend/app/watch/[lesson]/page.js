@@ -320,14 +320,13 @@ function Watch({ folder, lessons }) {
             )}
           </div>
 
-          <div className="watch-info">
+          <div className="watch-info spot">
             <div className="wi-head">
               <div className="wi-titles">
                 <p className="hub-eyebrow">Lesson {String(index + 1).padStart(2, "0")}{subject ? ` in Grade ${place.grade} ${subject.name}` : ""}</p>
                 <h1>{lesson.title}</h1>
               </div>
             </div>
-            {!lesson.uploaded && <p className="wi-note">{version === "collage" ? "AJ signs the lesson in Pakistan Sign Language beside the original video, with English and Urdu captions." : "AJ signs the lesson in Pakistan Sign Language, with English and Urdu captions."}</p>}
 
             {parts.length > 0 && !failed && (
               <div className="wi-parts">

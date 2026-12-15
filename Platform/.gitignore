@@ -25,3 +25,6 @@ videos/*/output/collage/
 
 # videos uploaded on the admin pages (they may be someone else's videos)
 uploads/
+
+# messages sent from the Contact us page hold names and emails
+frontend/data/messages.json

@@ -11,6 +11,7 @@ import { useRouter } from "next/navigation";
 import Silk from "../../components/Silk";
 import Logo from "../../components/Logo";
 import Hand from "../../components/Hand";
+import { ThemeToggle } from "../../components/Navbar";
 import { getUser, signIn, homeFor } from "../../lib/session";
 import { dbReady, NOT_READY, signInWithEmail, signUpWithEmail } from "../../lib/db";
 
@@ -115,6 +116,8 @@ export default function Login() {
   return (
     <main className="login">
       <Silk />
+      <div className="hub-lights" aria-hidden="true"><i /><i /><i /><i /><i /><i /></div>
+      <ThemeToggle className="corner-theme" />
       <div className="login-wrap">
         <div className="login-art" aria-hidden="true">
           <div className="window">
@@ -123,7 +126,7 @@ export default function Login() {
           </div>
         </div>
 
-        <section className="login-card" aria-labelledby="login-title">
+        <section className="login-card spot" aria-labelledby="login-title">
           <Link href="/" className="login-logo" title="Back to the first page"><Logo id="login" /></Link>
           <div className="role" role="radiogroup" aria-label="Sign in as">
             {[["learner", "Learner"], ["admin", "Admin"]].map(([k, label]) => (

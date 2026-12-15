@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import Silk from "../components/Silk";
 import Logo from "../components/Logo";
 import Hand from "../components/Hand";
+import { ThemeToggle } from "../components/Navbar";
 import { getUser, homeFor } from "../lib/session";
 
 export default function Landing() {
@@ -47,7 +48,9 @@ export default function Landing() {
       }}
     >
       <Silk />
-      <div className="glass">
+      <div className="hub-lights" aria-hidden="true"><i /><i /><i /><i /><i /><i /></div>
+      <ThemeToggle className="corner-theme" />
+      <div className="glass spot">
         <div className="hero">
           <h1 className="logo"><Logo id="landing" /></h1>
           <p className="motto">Learning that speaks with your hands</p>
