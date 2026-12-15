@@ -1,6 +1,6 @@
 "use client";
 // The first page. Begin Learning, a click anywhere, a key (Enter, Space, arrow down), scrolling down or a swipe up
-// slides it up like a window and opens the login (or the lessons, for a learner already signed in).
+// slides it up like a window and opens the login (or the home page, for a learner already signed in).
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import Silk from "../components/Silk";
@@ -16,7 +16,7 @@ export default function Landing() {
 
   useEffect(() => {
     router.prefetch("/login");
-    router.prefetch("/lessons");
+    router.prefetch("/home");
     cover.current?.focus({ preventScroll: true });
   }, [router]);
 

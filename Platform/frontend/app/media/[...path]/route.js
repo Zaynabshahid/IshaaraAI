@@ -37,7 +37,28 @@ export async function GET(request, { params }) {
     return new Response("Not found", { status: 404 });
   }
   let size;
-  try { size = fs.statSync(file).size; } catch { return new Response("Not found", { status: 404 }); }
+  let found = file;
+  if (!fs.existsSync(found)) found = inVideoFolders(path.basename(file)) || found;
+  try { size = fs.statSync(found).size; } catch { return new Response("Not found", { status: 404 }); }
+  return serve(request, found, size);
+}
+
+// A video that is not where the playlist says (computers keep some videos in different folders) is also looked for,
+// by its name, in the output and collage_prototype folders of every lesson video.
+function inVideoFolders(name) {
+  const videos = path.join(PROJECT, "Platform", "videos");
+  let folders = [];
+  try { folders = fs.readdirSync(videos, { withFileTypes: true }).filter((d) => d.isDirectory()); } catch { return null; }
+  for (const d of folders) {
+    for (const place of ["output", "collage_prototype"]) {
+      const candidate = path.join(videos, d.name, place, name);
+      if (fs.existsSync(candidate)) return candidate;
+    }
+  }
+  return null;
+}
+
+function serve(request, file, size) {
 
   const headers = { "Content-Type": "video/mp4", "Accept-Ranges": "bytes", "Cache-Control": "no-store" };
   const range = request.headers.get("range");

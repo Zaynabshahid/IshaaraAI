@@ -3,7 +3,7 @@
 // Sign in, other ways to sign in, a new account, and continuing as a guest.
 //
 // Note: there are no real accounts yet (see lib/session.js). Signing in checks the fields, remembers the name and
-// email in this browser only (never the password) and opens the lessons.
+// email in this browser only (never the password) and opens the home page (or the admin pages, for an admin).
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -62,7 +62,7 @@ export default function Login() {
     const who = getUser();
     if (who) { router.replace(homeFor(who)); return; }
     if (new URLSearchParams(window.location.search).get("as") === "admin") setRole("admin");
-    router.prefetch("/lessons");
+    router.prefetch("/home");
   }, [router]);
 
   function enter(user) {

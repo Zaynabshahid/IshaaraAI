@@ -24,7 +24,7 @@ Each video is made in two forms: the PSL lesson, and a collage that shows the or
 | Folder | What is inside |
 |---|---|
 | [Documentation](Documentation/README.md) | Project documents. Start here |
-| `Platform/frontend` | Website for students, in Next.js (React): a first page, a login, a playlist of all lessons, each as the PSL lesson or with the YouTube video, and admin pages to upload, hide and see the lessons ([how to open it](Platform/frontend/README.md)) |
+| `Platform/frontend` | Website for students, in Next.js (React): a first page, a login, the grades, the subjects, a playlist for each subject and a watch page for every lesson, and admin pages to upload, hide and see the lessons ([how to open it](Platform/frontend/README.md)) |
 | `Platform/backend` | Server and database (not built yet) |
 | `Platform/pipeline` | Scripts used for every lesson video |
 | `Platform/library` | Signs, motion data, avatars and models shared by all videos |
@@ -52,6 +52,9 @@ Each video is made in two forms: the PSL lesson, and a collage that shows the or
 | Prototype: MediaPipe pipeline | Worked individually on the prototype up to the MediaPipe pipeline: the lesson script, the sign clips and reading body, hand and face movement from them |
 | Video 1: avatar | Set up the AJ avatar, read motion from the sign videos and animated AJ in Blender, starting with a five sign test |
 | Video 1: lesson video | Prepared the English and Urdu captions and the screen layout, built the complete lesson video and checked it |
+| Website: grades, subjects and playlist | Designed and built the pages a learner sees after the login: the home page with the grades as a sliding deck of glass cards, the grade page with Science and Maths, and the playlist of each subject with the lesson to watch next, the progress and every lesson of the subject |
+| Website: watch page | Built the watch page: one video for every lesson in a large player with its own controls and full screen, the parts of the lesson to jump to, the link to the original YouTube video, and the playlist at the side. Made the site find each lesson video in the video folders |
+| Website: look and clean up | Added light gradient borders to every page, removed the extra lines from the website (sentence counts, draft notes, the sentence list and the long footer), and connected the new pages to the lessons an admin hides, deletes or uploads |
 
 ### Laiba Riaz
 

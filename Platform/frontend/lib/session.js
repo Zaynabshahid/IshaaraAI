@@ -18,4 +18,4 @@ export function signOut() {
 }
 
 export const isAdmin = (user) => Boolean(user && user.role === "admin");
-export const homeFor = (user) => (isAdmin(user) ? "/admin" : "/lessons");
+export const homeFor = (user) => (isAdmin(user) ? "/admin" : "/home");

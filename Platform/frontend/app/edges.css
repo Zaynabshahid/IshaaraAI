@@ -1,0 +1,51 @@
+/* Borders for every page: a light gradient edge (periwinkle, white, lavender) around the large glass parts, and a soft
+   lavender line around the smaller ones. Loaded last, so these win over each page's own white borders. */
+:root {
+  --edge: linear-gradient(140deg, rgba(133, 139, 227, .72), rgba(255, 255, 255, .85) 38%, rgba(255, 255, 255, .55) 62%, rgba(181, 154, 222, .72));
+  --edge-soft: linear-gradient(140deg, rgba(133, 139, 227, .5), rgba(255, 255, 255, .8) 45%, rgba(181, 154, 222, .5));
+  --edge-strong: linear-gradient(135deg, #858be3, #c3b0ea 55%, #b59ade);
+  --line-soft: rgba(150, 155, 228, .42);
+}
+
+/* the gradient edge: drawn inside each part, so the layout does not move */
+:is(.cover .glass, .window, .login-card, .hub-top, .grade-card, .subject-card, .feature, .track-item, .hub-empty,
+    .watch-info, .watch-list, .player, .sc-window, .feature-art)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  border-radius: inherit;
+  padding: var(--edge-w, 1.5px);
+  background: var(--edge-fill, var(--edge));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+}
+.feature, .hub-empty { position: relative; }
+
+/* each part's own colours */
+.cover .glass, .login-card { --edge-w: 2px; }
+.window { --edge-w: 2px; --edge-fill: linear-gradient(180deg, rgba(150, 155, 228, .75), rgba(255, 255, 255, .9) 55%, rgba(181, 154, 222, .55)); }
+.hub-top { --edge-fill: var(--edge-soft); }
+.grade-card {
+  --edge-w: 2px;
+  --edge-fill: linear-gradient(160deg, color-mix(in srgb, var(--t1) 95%, white), rgba(255, 255, 255, .85) 45%, color-mix(in srgb, var(--t2) 55%, transparent));
+}
+.grade-card.is-active { --edge-fill: linear-gradient(160deg, var(--t1), rgba(255, 255, 255, .9) 45%, color-mix(in srgb, var(--t2) 75%, transparent)); }
+.subject-card, .feature, .watch-list { --edge-w: 2px; }
+.track-item { --edge-fill: var(--edge-soft); }
+.track-item.is-next, .track-item:hover { --edge-fill: var(--edge-strong); }
+.sc-window, .feature-art { --edge-fill: linear-gradient(180deg, rgba(150, 155, 228, .6), rgba(255, 255, 255, .7) 60%, rgba(181, 154, 222, .5)); }
+.player { --edge-w: 2px; --edge-fill: var(--edge-strong); }
+.player.is-full::before, .player:fullscreen::before { display: none; }
+
+/* the soft line around buttons, fields, chips and small panels */
+:is(.field input, .login-social button, .hub-pill, .hub-out, .deck-arrow, .pl-stat, .lesson-chips li, .sc-count, .gc-soon,
+    .versions-switch, .wi-chips button, .wl-back, .wl-art, .ti-art, .pm-title) {
+  border-color: var(--line-soft);
+}
+.wl-item.is-now { border-color: rgba(133, 139, 227, .6); }
+.wi-chips button.on { border-color: rgba(255, 255, 255, .7); }
+.field input:focus { border-color: #a3a7ef; }
