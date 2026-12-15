@@ -12,6 +12,7 @@ The website where students, teachers and parents watch the lessons. The first pa
 |---|---|
 | index.html | The page: the first page (cover) and the lessons under it |
 | home.css, cover.js | The first page and its sliding up |
+| (hand on the button) | The hand on the Begin Journey button is the "hand" icon of Lucide (lucide.dev), ISC licence: free to use, keep the credit |
 | assets/people.png | The signing people of the title slide. A stock illustration: check its licence before the site is published |
 | style.css, app.js | The lessons: player, versions, sentences and playlist |
 | build_site.py | Writes lessons.js from the video folders |

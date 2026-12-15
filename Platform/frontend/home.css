@@ -81,7 +81,7 @@ body.no-motion .cover { transition: none; }
 .wordmark .d2 { animation-delay: .25s; }
 .wordmark .head { transform-box: fill-box; transform-origin: 50% 100%; animation: nod 3.4s ease-in-out infinite; }
 .motto {
-  margin: 2.4vh 0 0;
+  margin: 1.6vh 0 0;
   font-weight: 500;
   font-size: clamp(18px, 1.6vw, 26px);
   letter-spacing: -.01em;
@@ -89,7 +89,7 @@ body.no-motion .cover { transition: none; }
   animation: rise 1s .3s cubic-bezier(.2, .7, .2, 1) both;
 }
 .cta {
-  margin-top: 4vh;
+  margin-top: 2.6vh;
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -105,17 +105,21 @@ body.no-motion .cover { transition: none; }
   animation: rise 1s .45s cubic-bezier(.2, .7, .2, 1) both;
   transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
 }
-.cta-arrow {
+.cta-hand {                                          /* a small hand that waves hello */
   display: grid;
   place-items: center;
   width: 38px; height: 38px;
   border-radius: 50%;
   background: rgba(255, 255, 255, .95);
   box-shadow: 0 2px 6px rgba(90, 95, 180, .25);
-  transition: transform .3s ease;
 }
-.cta-arrow svg { width: 18px; height: 18px; fill: none; stroke: #6a6fc9; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
-.cta:hover .cta-arrow { transform: rotate(-90deg); }      /* points up: the page slides up */
+.cta-hand svg {
+  width: 20px; height: 20px;
+  fill: none; stroke: #6a6fc9; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+  transform-origin: 60% 90%;
+  animation: wave 4s 2s ease-in-out infinite;
+}
+.cta:hover .cta-hand svg, .cta:focus-visible .cta-hand svg { animation: wave-now .9s ease-in-out infinite; }
 .cta.primary {                                        /* a periwinkle glass pill, the colours of the name */
   position: relative;
   overflow: hidden;
@@ -144,6 +148,7 @@ body.no-motion .cover { transition: none; }
   position: relative;
   z-index: 2;
   margin: auto 0 6vh;
+  padding-top: 4vh;                                   /* always a gap under the button */
   display: flex;
   justify-content: center;
   width: 100%;
@@ -152,7 +157,7 @@ body.no-motion .cover { transition: none; }
 .window {
   position: relative;
   width: min(66%, calc(44vh * 2556 / 716));
-  padding: 13% 5% 0;
+  padding: min(13%, 10vh) 5% 0;
   border-radius: 999px 999px 28px 28px / 70% 70% 28px 28px;
   overflow: hidden;
   background: linear-gradient(180deg, rgba(214, 218, 245, .75) 0%, rgba(236, 238, 250, .85) 60%, rgba(255, 255, 255, .95) 100%);
@@ -178,6 +183,11 @@ body.no-motion .cover { transition: none; }
 @keyframes draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @keyframes hop { 0%, 100% { translate: 0 0; } 50% { translate: 0 -5px; } }
 @keyframes nod { 0%, 100% { rotate: 0deg; } 30% { rotate: -9deg; } 60% { rotate: 7deg; } }
+@keyframes wave {                                     /* a wave now and then */
+  0%, 70%, 100% { rotate: 0deg; }
+  76% { rotate: 16deg; } 82% { rotate: -10deg; } 88% { rotate: 14deg; } 94% { rotate: -6deg; }
+}
+@keyframes wave-now { 0%, 100% { rotate: -10deg; } 50% { rotate: 16deg; } }
 @keyframes appear { from { opacity: 0; scale: .97; } to { opacity: 1; scale: 1; } }
 @keyframes float { to { translate: 0 -6px; } }
 @keyframes turn { to { rotate: 360deg; } }
