@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import Silk from "../components/Silk";
 import Logo from "../components/Logo";
 import Hand from "../components/Hand";
-import { getUser } from "../lib/session";
+import { getUser, homeFor } from "../lib/session";
 
 export default function Landing() {
   const router = useRouter();
@@ -23,7 +23,8 @@ export default function Landing() {
   function go() {
     if (lifted) return;
     setLifted(true);
-    const next = getUser() ? "/lessons" : "/login";
+    const who = getUser();
+    const next = who ? homeFor(who) : "/login";
     const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     setTimeout(() => router.push(next), still ? 0 : 650);
   }

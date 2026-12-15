@@ -139,3 +139,9 @@
   .about h1 { font-size: 23px; }
   .hello { display: none; }
 }
+.to-admin { display: inline-flex; align-items: center; text-decoration: none; color: var(--accent) !important; }
+
+/* the lesson being watched was taken off the site by an admin */
+.gone-note { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px;
+  padding: 10px 14px; border-radius: 12px; background: #fdeef2; border: 1px solid #f3c6d3; color: #7a3550; font-size: 14px; }
+.gone-note button { border: 0; background: none; font-size: 20px; line-height: 1; color: inherit; cursor: pointer; }

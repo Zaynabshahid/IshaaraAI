@@ -3,6 +3,7 @@ import "./globals.css";
 import "./landing.css";
 import "./login.css";
 import "./lessons.css";
+import "./admin.css";
 
 const inter = Inter({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-inter" });
 

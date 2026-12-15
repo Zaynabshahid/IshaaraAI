@@ -5,8 +5,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import Logo from "../../components/Logo";
-import { getUser, signOut } from "../../lib/session";
-import LESSONS from "../../data/lessons.json";
+import { getUser, signOut, isAdmin } from "../../lib/session";
 
 const store = {
   get(key, fallback) { try { return JSON.parse(localStorage.getItem("ishaara." + key)) ?? fallback; } catch { return fallback; } },
@@ -20,6 +19,10 @@ function clock(s) {
   return h ? `${h}:${String(m).padStart(2, "0")}:${sec}` : `${m}:${sec}`;
 }
 const available = (lesson, v) => Boolean(lesson && lesson.versions[v]);
+// an uploaded video put on the site has one version, "video", and no sentences
+const firstVersion = (lesson) => ["psl", "collage", "video"].find((k) => available(lesson, k)) || "psl";
+// learners and admins see the same list: what is on the site (an admin previews hidden videos in the Library)
+const fetchLessons = () => fetch("/api/lessons", { cache: "no-store" }).then((r) => (r.ok ? r.json() : Promise.reject(new Error())));
 const VERSIONS = [
   { key: "psl", name: "PSL lesson", note: "AJ signs, with the lesson's pictures" },
   { key: "collage", name: "With the YouTube video", note: "The original video and its sound, beside AJ" },
@@ -35,6 +38,11 @@ export default function Lessons() {
   const [watched, setWatched] = useState({});
   const [autoplay, setAutoplay] = useState(true);
   const [ready, setReady] = useState(false);
+  const [LESSONS, setLessons] = useState([]);      // from /api/lessons: without the lessons an admin has hidden
+  const [loadError, setLoadError] = useState("");
+  const [goneNote, setGoneNote] = useState("");    // shown when the lesson being watched was taken off the site
+  const list = useRef([]);
+  const currentRef = useRef(0);
   const player = useRef(null);
   const pending = useRef({ play: false, seek: 0 });
   const lastSaved = useRef(0);
@@ -42,6 +50,7 @@ export default function Lessons() {
   const rowRefs = useRef({});
 
   const lesson = LESSONS[current];
+  currentRef.current = current;
   const chosen = lesson ? lesson.versions[version] : null;
 
   // rows that can be played, in time order
@@ -58,9 +67,9 @@ export default function Lessons() {
   }, [rows, time]);
 
   const load = useCallback((i, v, play, segment) => {
-    const next = LESSONS[i];
+    const next = list.current[i];
     if (!next) return;
-    if (!available(next, v)) v = available(next, "psl") ? "psl" : "collage";
+    if (!available(next, v)) v = firstVersion(next);
     const target = next.versions[v];
     pending.current = {
       play,
@@ -70,6 +79,7 @@ export default function Lessons() {
     store.set("lesson", next.folder);
     window.history.replaceState(null, "", `#${next.folder}/${v}`);
     setCurrent(i);
+    currentRef.current = i;
     setVersion(v);
     setTime(pending.current.seek || 0);
   }, []);
@@ -81,13 +91,51 @@ export default function Lessons() {
     setUser(who);
     setWatched(store.get("watched", {}));
     setAutoplay(store.get("autoplay", true));
-    if (LESSONS.length) {
-      const [folder, v] = decodeURIComponent(window.location.hash.slice(1)).split("/");
-      const wanted = folder || store.get("lesson", LESSONS[0].folder);
-      load(Math.max(0, LESSONS.findIndex((l) => l.folder === wanted)), v || store.get("version", "psl"), false);
-    }
-    setReady(true);
+    let gone = false;
+    fetchLessons()
+      .catch(() => { setLoadError("The lessons could not be loaded. Please try again."); return []; })
+      .then((all) => {
+        if (gone) return;
+        list.current = all;
+        setLessons(all);
+        if (all.length) {
+          const [folder, v] = decodeURIComponent(window.location.hash.slice(1)).split("/");
+          const wanted = folder || store.get("lesson", all[0].folder);
+          load(Math.max(0, all.findIndex((l) => l.folder === wanted)), v || store.get("version", "psl"), false);
+        }
+        setReady(true);
+      });
+    return () => { gone = true; };
   }, [router, load]);
+
+  // what an admin adds, hides or deletes reaches an open page too: the list is asked for again every few
+  // seconds and whenever the page comes back into view
+  useEffect(() => {
+    if (!ready) return;
+    let gone = false;
+    const check = () => {
+      if (document.hidden) return;
+      fetchLessons().then((all) => {
+        if (gone) return;
+        const before = list.current;
+        const same = before.length === all.length && before.every((l, i) => l.folder === all[i].folder && l.number === all[i].number && l.title === all[i].title);
+        if (same) return;
+        const playingNow = before[currentRef.current];
+        list.current = all;
+        setLessons(all);
+        setLoadError("");
+        if (!all.length) return;
+        const still = playingNow ? all.findIndex((l) => l.folder === playingNow.folder) : -1;
+        if (still >= 0) { setCurrent(still); return; }                // the lesson being watched is still there
+        setGoneNote(playingNow ? `“${playingNow.title}” has been taken off the site.` : "");
+        load(Math.min(currentRef.current, all.length - 1), store.get("version", "psl"), false, null);
+      }).catch(() => { /* keep the list we have; try again next time */ });
+    };
+    const timer = setInterval(check, 8000);
+    window.addEventListener("focus", check);
+    document.addEventListener("visibilitychange", check);
+    return () => { gone = true; clearInterval(timer); window.removeEventListener("focus", check); document.removeEventListener("visibilitychange", check); };
+  }, [ready, load]);
 
   // keep the sentence playing in view
   useEffect(() => {
@@ -150,6 +198,7 @@ export default function Lessons() {
             <span className="tagline">Science lessons in Pakistan Sign Language, with English and Urdu captions</span>
           </Link>
           <div className="who">
+            {isAdmin(user) && <Link href="/admin" className="signout to-admin">Admin</Link>}
             <span className="hello">Hello, <strong>{user.name}</strong></span>
             <button type="button" className="signout" onClick={leave}>{user.guest ? "Sign in" : "Sign out"}</button>
           </div>
@@ -157,10 +206,12 @@ export default function Lessons() {
       </header>
 
       {!lesson ? (
-        <main className="layout"><h1>No lessons yet: run <code>python3 build_site.py</code></h1></main>
+        <main className="layout"><h1>{loadError || <>No lessons yet: run <code>python3 build_site.py</code></>}</h1></main>
       ) : (
         <main className="layout">
           <section className="watch">
+            {goneNote && <div className="gone-note" role="status">{goneNote}
+              <button type="button" aria-label="Close" onClick={() => setGoneNote("")}>×</button></div>}
             <div className="screen">
               {chosen ? (
                 <video key={chosen.src} ref={player} src={chosen.src} controls playsInline preload="metadata"
@@ -175,7 +226,7 @@ export default function Lessons() {
               )}
             </div>
 
-            <div className="versions" role="tablist" aria-label="Version of the lesson">
+            {!lesson.uploaded && <div className="versions" role="tablist" aria-label="Version of the lesson">
               {VERSIONS.map((x) => (
                 <button key={x.key} role="tab" data-version={x.key} aria-selected={x.key === version}
                         disabled={!available(lesson, x.key)} onClick={() => switchVersion(x.key)}>
@@ -183,26 +234,26 @@ export default function Lessons() {
                   <small>{x.note}</small>
                 </button>
               ))}
-            </div>
+            </div>}
 
             <div className="about">
-              <div className="eyebrow">Lesson {lesson.number} · {lesson.grade}</div>
+              <div className="eyebrow">Lesson {lesson.number} · {lesson.grade}{lesson.chapter ? ` · ${lesson.chapter}` : ""}</div>
               <h1>{lesson.title}</h1>
               <div className="meta">
-                <span>{lesson.sentences} signed sentences</span>
+                {!lesson.uploaded && <span>{lesson.sentences} signed sentences</span>}
                 {chosen && chosen.seconds ? <span>{clock(chosen.seconds)}</span> : null}
-                <span>{version === "psl" ? "PSL lesson" : "With the YouTube video"}</span>
+                <span>{lesson.uploaded ? "Video" : version === "psl" ? "PSL lesson" : "With the YouTube video"}</span>
               </div>
-              <div className="source">
-                <div>{lesson.sources.length > 1 ? "Original YouTube videos:" : "Original YouTube video:"}</div>
+              {lesson.sources.length > 0 && <div className="source">
+                <div>{lesson.uploaded ? "Original video:" : lesson.sources.length > 1 ? "Original YouTube videos:" : "Original YouTube video:"}</div>
                 {lesson.sources.map((s) => (
                   <div key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title || s.url}</a>{s.channel ? `, ${s.channel}` : ""}</div>
                 ))}
-              </div>
-              <div className="draft">Draft: the signing has not yet been checked by a PSL signer.</div>
+              </div>}
+              {!lesson.uploaded && <div className="draft">Draft: the signing has not yet been checked by a PSL signer.</div>}
             </div>
 
-            <div className="contents">
+            {lesson.parts.length > 0 && <div className="contents">
               <div className="contents-head">
                 <h2>In this lesson</h2>
                 <span className="hint">Click a sentence to watch it</span>
@@ -227,7 +278,7 @@ export default function Lessons() {
                   ];
                 })}
               </ol>
-            </div>
+            </div>}
           </section>
 
           <aside className="playlist" aria-label="Playlist">
@@ -244,10 +295,10 @@ export default function Lessons() {
             <div className="bar"><span style={{ width: LESSONS.length ? `${(100 * done) / LESSONS.length}%` : 0 }} /></div>
             <ol className="items">
               {LESSONS.map((l, i) => {
-                const v = l.versions[version] || l.versions.psl || l.versions.collage;
-                const made = l.versions.psl || l.versions.collage;
+                const v = l.versions[version] || l.versions.psl || l.versions.collage || l.versions.video;
+                const made = l.versions.psl || l.versions.collage || l.versions.video;
                 return (
-                  <li key={l.folder} className={`item${i === current ? " now" : ""}${made ? "" : " unavailable"}`} onClick={() => load(i, version, true)}>
+                  <li key={l.folder} className={`item${i === current ? " now" : ""}${made ? "" : " unavailable"}`} onClick={() => { setGoneNote(""); load(i, version, true); }}>
                     <div className="thumb">
                       {String(l.number).padStart(2, "0")}
                       {v && v.seconds ? <span className="len">{clock(v.seconds)}</span> : null}
@@ -256,7 +307,7 @@ export default function Lessons() {
                     <div>
                       {i === current && <div className="playing">Now playing</div>}
                       <div className="t">{l.title}</div>
-                      <div className="s">{l.grade} · {l.sentences} sentences{made ? "" : " · not made yet"}</div>
+                      <div className="s">{l.grade} · {l.uploaded ? "video" : `${l.sentences} sentences`}{made ? "" : " · not made yet"}</div>
                     </div>
                   </li>
                 );

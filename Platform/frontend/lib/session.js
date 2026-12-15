@@ -1,5 +1,6 @@
 // Who is signed in, kept in this browser only. There is no server and no account database yet: signing in just
-// remembers the name and email typed (never the password), so that the lessons page can greet the learner.
+// remembers the name, the email and the role chosen (learner or admin; never the password), so that the pages can
+// greet the learner and open the admin pages for an admin.
 // Before the site is used by real learners this has to be replaced by real accounts on a server.
 const KEY = "ishaara.user";
 
@@ -15,3 +16,6 @@ export function signIn(user) {
 export function signOut() {
   try { window.localStorage.removeItem(KEY); } catch { /* nothing to do */ }
 }
+
+export const isAdmin = (user) => Boolean(user && user.role === "admin");
+export const homeFor = (user) => (isAdmin(user) ? "/admin" : "/lessons");

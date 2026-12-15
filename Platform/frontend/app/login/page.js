@@ -10,7 +10,7 @@ import { useRouter } from "next/navigation";
 import Silk from "../../components/Silk";
 import Logo from "../../components/Logo";
 import Hand from "../../components/Hand";
-import { getUser, signIn } from "../../lib/session";
+import { getUser, signIn, homeFor } from "../../lib/session";
 
 const SOCIAL = [
   {
@@ -54,17 +54,21 @@ export default function Login() {
   const [error, setError] = useState("");
   const [note, setNote] = useState("");
   const [busy, setBusy] = useState(false);
-  const signup = mode === "signup";
+  const [role, setRole] = useState("learner");
+  const admin = role === "admin";
+  const signup = mode === "signup" && !admin;
 
   useEffect(() => {
-    if (getUser()) router.replace("/lessons");
-    else router.prefetch("/lessons");
+    const who = getUser();
+    if (who) { router.replace(homeFor(who)); return; }
+    if (new URLSearchParams(window.location.search).get("as") === "admin") setRole("admin");
+    router.prefetch("/lessons");
   }, [router]);
 
   function enter(user) {
     signIn(user);
     setBusy(true);
-    router.push("/lessons");
+    router.push(homeFor(user));
   }
 
   function submit(e) {
@@ -76,7 +80,8 @@ export default function Login() {
     if (password.length < 6) return setError("The password needs at least 6 characters.");
     setError("");
     const who = email.trim();
-    enter({ name: (signup ? name.trim() : who.split("@")[0]) || "Learner", email: who.includes("@") ? who : "" });
+    const first = (signup ? name.trim() : who.split("@")[0]) || (admin ? "Admin" : "Learner");
+    enter({ name: first, email: who.includes("@") ? who : "", ...(admin ? { role: "admin" } : {}) });
   }
 
   function switchMode(next) {
@@ -98,9 +103,17 @@ export default function Login() {
 
         <section className="login-card" aria-labelledby="login-title">
           <Link href="/" className="login-logo" title="Back to the first page"><Logo id="login" /></Link>
-          <h1 id="login-title">{signup ? "Create account" : "Sign in"}</h1>
+          <div className="role" role="radiogroup" aria-label="Sign in as">
+            {[["learner", "Learner"], ["admin", "Admin"]].map(([k, label]) => (
+              <button key={k} type="button" role="radio" aria-checked={role === k} className={role === k ? "on" : ""}
+                      onClick={() => { setRole(k); setError(""); setNote(""); if (k === "admin") setMode("signin"); }}>
+                {label}
+              </button>
+            ))}
+          </div>
+          <h1 id="login-title">{signup ? "Create account" : admin ? "Admin sign in" : "Sign in"}</h1>
           <p className="login-sub">
-            {signup ? "Join Ishaara AI and learn science in sign language." : "Welcome back! Continue your lessons."}
+            {signup ? "Join Ishaara AI and learn science in sign language." : admin ? "Upload, hide and look after the lessons." : "Welcome back! Continue your lessons."}
           </p>
 
           <form onSubmit={submit} noValidate>
@@ -155,6 +168,7 @@ export default function Login() {
             </button>
           </form>
 
+          {!admin && <>
           <div className="login-or"><span>OR</span></div>
           <div className="login-social">
             {SOCIAL.map((s) => (
@@ -175,6 +189,8 @@ export default function Login() {
           <button type="button" className="login-guest" onClick={() => enter({ name: "Guest", email: "", guest: true })}>
             Continue as guest
           </button>
+          </>}
+          {admin && note && <p className="login-note" role="status">{note}</p>}
         </section>
       </div>
     </main>
