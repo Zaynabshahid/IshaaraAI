@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ishaara AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
+</head>
+<body class="covered">
+<!-- the first page: silver silk waves, the name, a tagline and the signing people on a frosted glass shelf.
+     A click (or a key, or scrolling) slides it up like a window to the lessons. -->
+<section class="cover" id="cover" role="button" tabindex="0" aria-label="Ishaara AI. Open the lessons">
+  <svg class="silk" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#e6e9ef"/><stop offset=".38" stop-color="#b9c0cf"/>
+        <stop offset=".62" stop-color="#aab2c5"/><stop offset="1" stop-color="#dce0e9"/>
+      </linearGradient>
+      <linearGradient id="fold1" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#ffffff"/><stop offset=".4" stop-color="#e3e7f0"/><stop offset="1" stop-color="#aeb7cc"/>
+      </linearGradient>
+      <linearGradient id="fold2" x1="1" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#fbfcfe"/><stop offset=".5" stop-color="#dfe3ee"/><stop offset="1" stop-color="#c3cadb"/>
+      </linearGradient>
+      <linearGradient id="fold3" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#e4e8f8"/><stop offset=".5" stop-color="#cbd3f0"/><stop offset="1" stop-color="#eef0f8"/>
+      </linearGradient>
+      <filter id="blur-s" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6"/></filter>
+      <filter id="blur-l" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="26"/></filter>
+    </defs>
+    <rect width="1440" height="900" fill="url(#sky)"/>
+    <g class="sway sway-a">
+      <path d="M-40 250C220 80 520 70 780 200S1230 400 1480 170V-40H-40Z" fill="url(#fold2)"/>
+      <path d="M-40 268C220 98 520 88 780 218S1230 418 1480 188" fill="none" stroke="#8d97b3" stroke-width="22" opacity=".35" filter="url(#blur-l)"/>
+      <path d="M-40 252C220 82 520 72 780 202S1230 402 1480 172" fill="none" stroke="#fff" stroke-width="4" opacity=".9" filter="url(#blur-s)"/>
+    </g>
+    <g class="sway sway-b">
+      <path d="M-40 560C260 380 560 330 880 430S1280 640 1480 470V940H-40Z" fill="url(#fold1)"/>
+      <path d="M-40 540C260 360 560 310 880 410S1280 620 1480 450" fill="none" stroke="#8d97b3" stroke-width="30" opacity=".3" filter="url(#blur-l)"/>
+      <path d="M-40 562C260 382 560 332 880 432S1280 642 1480 472" fill="none" stroke="#fff" stroke-width="5" opacity=".95" filter="url(#blur-s)"/>
+    </g>
+    <g class="sway sway-c">
+      <path d="M-40 760C300 650 620 690 920 770S1320 800 1480 700V940H-40Z" fill="url(#fold3)" opacity=".9"/>
+      <path d="M-40 762C300 652 620 692 920 772S1320 802 1480 702" fill="none" stroke="#fff" stroke-width="4" opacity=".85" filter="url(#blur-s)"/>
+    </g>
+    <ellipse cx="720" cy="300" rx="560" ry="150" fill="#8f98b0" opacity=".35" filter="url(#blur-l)"/>
+  </svg>
+
+  <div class="glass">
+    <div class="hero">
+      <h1 class="logo" aria-label="Ishaara AI">
+        <svg class="wordmark" viewBox="-8 -16 630 166" aria-hidden="true">
+          <defs>
+            <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="620" y2="0">
+              <stop offset="0" stop-color="#565b85"/><stop offset=".55" stop-color="#6d71ad"/><stop offset="1" stop-color="#8b86c8"/>
+            </linearGradient>
+            <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#a9b3ec"/><stop offset="1" stop-color="#c8bdf0"/>
+            </linearGradient>
+            <clipPath id="clip-i"><path d="M0 20 H44 V40 H33 V100 H44 V120 H0 V100 H11 V40 H0 Z"/></clipPath>
+            <clipPath id="clip-h"><path d="M0 20 H22 V60 H42 V20 H64 V120 H42 V80 H22 V120 H0 Z"/></clipPath>
+          </defs>
+          <rect class="underline" x="318" y="138" width="300" height="6" rx="3" fill="url(#line)"/>
+          <g fill="url(#ink)">
+            <path d="M0 20 H44 V40 H33 V100 H44 V120 H0 V100 H11 V40 H0 Z"/>
+            <path d="M44 34 C40 26 32 24 25 24 C14 24 9 31 9 39 C9 50 18 54 28 58 C39 62 47 66 47 80 C47 92 38 98 26 98 C16 98 9 93 6 86" transform="translate(56 10)" fill="none" stroke="url(#ink)" stroke-width="22"/>
+            <path d="M0 20 H22 V60 H42 V20 H64 V120 H42 V80 H22 V120 H0 Z" transform="translate(120 0)"/>
+            <path d="M0 120 L27 20 H39 L66 120 H46 L41 102 H25 L20 120 Z M28 85 H38 L33 63 Z" transform="translate(194 0)" fill-rule="evenodd"/>
+            <path d="M0 120 L27 20 H39 L66 120 H46 L41 102 H25 L20 120 Z M28 85 H38 L33 63 Z" transform="translate(268 0)" fill-rule="evenodd"/>
+            <path d="M0 20 H34 C52 20 60 32 60 46 C60 60 52 70 40 72 L74 140 H50 L22 82 V120 H0 Z M22 38 V56 H33 C38 56 40 52 40 47 C40 42 38 38 33 38 Z" transform="translate(344 0)" fill-rule="evenodd"/>
+            <path d="M0 120 L27 20 H39 L66 120 H46 L41 102 H25 L20 120 Z M28 85 H38 L33 63 Z" transform="translate(416 0)" fill-rule="evenodd"/>
+            <path d="M0 120 L27 20 H39 L66 120 H46 L41 102 H25 L20 120 Z M28 85 H38 L33 63 Z" transform="translate(512 0)" fill-rule="evenodd"/>
+            <rect x="590" y="54" width="22" height="66"/>
+          </g>
+          <!-- inline cuts, as in the reference -->
+          <g fill="none" clip-path="url(#clip-i)"><path d="M0 20 H44 V40 H33 V100 H44 V120 H0 V100 H11 V40 H0 Z" stroke="#eceaf8" stroke-width="10"/><path d="M0 20 H44 V40 H33 V100 H44 V120 H0 V100 H11 V40 H0 Z" stroke="url(#ink)" stroke-width="6.4"/></g>
+          <g fill="none" clip-path="url(#clip-h)" transform="translate(120 0)"><path d="M0 20 H22 V60 H42 V20 H64 V120 H42 V80 H22 V120 H0 Z" stroke="#eceaf8" stroke-width="10"/><path d="M0 20 H22 V60 H42 V20 H64 V120 H42 V80 H22 V120 H0 Z" stroke="url(#ink)" stroke-width="6.4"/></g>
+          <!-- two dots over the first A -->
+          <circle class="dot d1" cx="219" cy="2" r="6" fill="#a9b3ec"/>
+          <circle class="dot d2" cx="235" cy="5" r="6" fill="#c3b6ef"/>
+          <!-- the last I is a person: a head over the stroke -->
+          <g class="head">
+            <circle cx="601" cy="26" r="21" fill="url(#ink)"/>
+            <circle cx="594" cy="23" r="2.8" fill="#fff"/><circle cx="608" cy="23" r="2.8" fill="#fff"/>
+            <path d="M593 32 Q601 39 609 32" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </h1>
+      <p class="motto">Learning that speaks with your hands</p>
+      <button class="cta primary" id="begin" type="button">Begin Journey
+        <span class="cta-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></button>
+    </div>
+
+    <div class="stage">
+      <div class="window">
+        <i class="halo" aria-hidden="true"></i>
+        <img class="people" src="assets/people.png" alt="Five people signing in sign language">
+      </div>
+    </div>
+  </div>
+</section>
+<header class="top">
+  <a class="brand" href="#" id="home" title="Back to the first page">
+    <span class="mark" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="30" height="30"><circle cx="16" cy="16" r="15" fill="#a3261e"/>
+        <path d="M11 21v-8.5a1.5 1.5 0 0 1 3 0V16m0-5.5a1.5 1.5 0 0 1 3 0V16m0-4a1.5 1.5 0 0 1 3 0v6.5a5 5 0 0 1-5 5h-1a5 5 0 0 1-3.6-1.5L8.6 19a1.5 1.5 0 0 1 2.4-1.8"
+              fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </span>
+    <div>
+      <div class="name">Ishaara AI</div>
+      <div class="tagline">Science lessons in Pakistan Sign Language, with English and Urdu captions</div>
+    </div>
+  </a>
+</header>
+
+<main class="layout">
+  <section class="watch">
+    <div class="screen">
+      <video id="player" controls playsinline preload="metadata"></video>
+      <div id="missing" class="missing" hidden>
+        <p><strong>This video is not on this computer.</strong></p>
+        <p>Make it with the pipeline (<code>make_lesson.py</code>, <code>make_collage.py</code>), then run
+          <code>python build_site.py</code> in <code>Platform/frontend</code> again.</p>
+      </div>
+    </div>
+
+    <div class="versions" role="tablist" aria-label="Version of the lesson">
+      <button role="tab" data-version="psl" id="tab-psl">
+        <span class="dot psl"></span>PSL lesson
+        <small>AJ signs, with the lesson's pictures</small>
+      </button>
+      <button role="tab" data-version="collage" id="tab-collage">
+        <span class="dot collage"></span>With the YouTube video
+        <small>The original video and its sound, beside AJ</small>
+      </button>
+    </div>
+
+    <div class="about">
+      <div class="eyebrow" id="eyebrow"></div>
+      <h1 id="title"></h1>
+      <div class="meta" id="meta"></div>
+      <div class="source" id="source"></div>
+      <div class="draft">Draft: the signing has not yet been checked by a PSL signer.</div>
+    </div>
+
+    <div class="contents">
+      <div class="contents-head">
+        <h2>In this lesson</h2>
+        <span class="hint">Click a sentence to watch it</span>
+      </div>
+      <ol id="parts" class="parts"></ol>
+    </div>
+  </section>
+
+  <aside class="playlist" aria-label="Playlist">
+    <div class="playlist-head">
+      <div>
+        <h2>Playlist</h2>
+        <div class="progress-text" id="progressText"></div>
+      </div>
+      <label class="autoplay"><input type="checkbox" id="autoplay" checked> Play next</label>
+    </div>
+    <div class="bar"><span id="progressBar"></span></div>
+    <ol id="playlist" class="items"></ol>
+  </aside>
+</main>
+
+<footer class="foot">
+  Ishaara AI, by Zaynab Shahid and Laiba Riaz. Final Year Design Project, SEECS, NUST.
+  Signs from the Pakistan Sign Language dictionary, psl.org.pk (FESF). Lesson pictures and narration from the YouTube
+  videos named with each lesson. For the team only: not to be published before the owners' permission.
+</footer>
+
+<script src="lessons.js"></script>
+<script src="app.js"></script>
+<script src="cover.js"></script>
+</body>
+</html>
