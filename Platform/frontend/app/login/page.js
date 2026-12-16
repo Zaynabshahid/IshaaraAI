@@ -122,7 +122,7 @@ export default function Login() {
         <div className="login-art" aria-hidden="true">
           <div className="window">
             <i className="halo" />
-            <img src="/assets/signers.png" alt="" />
+            <img src="/assets/signers.webp" alt="" />
           </div>
         </div>
 

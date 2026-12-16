@@ -24,37 +24,64 @@ export function placeOf(lesson) {
 // The lessons on the site, from /api/lessons: without those an admin has hidden or deleted, and with the uploaded
 // videos. Asked for again every few seconds and when the page comes back into view, so that what an admin changes
 // reaches a page that is already open. lessons is null until the first answer.
+//
+// Speed: every part of the page that needs the list shares one copy and one request (the bar's grade menu and the
+// page itself used to ask twice), and the last list is remembered in this tab, so a new page draws its cards at once
+// and only then asks for changes.
+const LESSONS_KEY = "ishaara.lessons";
+const lessonStore = { text: "", list: null, error: "", subs: new Set(), timer: null, busy: false };
+
+function shareLessons() {
+  for (const fn of lessonStore.subs) fn();
+}
+function loadLessons() {
+  if (lessonStore.busy || document.hidden) return;
+  lessonStore.busy = true;
+  fetch("/api/lessons", { cache: "no-store" })
+    .then((r) => (r.ok ? r.text() : Promise.reject(new Error())))
+    .then((text) => {
+      lessonStore.error = "";
+      if (text !== lessonStore.text) {              // something changed: share the new list
+        lessonStore.text = text;
+        lessonStore.list = JSON.parse(text);
+        try { sessionStorage.setItem(LESSONS_KEY, text); } catch { /* storage full or off: only slower */ }
+      }
+    })
+    .catch(() => { lessonStore.error = "The lessons could not be loaded. Please try again."; })
+    .finally(() => { lessonStore.busy = false; shareLessons(); });
+}
+function startLessons() {
+  if (lessonStore.list === null) {
+    try {
+      const text = sessionStorage.getItem(LESSONS_KEY);
+      if (text) { lessonStore.text = text; lessonStore.list = JSON.parse(text); }
+    } catch { /* nothing remembered */ }
+  }
+  loadLessons();
+  lessonStore.timer = setInterval(loadLessons, 8000);
+  window.addEventListener("focus", loadLessons);
+  document.addEventListener("visibilitychange", loadLessons);
+}
+function stopLessons() {
+  clearInterval(lessonStore.timer);
+  window.removeEventListener("focus", loadLessons);
+  document.removeEventListener("visibilitychange", loadLessons);
+}
+
 export function useLessons() {
-  const [lessons, setLessons] = useState(null);
-  const [error, setError] = useState("");
+  const [state, setState] = useState({ lessons: null, error: "" });
   useEffect(() => {
-    let gone = false;
-    let last = "";
-    const load = () => {
-      if (document.hidden) return;
-      fetch("/api/lessons", { cache: "no-store" })
-        .then((r) => (r.ok ? r.text() : Promise.reject(new Error())))
-        .then((text) => {
-          if (gone) return;
-          setError("");
-          if (text === last) return;                    // nothing changed: keep the same list
-          last = text;
-          setLessons(JSON.parse(text));
-        })
-        .catch(() => { if (!gone) setError("The lessons could not be loaded. Please try again."); });
-    };
-    load();
-    const timer = setInterval(load, 8000);
-    window.addEventListener("focus", load);
-    document.addEventListener("visibilitychange", load);
+    const update = () => setState((s) => (s.lessons === lessonStore.list && s.error === lessonStore.error
+      ? s : { lessons: lessonStore.list, error: lessonStore.error }));
+    lessonStore.subs.add(update);
+    if (lessonStore.subs.size === 1) startLessons();
+    update();                                         // the remembered list, straight away
     return () => {
-      gone = true;
-      clearInterval(timer);
-      window.removeEventListener("focus", load);
-      document.removeEventListener("visibilitychange", load);
+      lessonStore.subs.delete(update);
+      if (lessonStore.subs.size === 0) stopLessons();
     };
   }, []);
-  return { lessons, error };
+  return state;
 }
 
 export function lessonsFor(list, grade, subject) {

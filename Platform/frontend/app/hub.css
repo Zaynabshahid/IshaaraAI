@@ -110,9 +110,10 @@
   backdrop-filter: blur(24px) saturate(1.2);
   transform: translateX(calc(var(--o) * 98%)) translateZ(calc(var(--a) * -120px)) rotateY(calc(var(--o) * -16deg));
   opacity: calc(1 - var(--a) * .3);
-  z-index: calc(10 - var(--a));
+  z-index: var(--z, 10);
   filter: saturate(calc(1 - var(--a) * .3));
-  transition: transform .75s cubic-bezier(.2, .7, .2, 1), opacity .5s ease, filter .5s ease, box-shadow .4s ease, translate .3s ease;
+  transition: transform .8s cubic-bezier(.22, 1, .36, 1), opacity .6s ease, filter .6s ease, box-shadow .4s ease, translate .3s ease;
+  will-change: transform;
   animation: rise .9s calc(.2s + var(--a) * .12s) cubic-bezier(.2, .7, .2, 1) both;
 }
 .grade-card.g4 { --t1: #aab0f0; --t2: #6d71ad; }
@@ -120,6 +121,12 @@
 .grade-card.g6 { --t1: #aec6ea; --t2: #6f8bbf; }
 .grade-card.is-active { box-shadow: 0 46px 90px rgba(45, 50, 75, .26), inset 0 1px 0 #fff; }
 .grade-card.is-active:hover { translate: 0 -6px; }
+.grade-card:not(.is-active):hover { translate: 0 -4px; }
+/* while a finger or the mouse drags the deck, the cards follow it at once; they glide into place when it lets go */
+.deck.is-dragging { cursor: grabbing; }
+.deck.is-dragging .grade-card { transition: none; }
+/* the drifting lights stay still behind the deck: moving them under the blurred glass cards made the slide stutter */
+.hub:has(.deck) .hub-lights i { animation-play-state: paused; }
 .grade-card:focus-visible { outline: 3px solid var(--violet); outline-offset: 4px; }
 .grade-card::after {                                   /* a shine that sweeps across the card in the middle */
   content: ""; position: absolute; top: -20%; bottom: -20%; left: -70%; width: 40%;

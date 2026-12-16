@@ -31,9 +31,26 @@ export default function Home() {
   const router = useRouter();
   const { lessons } = useLessons();
   const [active, setActive] = useState(0);
+  const [drag, setDrag] = useState(0);               // how far the cards follow a finger or the mouse while dragging
   const pointerX = useRef(null);
   const swiped = useRef(false);
   const wheelAt = useRef(0);
+  const deck = useRef(null);
+  const hoverTimer = useRef(null);
+  const movedAt = useRef(0);
+
+  // a card under the mouse slides to the centre after a moment; not while the deck is still moving, so that a card
+  // sliding in under the pointer does not set off the next one
+  useEffect(() => { movedAt.current = Date.now(); }, [active]);
+  useEffect(() => () => clearTimeout(hoverTimer.current), []);
+  function hoverCard(e, i) {
+    if (e.pointerType !== "mouse" || pointerX.current != null || i === active) return;
+    clearTimeout(hoverTimer.current);
+    const wait = Math.max(180, 700 - (Date.now() - movedAt.current));
+    hoverTimer.current = setTimeout(() => setActive(i), wait);
+  }
+  const leaveCard = () => clearTimeout(hoverTimer.current);
+  const cardWidth = () => (deck.current?.querySelector(".grade-card")?.offsetWidth || 320) * 0.98;
 
   useEffect(() => {
     const i = GRADES.findIndex((g) => g.n === store.get("grade", 4));
@@ -74,22 +91,38 @@ export default function Home() {
           </div>
 
           <div
-            className="deck"
+            ref={deck}
+            className={`deck${drag ? " is-dragging" : ""}`}
             role="group"
             aria-roledescription="carousel"
             aria-label="Grades"
             onKeyDown={onKey}
             onWheel={onWheel}
-            onPointerDown={(e) => { pointerX.current = e.clientX; swiped.current = false; }}
+            onPointerDown={(e) => { pointerX.current = e.clientX; swiped.current = false; clearTimeout(hoverTimer.current); }}
+            onPointerMove={(e) => {
+              if (pointerX.current == null) return;
+              const dx = e.clientX - pointerX.current;
+              if (Math.abs(dx) < 6) return;
+              if (!drag) e.currentTarget.setPointerCapture?.(e.pointerId);
+              // the cards follow the pointer, with resistance past the first and the last card
+              const edge = (dx > 0 && active === 0) || (dx < 0 && active === GRADES.length - 1);
+              setDrag(edge ? dx / 3 : dx);
+            }}
             onPointerUp={(e) => {
               if (pointerX.current == null) return;
               const dx = e.clientX - pointerX.current;
               pointerX.current = null;
-              if (Math.abs(dx) > 45) { swiped.current = true; move(dx < 0 ? 1 : -1); }
+              setDrag(0);
+              if (Math.abs(dx) > Math.min(45, cardWidth() * 0.2)) {
+                swiped.current = true;
+                const steps = Math.max(1, Math.round(Math.abs(dx) / cardWidth()));
+                setActive((a) => Math.min(GRADES.length - 1, Math.max(0, a + (dx < 0 ? steps : -steps))));
+              }
             }}
+            onPointerCancel={() => { pointerX.current = null; setDrag(0); }}
           >
             {GRADES.map((g, i) => {
-              const offset = i - active;
+              const offset = i - active + drag / cardWidth();
               const mine = lessonsFor(lessons, g.n);
               const count = mine.length;
               const isOpen = gradeOpen(lessons, g.n);
@@ -99,12 +132,14 @@ export default function Home() {
                 <button
                   key={g.n}
                   type="button"
-                  className={`grade-card g${g.n}${offset === 0 ? " is-active" : ""}${isOpen ? "" : " is-soon"}`}
-                  style={{ "--o": offset, "--a": Math.abs(offset) }}
+                  className={`grade-card g${g.n}${i === active ? " is-active" : ""}${isOpen ? "" : " is-soon"}`}
+                  style={{ "--o": offset, "--a": Math.abs(offset), "--z": 10 - Math.round(Math.abs(offset)) }}
                   aria-label={`Grade ${g.n}. ${isOpen ? `${count} ${count === 1 ? "lesson" : "lessons"}` : "Coming soon"}`}
-                  aria-current={offset === 0 ? "true" : undefined}
-                  tabIndex={offset === 0 ? 0 : -1}
+                  aria-current={i === active ? "true" : undefined}
+                  tabIndex={i === active ? 0 : -1}
                   onClick={() => open(i)}
+                  onPointerEnter={(e) => hoverCard(e, i)}
+                  onPointerLeave={leaveCard}
                 >
                   <span className="gc-glow" aria-hidden="true" />
                   <span className="gc-label">Grade</span>

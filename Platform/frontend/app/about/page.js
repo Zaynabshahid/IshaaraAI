@@ -74,7 +74,7 @@ export default function About() {
         <div className="about-hero">
           <div className="about-copy" data-reveal>
             <p className="hub-eyebrow">About us</p>
-            <h1 className="shine-text">Learning that speaks with your hands</h1>
+            <h1 className="shine-text">Every lesson, in your language</h1>
             <p className="hub-sub">
               Ishaara AI brings Science and Mathematics lessons for Grades 4 to 6 to deaf and hard of hearing students, signed
               in Pakistan Sign Language, with captions in English and Urdu.
@@ -88,7 +88,7 @@ export default function About() {
           <div className="about-art" data-reveal>
             <div className="window float">
               <i className="halo" />
-              <img src="/assets/people.png" alt="People signing in sign language" />
+              <img src="/assets/people.webp" alt="People signing in sign language" />
             </div>
           </div>
         </div>
@@ -140,14 +140,13 @@ export default function About() {
           <div className="section-head" data-reveal>
             <p className="hub-eyebrow">The team</p>
             <h2>The people behind Ishaara AI</h2>
-            <p className="hub-sub">Final Year Design Project, BS Computer Science, School of Electrical Engineering and Computer Science, NUST.</p>
           </div>
           <div className="team">
             {TEAM.map((m, i) => (
               <article key={m.name} className="team-card spot" data-reveal style={{ transitionDelay: `${i * 0.12}s` }}>
                 <Photo name={m.name} src={m.photo} />
                 <h3>{m.name}</h3>
-                <p>BS Computer Science</p>
+                <p>BS Computer Science, NUST</p>
               </article>
             ))}
           </div>

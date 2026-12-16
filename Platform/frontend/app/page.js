@@ -53,7 +53,7 @@ export default function Landing() {
       <div className="glass spot">
         <div className="hero">
           <h1 className="logo"><Logo id="landing" /></h1>
-          <p className="motto">Learning that speaks with your hands</p>
+          <p className="motto">Every lesson, in your language</p>
           <button className="cta" type="button" onClick={(e) => { e.stopPropagation(); go(); }}>
             Begin Learning <Hand />
           </button>
@@ -61,7 +61,7 @@ export default function Landing() {
         <div className="stage">
           <div className="window">
             <i className="halo" aria-hidden="true" />
-            <img src="/assets/people.png" alt="Five people signing in sign language" />
+            <img src="/assets/people.webp" alt="Five people signing in sign language" />
           </div>
         </div>
       </div>
