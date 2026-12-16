@@ -8,7 +8,13 @@ The system produces PSL lessons from existing lecture videos for deaf and hard o
 
 ## MVS scope
 
-The MVS covers one complete lesson, "Earth in the Solar System" (Grade 4 Science): video selection, transcription, gloss sequence, sign motion from dictionary videos, avatar animation and a captioned lesson video. It does not include a web library, logins or automatic gloss generation.
+The MVS covers the core use case end to end with real inputs (YouTube lessons and the PSL.org.pk dictionary):
+
+* Two complete lessons for Grade 4 Science, "Earth in the Solar System" and "Groups of Living Things": video selection, transcription, gloss sequence, sign motion from dictionary videos, avatar animation and a captioned lesson video, each with a collage version that shows the original video inside the lesson.
+* A website (`Platform/frontend`) where learners choose a grade, a subject and a lesson from a playlist and watch it, and admins upload, hide and delete lessons.
+* A shared database and video storage (`Platform/backend`): accounts with roles, uploaded videos and which lessons are hidden or deleted.
+
+It does not include automatic gloss generation, automatic video matching or a search box in the library.
 
 ## Functional requirements
 
@@ -19,10 +25,10 @@ The MVS covers one complete lesson, "Earth in the Solar System" (Grade 4 Science
 | FR-3 | Score candidate videos against the topic and support manual review | Partly | Keyword counts and a weighted scoring matrix with manual review; TF-IDF and sentence embeddings are not yet used | TC-01 |
 | FR-4 | Transcribe an approved video | Done | Whisper speech recognition and available captions | TC-02 |
 | FR-5 | Translate the transcript into English where needed | Partly | The chosen video is in English; Urdu captions were written and checked by hand | TC-11 |
-| FR-6 | Convert sentences into PSL glosses limited to the sign library | Partly | The sequence was drafted with the help of a language model, checked against the dictionary and reviewed by us; not yet an automatic module | TC-03 |
-| FR-7 | Get the motion data of each gloss from the sign library | Done | Motion files per sign, made from the sign videos | TC-04, TC-06 |
-| FR-8 | Animate a 3D avatar and render a lesson with synchronised captions | Done | AJ avatar animated in Blender, composed with captions and a sign strip | TC-08 to TC-12 |
-| FR-9 | Store finished lessons in a searchable, curriculum tagged library | Not started | Planned after the mid defense | |
+| FR-6 | Convert sentences into PSL glosses limited to the sign library | Partly | The sequence was drafted with the help of a language model, checked against the dictionary and reviewed by us; not yet an automatic module | TC-03, UT-1 |
+| FR-7 | Get the motion data of each gloss from the sign library | Done | Motion files per sign, made from the sign videos (252 signs so far) | TC-04 to TC-06 |
+| FR-8 | Animate a 3D avatar and render a lesson with synchronised captions | Done | AJ avatar animated in Blender, composed with captions and a sign strip | TC-07 to TC-12, UT-1, UT-2 |
+| FR-9 | Store finished lessons in a searchable, curriculum tagged library | Partly | The website lists every lesson under its grade and subject (from the lesson's "grade" tag), with a playlist and a watch page; admins upload, hide and delete lessons. There is no search box yet | TC-14, TC-15 |
 
 ## Requirements added for the MVS lesson
 
@@ -38,13 +44,13 @@ The MVS covers one complete lesson, "Earth in the Solar System" (Grade 4 Science
 
 ## Non-functional requirements
 
-| ID | Requirement | Status in MVS |
-|---|---|---|
-| NFR-1 Usability | Lessons can be watched on slow connections and basic devices | The lesson is one ordinary H.264 video file that plays offline |
-| NFR-2 Accuracy | Motion and gloss stages meet agreed thresholds before a lesson is published | Motion detection is measured (see test results). PSL review of the glosses is still pending |
-| NFR-3 Extensibility | New topics and signs can be added without redesigning the system | A new lesson gets its own folder in `Platform/videos` with a lesson file and a gloss file. Signs that are not yet in the shared sign library are added to it and the same scripts are used |
-| NFR-4 Data ethics | Login details are stored securely and signers give informed consent | No user data is collected by the MVS. Permission requests for the sign videos and the lesson video are pending |
-| NFR-5 Performance | Playback uses pre made clips, with no live rendering | Met: the lesson is rendered once |
+| ID | Requirement | Status in MVS | Test |
+|---|---|---|---|
+| NFR-1 Usability | Lessons can be watched on slow connections and basic devices | Each lesson is one ordinary H.264 video file that plays offline. The website has large controls, light and dark themes, larger text and a setting to turn animations off. Usability with teachers and parents is still to be measured | TC-10, TC-12, TC-14, UT-3 |
+| NFR-2 Accuracy | Motion and gloss stages meet agreed thresholds before a lesson is published | Motion detection is measured (see test results). PSL review of the glosses is still pending | TC-06, TC-07, UT-1 |
+| NFR-3 Extensibility | New topics and signs can be added without redesigning the system | A new lesson gets its own folder in `Platform/videos` with a lesson file and a gloss file. Signs that are not yet in the shared sign library are added to it and the same scripts are used. Lesson 2 was built this way | TC-13 |
+| NFR-4 Data ethics | Login details are stored securely and signers give informed consent | Partly. Passwords are kept by Supabase Auth and never by the website; the database itself decides who may read or change what (row level security); the video files are private and played through signed links. Consent forms and permission requests for the sign videos and the lesson videos are pending | TC-15 |
+| NFR-5 Performance | Playback uses pre made clips, with no live rendering | Met: each lesson is rendered once | TC-12 |
 
 ## Constraints and assumptions
 
@@ -56,4 +62,17 @@ The MVS covers one complete lesson, "Earth in the Solar System" (Grade 4 Science
 
 ## Out of scope for the MVS
 
-Web or mobile app, user accounts, automatic text to gloss generation, live translation, and lessons beyond the chosen topic.
+Mobile app, automatic text to gloss generation, automatic video matching, live translation, and lessons beyond the two chosen topics.
+
+## Changes since the proposal defense
+
+| Change | Why |
+|---|---|
+| Signs are taken from the PSL.org.pk dictionary; only the signs the web does not provide are to be recorded (first target about 100) | With two members and no signer we could not record every sign. The proposal planned a bank of 100 signs, all recorded |
+| Text to gloss is drafted with a language model and checked by us, not yet an automatic module | A wrong gloss changes the meaning, so every gloss is checked against the dictionary first (TC-03) |
+| Video matching uses keyword counts and a weighted scoring matrix with manual review | Enough for two lessons; TF-IDF and sentence embeddings are planned |
+| Motion is read with separate Pose, Hand and Face Landmarkers instead of MediaPipe Holistic | Holistic found the left hand in only 28 percent of the pilot frames |
+| Our own retargeting code in Blender instead of Rokoko Vision | Full control over fingers, the face area and the speed of joints |
+| MR-1 to MR-7 added | Needs found while building lesson 1 (negation, captions, fingerspelling, credits) |
+| FR-9 started as a website with accounts and a shared database | Teachers and learners need one place to find the lessons; the delivery format is now the web, with every lesson still a video that plays offline |
+| A second lesson, "Groups of Living Things" | To show that a new lesson needs no redesign (NFR-3) |

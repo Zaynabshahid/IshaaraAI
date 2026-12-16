@@ -19,6 +19,8 @@ Our first proposal draft followed in July 2026. During the proposal stage we vis
 | 3. Browser prototype | November 2026 | The same 7 clips | MediaPipe Pose, Hand and Face Landmarkers | VRM sample avatar in the browser | Web demo and demo video |
 | 4. Lesson video 1 | December 2026 | PSL.org.pk dictionary videos | The same three landmarkers | AJ from Mixamo in Blender, with our own movement code | 12 minute lesson with captions |
 | 5. Platform folders | December 2026 | One sign library shared by all videos | One set of scripts shared by all videos | AJ | A separate folder for every lesson video |
+| 6. Lesson video 2 | December 2026 | 106 dictionary signs, 9 words fingerspelled | The same scripts | AJ | 15.6 minute lesson and its collage |
+| 7. Website and database | December 2026 | | | | Learners' pages, admin pages, accounts and shared storage |
 
 What changed, and why:
 
@@ -72,15 +74,32 @@ The goals we set for the avatar then still apply: recognisable hands, a face tha
 
 Details are in [04_Video_01_Earth_in_the_Solar_System.md](04_Video_01_Earth_in_the_Solar_System.md) and the test results in [05_Test_Plan_and_Results.md](05_Test_Plan_and_Results.md).
 
+## Lesson video 2 and the collage (December 2026)
+
+* Chose "Groups of Living Things" (Grade 4 Science, chapter 1, section 1) and scored 16 candidate videos with the same seven criteria; one video was chosen for animals and one for plants.
+* Wrote the gloss sequence and the English and Urdu captions for 47 sentences and 7 title cards, with 106 signs from the dictionary and 9 fingerspelled words.
+* Built the lesson (15.6 minutes) with the same scripts and the shared sign library, which showed that a new lesson needs no redesign.
+* Added the collage to the pipeline (`make_collage.py --video`): the original YouTube video with its sound inside the lesson's screen. Both lessons have a collage version.
+
+Details are in `Platform/videos/02_characteristics_of_living_things/README.md`.
+
+## Website and database (December 2026)
+
+* Learners' pages: the first page and the login, Home with the grades, a page for each grade and subject, a playlist, and a watch page with the player, the parts of the lesson and the playlist. A navigation bar leads to About us, FAQs, Contact us, Profile, Settings and Log out. Settings has light and dark themes, larger text and a switch for animations.
+* Admin pages: a dashboard, upload a video, remove a video, the lesson library, and People, where managers approve new admins.
+* A shared database in Supabase for accounts and data, and Cloudflare R2 for uploaded video files, so every computer that runs the website shows the same lessons.
+
+How it is built is in [03_System_Design.md](03_System_Design.md#website-and-database).
+
 ## Proposal compared with the MVS
 
 | Proposal | MVS today |
 |---|---|
-| Sign bank of 100 curriculum signs, all recorded by a fluent signer | A library of 169 dictionary videos. About 100 recordings, now meant for signs the web does not provide, are still to be made |
+| Sign bank of 100 curriculum signs, all recorded by a fluent signer | 252 dictionary signs with motion data. About 100 recordings, now meant for signs the web does not provide, are still to be made |
 | LLM text to gloss module with validation | Gloss sequence drafted with model help and checked by us |
 | TF-IDF and sentence embedding video matching | Keyword counts and a weighted scoring matrix |
 | Rokoko Vision retargeting | Our own retargeting code |
-| Searchable lesson library | One finished lesson video |
+| Searchable lesson library | A website that lists two finished lessons by grade and subject, with accounts and admin pages; no search box yet |
 
 ## What is still open
 
@@ -89,7 +108,7 @@ Details are in [04_Video_01_Earth_in_the_Solar_System.md](04_Video_01_Earth_in_t
 * Permission from Smile and Learn for using their lesson pictures.
 * The syllabus points on the Moon's phases and on shadows are not covered by the chosen video.
 * Automatic text to gloss and video matching modules.
-* The website, the server and database, and the final delivery format.
+* A search box in the lesson library, putting the website online for others to use, and the admin access check (TC-15).
 
 ## Mid defense checklist (Gate G2)
 
@@ -99,10 +118,10 @@ The FYP policy asks for the following at G2, in the templates given by the unive
 |---|---|---|
 | Software Requirements Specification and literature review | To be moved into the SRS template | `02_Requirements.md`, `01_Project_Overview.md` |
 | System design or architecture document | Draft ready | `03_System_Design.md` |
-| Test plan | Draft ready | `05_Test_Plan_and_Results.md` |
+| Test plan | Ready: test levels, 15 test cases, 3 user tests, a traceability matrix and the defects fixed | `05_Test_Plan_and_Results.md` |
 | Technical documentation of the MVS | Draft ready | `03_System_Design.md`, `04_Video_01_Earth_in_the_Solar_System.md` |
-| Working MVS | Ready | `Platform/videos/01_earth_in_the_solar_system/output/Earth_Lesson.mp4` and `Platform/pipeline` |
-| Source code repository | Needs the latest work committed and pushed | GitHub |
+| Working MVS | Ready | Two lesson videos in `Platform/videos`, the pipeline in `Platform/pipeline` and the website in `Platform/frontend` |
+| Source code repository | Up to date | GitHub |
 | Execution roadmap | This file | |
 | Plagiarism report | To be generated | |
 | AI usage declaration | To be completed truthfully, since AI tools were used | |
@@ -126,4 +145,4 @@ Next steps, in order:
 5. Automate video matching with TF-IDF or sentence embeddings and compare it with our manual scores.
 6. Record the signs the web does not provide with a fluent signer (first target about 100), starting with the substitutes and classifier movements of video 1.
 7. Cover the Moon's phases and shadows, then add more lesson videos.
-8. Build the lesson library: the website in `Platform/frontend` and the server and database in `Platform/backend`.
+8. Finish the lesson library: a search box, run TC-15, and put the website online for the user tests.

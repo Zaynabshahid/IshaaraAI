@@ -2,7 +2,7 @@
 
 ## Overall idea
 
-We separate two jobs. The production side turns a lecture video into a PSL lesson. The delivery side is the finished lesson that students watch. Because lessons are rendered in advance, students only need to play a video.
+We separate two jobs. The production side (the pipeline) turns a lecture video into a PSL lesson. The delivery side (the website) is where students find and watch the finished lessons. Because lessons are rendered in advance, students only need to play a video.
 
 A signed lesson does not translate every English word. The signs carry the key ideas in sign language order, and the captions carry the full sentences.
 
@@ -37,8 +37,8 @@ How this pipeline grew out of our earlier attempts is described in [06_Progress_
 ```
 Documentation/                      project documents (this folder)
 Platform/
-    frontend/                       website for students (not built yet)
-    backend/                        server and database (not built yet)
+    frontend/                       website for learners and admins (Next.js), with its own README
+    backend/                        the shared database: supabase/schema.sql
     pipeline/                       scripts used for every lesson video
     library/                        shared by all videos
         signs/                      sign videos, dictionary list, sources, rules, trims
@@ -51,6 +51,7 @@ Platform/
             script/                 gloss sequence, lesson file with captions, sign order
             tests/                  five sign avatar test
             output/                 finished video and the start time of every part
+        02_characteristics_of_living_things/   the same folders for lesson 2
     prototype/                      earlier States of Matter demo and its start file
 Research/                           Literature_Review/ and Curriculum/
 Submissions/                        Proposal_Defense/ (with the report charts) and Drafts/
@@ -75,6 +76,33 @@ All scripts are in `Platform/pipeline`. The folder locations they use are set in
 | Sign check | `make_video.py` | A few signs | Side by side video of the real signer and AJ in `tests/` |
 
 `extract_motion.py` and `postprocess.py` were first written for our browser prototype. They are now in the pipeline folder because the lesson videos use them too. Run on their own, they still rebuild the data of the prototype.
+
+## Website and database
+
+```mermaid
+flowchart LR
+  P[Pipeline: lesson videos on the computer] --> W[Website: Next.js]
+  W --> L[Learners: grade, subject, playlist, watch]
+  W --> A[Admins: upload, hide, delete, people]
+  W <--> S[(Supabase: accounts and data)]
+  W <--> R[(Cloudflare R2: uploaded video files)]
+```
+
+The website is in `Platform/frontend` (how to run it is in its README).
+
+* **Learners** open the first page and the login, then Home with the grades, a grade with its subjects, a subject with its playlist, and the watch page with the player, the parts of the lesson and the playlist at the side. About us, FAQs, Contact us, Profile, Settings and Log out are reached from the navigation bar. Settings has light and dark themes, larger text and a switch for animations.
+* **Admins** have a dashboard and pages to upload a video, remove a video, see the lesson library, and (for managers) approve new admins.
+* **Lessons** come from two places: the signed lessons made by the pipeline, which stay on the computer, and the videos admins upload. The page `api/lessons` joins both and leaves out what is hidden or deleted. Each lesson is filed under its grade and subject from its "grade" tag, for example "Grade 4 Science".
+
+The shared database (`Platform/backend/supabase/schema.sql`) has three tables:
+
+| Table | What it holds |
+|---|---|
+| `profiles` | Every account: name, email and role (learner, admin or manager), and whether a learner asked to be an admin. Passwords are kept by Supabase Auth, never in these tables |
+| `videos` | The details of each uploaded video (title, grade, subject, chapter, source link, parts); the file itself is in Cloudflare R2 |
+| `lesson_settings` | Which signed lessons are hidden or deleted |
+
+Who may do what is decided in the database itself (row level security): anyone reads the lessons on the site, a signed in user reads their own profile, an admin uploads, hides and deletes, and only a manager approves admins and changes roles. The video files are private and are played through signed links that the website's server makes. The keys are kept in `Platform/frontend/.env.local`, which is never put on GitHub.
 
 ## Data
 
@@ -137,8 +165,11 @@ These are kept in the `script` folder of each video.
 | Retargeting | Our own Python code in Blender | Blender with Rokoko Vision |
 | Avatar | AJ from Mixamo, Blender 5.1.2 | Mixamo character, Three.js option |
 | Captions and layout | Headless Chrome (for Urdu), Pillow, OpenCV 4.11 | To be decided |
-| Languages | Python 3.11, NumPy 1.26.4, SciPy 1.16.2 | Python, FastAPI, React or Next.js, PostgreSQL |
-| Delivery | A video file | Library on web, mobile or download |
+| Languages | Python 3.11, NumPy 1.26.4, SciPy 1.16.2; JavaScript | Python, FastAPI, React or Next.js, PostgreSQL |
+| Website | Next.js 16 and React 19 | React or Next.js |
+| Database and accounts | Supabase (PostgreSQL, Supabase Auth) | PostgreSQL |
+| Video storage | Cloudflare R2, private, with signed links | To be decided |
+| Delivery | The website, with every lesson also a video file that plays offline | Library on web, mobile or download |
 
 ## Design decisions
 
@@ -148,3 +179,6 @@ These are kept in the `script` folder of each video.
 * **Fast render engine.** We render with Blender Workbench, which is several times faster than EEVEE and draws outlines that keep fingers clear.
 * **Classifiers replaced.** Classifier signs are not in the dictionary, so they are replaced by dictionary signs, pointing or fingerspelling (see `Platform/library/signs/Rules.json`). A signer should review these.
 * **Shared library, separate videos.** Signs, motion data, avatars and scripts are shared, and every video has its own folder. A new lesson therefore adds only what is new.
+* **A website over pre rendered videos.** The website only plays finished videos, so it stays light on slow connections, and every lesson can still be downloaded and played offline.
+* **A hosted database instead of our own server.** Supabase gives accounts, passwords and access rules without a server of our own, and every computer that runs the website sees the same lessons. The access rules sit in the database, so they hold even if the website has a mistake.
+* **Separate storage for video files.** Video files are large, so they are kept in Cloudflare R2 and only their details are in the database.

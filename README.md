@@ -59,6 +59,7 @@ Each video is made in two forms: the PSL lesson, and a collage that shows the or
 | Website: navigation bar and pages | Built the navigation bar of the learners' pages (Home, Grades, About us, FAQs, Contact us, and the learner's menu with Profile, Settings and Log out) and a page for each: About us with the team and supervisors, FAQs with search, Contact us with a form, Profile with progress, Settings and Log out |
 | Website: dark mode and effects | Added the dark theme and the settings for theme, text size and animations, and the effects of the whole site: the sliding pill of the bar, the light that follows the pointer, ripples, parts that rise into view and the change of theme spreading from the switch |
 | Website: one look for every page | Gave the admin pages the same navigation bar, dark mode, borders and effects as the learners' pages, and put the light and dark switch and the drifting lights on the first page and the login |
+| Website: faster pages | Reduced the rendering time of the website: every page now shows the lessons at once from the list it last received and checks for changes in the background; the parts of a page share one lesson request instead of asking twice; the pictures were made two to three times smaller (WebP); the background lights stay still behind the grade cards so they slide without stutter; and the production build was measured to send over five times less code to the browser than the development server (710 KB against 3,995 KB) |
 
 ### Laiba Riaz
 

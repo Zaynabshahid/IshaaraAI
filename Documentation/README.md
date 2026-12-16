@@ -12,9 +12,9 @@ Final Year Design Project, BS Computer Science (Session 2023 to 2027), School of
 
 ## Where we are
 
-Our first lesson video is complete: a Grade 4 Science lesson, "Earth in the Solar System", signed by our avatar AJ next to the lesson pictures, with captions in English and Urdu. It is the Minimum Viable Solution for the mid defense. The signing has not yet been reviewed by a PSL signer.
+Two lesson videos are complete, both Grade 4 Science: "Earth in the Solar System" and "Groups of Living Things". Our avatar AJ signs them next to the lesson pictures, with captions in English and Urdu, and each has a collage version that shows the original video inside the lesson. The website lets learners choose a grade, a subject and a lesson and watch it, and lets admins upload, hide and delete lessons, with accounts in a shared database. Together they are the Minimum Viable Solution for the mid defense. The signing has not yet been reviewed by a PSL signer.
 
-The video is at `Platform/videos/01_earth_in_the_solar_system/output/Earth_Lesson.mp4`.
+The videos are in the `output` folder of each lesson in `Platform/videos`. How to open the website is in `Platform/frontend/README.md`.
 
 ## Documents
 

@@ -41,7 +41,7 @@ Out of scope:
 * Recognising signs and turning them into text (the reverse direction).
 * Grades outside 4 to 6.
 
-The delivery format (web, mobile or downloadable video) will be decided using what we learned during the site visits.
+The lessons are delivered on a website, and every lesson is also a video file that can be downloaded and played offline, for schools with poor connections (as we saw during the site visits).
 
 ## Market research
 
@@ -93,7 +93,7 @@ Other objectives:
 
 ## Ethics
 
-Every signer who records signs for us gives informed consent, as does every student, teacher or parent who takes part in testing. The platform will store only basic login details. Signs, videos and characters made by others are credited and used with permission (see the roadmap for what is still pending).
+Every signer who records signs for us gives informed consent, as does every student, teacher or parent who takes part in testing. The platform stores only basic login details (name, email and role); passwords are kept by Supabase Auth, never by the website. Signs, videos and characters made by others are credited and used with permission (see the roadmap for what is still pending).
 
 ## Estimated cost
 
