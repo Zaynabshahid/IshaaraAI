@@ -1,5 +1,5 @@
 "use client";
-// About us: what Ishaara AI is, why we made it, how a lesson is made, the team (with a space for each member's
+// About us: what Ishaara AI is, why we made it, the team (with a space for each member's
 // photo) and our supervisors. To add a photo, put it in public/team/ as zaynab.jpg or laiba.jpg: it appears in the
 // frame on its own; until then the frame shows an empty space.
 import { useEffect, useRef, useState } from "react";
@@ -15,12 +15,6 @@ const TEAM = [
 const GUIDES = [
   { role: "Supervisor", name: "Dr. Momina Moetesum" },
   { role: "Co-supervisor", name: "Dr. Neelma Naz" },
-];
-const STEPS = [
-  { title: "Choose a lesson video", text: "We pick a short educational video that follows a topic of the Single National Curriculum.", icon: "M4 6h16v12H4zM10 9.5v5l4-2.5z" },
-  { title: "Write it in signs", text: "We turn the narration into a sequence of Pakistan Sign Language signs, with captions in English and Urdu.", icon: "M5 5h14M5 10h14M5 15h9M5 20h6" },
-  { title: "Read the movements", text: "Hand, face and body movements are read from Pakistan Sign Language dictionary videos.", icon: "M12 3v4M12 17v4M3 12h4M17 12h4M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" },
-  { title: "AJ signs the lesson", text: "Our 3D avatar AJ performs every sign, sentence by sentence, beside the pictures of the original video.", icon: "M12 4a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM5 21a7 7 0 0 1 14 0" },
 ];
 
 // a number that counts up when it comes into view
@@ -117,23 +111,6 @@ export default function About() {
             captions alone are hard to follow for a child whose first language is sign. We are building a library of short,
             curriculum based lessons that a deaf student can watch at home or at school, in sign, at their own pace.
           </p>
-        </div>
-
-        <div className="about-steps">
-          <div className="section-head" data-reveal>
-            <p className="hub-eyebrow">How a lesson is made</p>
-            <h2>From a lesson video to a signed lesson</h2>
-          </div>
-          <ol className="steps">
-            {STEPS.map((s, i) => (
-              <li key={s.title} className="step spot" data-reveal style={{ transitionDelay: `${i * 0.1}s` }}>
-                <span className="step-num">{String(i + 1).padStart(2, "0")}</span>
-                <span className="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d={s.icon} /></svg></span>
-                <h3>{s.title}</h3>
-                <p>{s.text}</p>
-              </li>
-            ))}
-          </ol>
         </div>
 
         <div className="about-team">
