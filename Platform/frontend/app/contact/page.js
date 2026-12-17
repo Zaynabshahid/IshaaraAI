@@ -1,6 +1,6 @@
 "use client";
-// Contact us: a form for a question, a problem or a lesson idea. Messages are kept for the team on this computer
-// (app/api/contact, data/messages.json) until the backend is built.
+// Contact us: a form for a question, a problem or a lesson idea. Messages are kept for the team in the
+// shared database (app/api/contact).
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import Hub from "../../components/Hub";

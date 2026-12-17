@@ -11,12 +11,17 @@ import { createClient } from "@supabase/supabase-js";
 import { r2Ready, playLinks } from "./r2";
 
 const LESSONS = path.join(process.cwd(), "data", "lessons.json");     // npm runs in Platform/frontend
+// Online (Vercel) the signed lessons are listed as "coming soon", without their videos: the videos are only on the team's
+// computers, and may not be put online before the owners of the YouTube videos and FESF give permission.
+const ONLINE = Boolean(process.env.VERCEL);
 const URL_ = process.env.NEXT_PUBLIC_SUPABASE_URL || "";
 const KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || "";
 const db = URL_ && KEY ? createClient(URL_, KEY, { auth: { persistSession: false, autoRefreshToken: false } }) : null;
 
 export function readLessons() {
-  try { return JSON.parse(fs.readFileSync(LESSONS, "utf8")); } catch { return []; }
+  let lessons = [];
+  try { lessons = JSON.parse(fs.readFileSync(LESSONS, "utf8")); } catch { return []; }
+  return ONLINE ? lessons.map((l) => ({ ...l, versions: {}, comingSoon: true })) : lessons;
 }
 
 // what the database says: { settings: { folder: { hidden, removed } }, videos: [...] }, or null without a database

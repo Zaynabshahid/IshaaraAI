@@ -10,7 +10,7 @@ The website where students, teachers and parents watch the lessons, made with **
 6. **Watch** (`/watch/01_earth_in_the_solar_system`): the lesson in a large player in a glass frame, with the other lessons of its grade and subject at the side. The player has its own controls (play, back and ahead 10 seconds, the position, the speed, the sound, and full screen); in full screen only the video and its controls are left. Keys: Space or K, F, the left and right arrows, M. Every lesson shows one video: AJ signing beside the original YouTube video (the collage, `<name>_Collage.mp4`), or AJ alone (`<name>.mp4`) where the collage is not made. Under the player: the title, the parts of the lesson (a click jumps to a part) and the links to the original YouTube videos. When a lesson ends, the next one starts (Play next can be turned off). The page remembers where each lesson was left and which lessons were watched (in the browser only). An uploaded video plays here as just the video. The old address `/lessons` sends links on to this page.
 7. **About us** (`/about`): what Ishaara AI is, why we made it, the team, with a round frame for each member's photo, and our supervisors. To show a photo, put it in `public/team/` as `zaynab.jpg` or `laiba.jpg`; until then the frame is an empty space.
 8. **FAQs** (`/faqs`): questions and answers about the lessons, the site and the progress, with a search and a filter by topic; each answer opens under its question.
-9. **Contact us** (`/contact`): a form for a question, a problem or a lesson idea. Messages are kept for the team in `data/messages.json` (kept out of git, because they hold names and emails) until the backend is built.
+9. **Contact us** (`/contact`): a form for a question, a problem or a lesson idea. Messages are kept in the shared database (table `contact_messages`; only admins can read them, in Supabase's Table Editor). Without the database they are kept in `data/messages.json`, which stays out of git because it holds names and emails.
 10. **Profile** (`/profile`): the learner's name and colour (both can be changed), how much of the site they have watched, and the lessons to continue.
 11. **Settings** (`/settings`): light, dark or the same as the device; standard or large text; animations on or off; the next lesson playing on; the usual speed; and resetting the progress. Kept in this browser (`lib/prefs.js`, `public/prefs.js`).
 12. **Log out** (`/logout`): forgets who is signed in on this browser (the progress and settings stay) and waves goodbye.
@@ -48,7 +48,7 @@ The signed lessons (made by the pipeline) are not in the database: their videos 
 | components/Navbar.js, app/nav.css | The navigation bar, and the effects of the whole site |
 | components/Effects.js | The light that follows the pointer, the ripples, the parts that rise into view, and the settings following the device |
 | app/about, app/faqs, app/contact, app/profile, app/settings, app/logout (page.js each), app/pages.css | The pages of the bar |
-| app/api/contact/route.js | Keeps the messages of the Contact us page in data/messages.json |
+| app/api/contact/route.js | Keeps the messages of the Contact us page in the shared database |
 | app/look.css | The bar, the borders and the effects on the admin pages, the first page and the login |
 | app/theme.css | The dark theme of every page |
 | lib/prefs.js, public/prefs.js | The learner's settings, put on the page before it is drawn |
@@ -130,3 +130,13 @@ The accounts and data are in **Supabase**; the video files are in **Cloudflare R
 A video can be up to 4 GB. The free 10 GB hold the two lesson videos many times over; Cloudflare's dashboard shows how much is used.
 
 **Copyright.** The uploaded videos are kept private in R2: they play only through links the website makes, and only while they are on the site. Upload only videos the team may use (the upload page asks), and keep the site to the team until the owners of the YouTube videos and FESF have given permission.
+
+## Putting the website online (Vercel)
+
+Online, the signed lessons are listed as "Video coming soon": their videos stay on the team's computers until the owners of the YouTube videos and FESF give permission. **Do not upload those videos on the admin page either: an uploaded MP4 is public at once.**
+
+1. Run `Platform/backend/supabase/schema.sql` again in Supabase (it adds the table for the Contact us messages).
+2. In this folder: `npx vercel`, log in, and accept the default answers.
+3. On vercel.com, in the project: **Settings**, **Environment Variables**: add the six values of `.env.local`.
+4. `npx vercel --prod` puts the website online with those values. Run it again after every change.
+5. Add the website's address (without a `/` at the end) to `AllowedOrigins` in the CORS policy of the R2 bucket, and as the **Site URL** in Supabase (**Authentication**, **URL Configuration**).

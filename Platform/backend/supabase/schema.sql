@@ -146,6 +146,28 @@ drop policy if exists "admins delete lesson settings" on public.lesson_settings;
 create policy "admins delete lesson settings" on public.lesson_settings
   for delete to authenticated using (public.is_admin());
 
+-- ------------------------------------------------------------------ messages from the Contact us page
+create table if not exists public.contact_messages (
+  id       uuid primary key default gen_random_uuid(),
+  name     text not null check (char_length(name) between 1 and 80),
+  email    text not null check (char_length(email) between 3 and 120),
+  topic    text not null default '' check (char_length(topic) <= 80),
+  message  text not null check (char_length(message) between 10 and 1500),
+  sent_at  timestamptz not null default now()
+);
+alter table public.contact_messages enable row level security;
+
+-- anyone may send a message; only admins may read or delete them
+drop policy if exists "anyone sends a message" on public.contact_messages;
+create policy "anyone sends a message" on public.contact_messages
+  for insert to anon, authenticated with check (true);
+drop policy if exists "admins read messages" on public.contact_messages;
+create policy "admins read messages" on public.contact_messages
+  for select to authenticated using (public.is_admin());
+drop policy if exists "admins delete messages" on public.contact_messages;
+create policy "admins delete messages" on public.contact_messages
+  for delete to authenticated using (public.is_admin());
+
 -- ------------------------------------------------------------------ access through the Data API
 -- Given here so that it works even when the project does not grant API access to new tables automatically.
 -- Row level security (above) still decides which rows each person may read or change.
@@ -153,5 +175,7 @@ grant usage on schema public to anon, authenticated;
 grant select on public.videos, public.lesson_settings to anon, authenticated;
 grant select on public.profiles to authenticated;
 grant insert, update, delete on public.videos, public.lesson_settings to authenticated;
+grant insert (name, email, topic, message) on public.contact_messages to anon, authenticated;
+grant select, delete on public.contact_messages to authenticated;
 grant execute on function public.is_admin() to anon, authenticated;
 grant execute on function public.is_manager() to authenticated;

@@ -268,7 +268,7 @@ function Watch({ folder, lessons }) {
             ) : (
               <div className="player-missing">
                 <span className="pm-art"><Art kind={artFor(lesson)} id="missing-art" /></span>
-                {ready && <p className="pm-title">This video is not available on this computer yet</p>}
+                {ready && <p className="pm-title">{lesson.comingSoon ? "Video coming soon" : "This video is not available on this computer yet"}</p>}
               </div>
             )}
 
