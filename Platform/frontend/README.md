@@ -133,7 +133,7 @@ A video can be up to 4 GB. The free 10 GB hold the two lesson videos many times 
 
 ## Putting the website online (Vercel)
 
-Online, the signed lessons are listed as "Video coming soon": their videos stay on the team's computers until the owners of the YouTube videos and FESF give permission. **Do not upload those videos on the admin page either: an uploaded MP4 is public at once.**
+Online, the signed lessons play from Cloudflare R2. **Send a lesson there only when the owners of its YouTube videos and FESF have given permission**, because everyone can watch it: `node --env-file=.env.local upload_lessons.mjs` (add a folder name for one lesson; `--remove` and a folder name takes it off again). A lesson that is not there is listed as "Video coming soon". The same rule goes for the admin page: an uploaded MP4 is public at once.
 
 1. Run `Platform/backend/supabase/schema.sql` again in Supabase (it adds the table for the Contact us messages).
 2. In this folder: `npx vercel`, log in, and accept the default answers.

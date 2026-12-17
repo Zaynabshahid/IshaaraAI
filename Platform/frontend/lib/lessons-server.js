@@ -8,20 +8,33 @@
 import fs from "node:fs";
 import path from "node:path";
 import { createClient } from "@supabase/supabase-js";
-import { r2Ready, playLinks } from "./r2";
+import { r2Ready, playLinks, lessonFiles } from "./r2";
 
 const LESSONS = path.join(process.cwd(), "data", "lessons.json");     // npm runs in Platform/frontend
-// Online (Vercel) the signed lessons are listed as "coming soon", without their videos: the videos are only on the team's
-// computers, and may not be put online before the owners of the YouTube videos and FESF give permission.
+// Online (Vercel) the signed lessons play from Cloudflare R2, where upload_lessons.mjs puts them once the owners of the
+// YouTube videos and FESF have given permission. A lesson that is not there is listed as "coming soon".
 const ONLINE = Boolean(process.env.VERCEL);
 const URL_ = process.env.NEXT_PUBLIC_SUPABASE_URL || "";
 const KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || "";
 const db = URL_ && KEY ? createClient(URL_, KEY, { auth: { persistSession: false, autoRefreshToken: false } }) : null;
 
-export function readLessons() {
+export async function readLessons() {
   let lessons = [];
   try { lessons = JSON.parse(fs.readFileSync(LESSONS, "utf8")); } catch { return []; }
-  return ONLINE ? lessons.map((l) => ({ ...l, versions: {}, comingSoon: true })) : lessons;
+  if (!ONLINE) return lessons;
+  let there = new Set();
+  let links = {};
+  try {
+    if (r2Ready) { there = await lessonFiles(); links = await playLinks([...there]); }
+  } catch (e) { console.error("lessons: the video storage could not be read:", e.message); }
+  return lessons.map((l) => {
+    const versions = {};
+    for (const [name, v] of Object.entries(l.versions || {})) {
+      const src = links[`lessons/${l.folder}/${name}.mp4`];
+      if (v && src) versions[name] = { ...v, src };
+    }
+    return { ...l, versions, comingSoon: !Object.keys(versions).length };
+  });
 }
 
 // what the database says: { settings: { folder: { hidden, removed } }, videos: [...] }, or null without a database

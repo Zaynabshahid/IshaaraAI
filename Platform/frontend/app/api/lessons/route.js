@@ -16,7 +16,7 @@ export async function GET(request) {
     return Response.json({ error: "The lessons could not be loaded: the database did not answer." }, { status: 502 });
   }
   const settings = shared?.settings || {};
-  const lessons = readLessons()
+  const lessons = (await readLessons())
     .filter((l) => !settings[l.folder]?.removed)
     .map((l) => ({ ...l, hidden: Boolean(settings[l.folder]?.hidden) }));
   const uploads = (shared?.videos || []).map(videoAsLesson);
